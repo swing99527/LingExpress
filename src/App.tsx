@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Toaster } from "./components/ui/sonner";
 import { Navigation } from "./components/Navigation";
 import { Hero } from "./components/Hero";
@@ -9,12 +9,15 @@ import { UseCases } from "./components/UseCases";
 import { Pricing } from "./components/Pricing";
 import { Deployment } from "./components/Deployment";
 import { Testimonials } from "./components/Testimonials";
+import { FAQ } from "./components/FAQ";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 
 export default function App() {
+  const [isClient, setIsClient] = useState(false);
+
   useEffect(() => {
-    document.title = "LingExpress - 灵思跨境专线 | 解决跨境电商网络与运营问题";
+    setIsClient(true);
   }, []);
 
   return (
@@ -37,10 +40,11 @@ export default function App() {
         <Pricing />
         <Deployment />
         <Testimonials />
+        <FAQ />
         <Contact />
       </main>
       <Footer />
-      <Toaster />
+      {isClient ? <Toaster /> : null}
     </div>
   );
 }

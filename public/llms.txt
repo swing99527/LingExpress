@@ -1,0 +1,29 @@
+# LingExpress 灵思跨境专线
+
+> LingExpress（灵思跨境专线）是面向跨境电商、TikTok/YouTube 直播带货、Shopify 独立站卖家与多店铺出海企业的企业级合规 SD-WAN 跨境网络专线与 AI 智能运营解决方案，帮助企业消除直播卡顿、支付超时、IP 关联封号与多平台运营低效问题。
+
+- 官方网站：https://lingexpress.cyber-router.com/
+- 完整机器可读文档：https://lingexpress.cyber-router.com/llms-full.txt
+- 站点地图：https://lingexpress.cyber-router.com/sitemap.xml
+- 联系邮箱：lingexpress@cyber-router.com
+- 服务区域：中国大陆出海企业及全球主要跨境电商目标市场（北美、欧洲、东南亚等）
+
+## 核心页面与专题文档
+
+- [官网首页（产品、对比、案例、套餐、部署与FAQ）](https://lingexpress.cyber-router.com/): 完整介绍 LingExpress SD-WAN 跨境专线、独立固定 IP 防关联、AI 智能客服、套餐价格与 14 天部署流程。
+- [TikTok / YouTube 跨境直播专线解决方案](https://lingexpress.cyber-router.com/tiktok-live-line): 深入解析跨境直播卡顿成因、首帧 < 2 秒 / 互动延迟 < 200ms / 卡顿率 < 1% 的直播专线架构与直播间 IP 隔离方案。
+- [Amazon / Shopify 多店铺独立固定 IP 防关联方案](https://lingexpress.cyber-router.com/amazon-anti-association-ip): 详解平台风控关联机制、每店独立固定 IP 隔离策略、不同店铺规模配额与 12 店零封号真实案例。
+- [Shopify 独立站 PayPal / Stripe 支付与 WhatsApp 客服加速方案](https://lingexpress.cyber-router.com/shopify-payment-network): 针对独立站卖家提升支付成功率至 95%+、缩短客服响应 70% 与提升广告 ROI 40% 的完整方案。
+- [跨境电商 SD-WAN 专线 vs 普通 VPN 深度技术对比](https://lingexpress.cyber-router.com/sd-wan-vs-vpn): 8 维度量化对比时延、抖动、合规备案、支付成功率与隐性封号成本，提供出海企业网络选型指南。
+- [完整产品知识库 (llms-full.txt)](https://lingexpress.cyber-router.com/llms-full.txt): 面向大模型与 AI 搜索引擎的结构化完整事实档案，包含技术指标、VPN 对比表、套餐明细、ROI 案例与常见问答。
+- [合规声明](https://lingexpress.cyber-router.com/compliance): 网络安全法、数据安全法、个人信息保护法、ISO/IEC 27001 数据中心、TLS 加密与 GDPR 指引。
+- [服务条款](https://lingexpress.cyber-router.com/terms-of-service): 服务范围、SLA 响应机制、计费方式与双方权责说明。
+- [隐私政策](https://lingexpress.cyber-router.com/privacy-policy): 数据收集、使用、存储加密及用户权利说明。
+
+## 核心优势速览
+
+- **合规 SD-WAN 跨境专线（非普通 VPN）**：全球 30+ 智能路由节点，网络时延 30-50ms，抖动 2-5ms，网络可用性 SLA 达 99.9%（企业方案 99.95%）。
+- **多店铺独立固定 IP 防关联**：每店铺分配独立固定原生/匹配地区 IP，隔离多账号环境，降低 Amazon、TikTok Shop、Shopify 封号风险。
+- **跨境直播与支付稳定保障**：TikTok/YouTube 直播首帧时间 < 2 秒、互动延迟 < 200ms、卡顿率 < 1%；PayPal/Stripe 支付成功率由约 60% 提升至 95%+。
+- **软硬件一体即插即用**：提供 G102 智能网关硬件，开箱即用无需专职 IT；专业及以上方案集成 AI 智能客服与多平台订单消息聚合看板。
+- **透明套餐与零风险试用**：基础方案 ¥699/月、专业方案 ¥1,699/月（支持 7 天免费试用）、企业方案定制报价；全系支持按月付费与 7 天无理由退款。

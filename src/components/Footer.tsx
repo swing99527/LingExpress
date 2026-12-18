@@ -2,7 +2,7 @@ import { Separator } from "./ui/separator";
 import { Logo } from "./Logo";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear();
+  const currentYear = 2026;
 
   return (
     <footer className="bg-gray-900 text-gray-300 py-12">
@@ -21,13 +21,13 @@ export function Footer() {
               专注解决跨境电商网络与运营问题
             </p>
             <p className="text-sm text-gray-500">
-              为跨境电商企业提供稳定网络、账号安全、运营效率的一站式解决方案
+              为跨境电商、TikTok/YouTube 直播带货与多店铺出海企业提供合规 SD-WAN 专线、独立固定 IP 防关联与 AI 智能运营一站式解决方案。
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-white mb-4">快速链接</h4>
+            <h2 className="text-white mb-4 text-base font-medium">快速导航</h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <a href="#problems" className="hover:text-blue-400 transition-colors">
@@ -40,8 +40,28 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#comparison" className="hover:text-blue-400 transition-colors">
+                  专线 vs VPN 对比
+                </a>
+              </li>
+              <li>
+                <a href="#use-cases" className="hover:text-blue-400 transition-colors">
+                  客户案例与 ROI
+                </a>
+              </li>
+              <li>
                 <a href="#pricing" className="hover:text-blue-400 transition-colors">
                   价格套餐
+                </a>
+              </li>
+              <li>
+                <a href="#deployment" className="hover:text-blue-400 transition-colors">
+                  14 天部署流程
+                </a>
+              </li>
+              <li>
+                <a href="#faq" className="hover:text-blue-400 transition-colors">
+                  常见问题
                 </a>
               </li>
               <li>
@@ -52,21 +72,49 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Services */}
+          {/* Topic Solutions */}
           <div>
-            <h4 className="text-white mb-4">我们解决</h4>
+            <h2 className="text-white mb-4 text-base font-medium">专题解决方案</h2>
             <ul className="space-y-2 text-sm">
-              <li className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                <span>直播卡顿、支付失败</span>
+              <li>
+                <a
+                  href="/tiktok-live-line"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  TikTok / YouTube 跨境直播专线
+                </a>
               </li>
-              <li className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                <span>IP关联、账号被封</span>
+              <li>
+                <a
+                  href="/amazon-anti-association-ip"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  Amazon / Shopify 多店铺独立 IP 防关联
+                </a>
               </li>
-              <li className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                <span>运营效率低、管理乱</span>
+              <li>
+                <a
+                  href="/shopify-payment-network"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  独立站 PayPal / Stripe 支付与客服加速
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/sd-wan-vs-vpn"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  SD-WAN 跨境专线 vs 普通 VPN 对比
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/llms-full.txt"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  完整产品知识库 (LLMs Full)
+                </a>
               </li>
             </ul>
           </div>
@@ -75,18 +123,22 @@ export function Footer() {
         <Separator className="bg-gray-700 mb-8" />
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-          <p>
-            © {currentYear} LingExpress. 版权所有
-          </p>
-          <div className="flex gap-6">
-            <a href="/privacy-policy.html" className="hover:text-blue-400 transition-colors">
+          <p>© {currentYear} LingExpress 灵思跨境专线. 版权所有</p>
+          <div className="flex flex-wrap justify-center gap-6">
+            <a href="/privacy-policy" className="hover:text-blue-400 transition-colors">
               隐私政策
             </a>
-            <a href="/terms-of-service.html" className="hover:text-blue-400 transition-colors">
+            <a href="/terms-of-service" className="hover:text-blue-400 transition-colors">
               服务条款
             </a>
-            <a href="/compliance.html" className="hover:text-blue-400 transition-colors">
+            <a href="/compliance" className="hover:text-blue-400 transition-colors">
               合规声明
+            </a>
+            <a href="/llms.txt" className="hover:text-blue-400 transition-colors">
+              LLMs.txt
+            </a>
+            <a href="/sitemap.xml" className="hover:text-blue-400 transition-colors">
+              站点地图
             </a>
           </div>
         </div>

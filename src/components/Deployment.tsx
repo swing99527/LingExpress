@@ -30,10 +30,10 @@ export function Deployment() {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section id="deployment" aria-labelledby="deployment-heading" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="mb-4 text-gray-900">
+          <h2 id="deployment-heading" className="mb-4 text-gray-900">
             我们承诺，专业护航
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -77,54 +77,54 @@ export function Deployment() {
 
         <div className="mt-12 grid md:grid-cols-3 gap-6">
           <Card className="p-6 bg-gradient-to-br from-blue-50 to-blue-100 border-2 border-blue-200">
-            <h4 className="mb-3 text-gray-900">明确的KPI承诺</h4>
+            <h3 className="mb-3 text-gray-900">明确的KPI承诺</h3>
             <ul className="space-y-2 text-sm text-gray-700">
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>直播首帧时间 {'<'} 2秒</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>卡顿率 {'<'} 1%</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
-                <span>支付成功率 {'>'} 99.5%</span>
+                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
+                <span>支付成功率 95%+（高优链路目标 99.5%）</span>
               </li>
             </ul>
           </Card>
 
           <Card className="p-6 bg-gradient-to-br from-green-50 to-green-100 border-2 border-green-200">
-            <h4 className="mb-3 text-gray-900">SLA服务保障</h4>
+            <h3 className="mb-3 text-gray-900">SLA服务保障</h3>
             <ul className="space-y-2 text-sm text-gray-700">
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                <span>网络可用性 99.9%</span>
+                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
+                <span>网络可用性 99.9%（企业方案 99.95%）</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>7×24小时技术支持</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>故障响应时间 {'<'} 30分钟</span>
               </li>
             </ul>
           </Card>
 
           <Card className="p-6 bg-gradient-to-br from-purple-50 to-purple-100 border-2 border-purple-200">
-            <h4 className="mb-3 text-gray-900">专业团队支持</h4>
+            <h3 className="mb-3 text-gray-900">专业团队支持</h3>
             <ul className="space-y-2 text-sm text-gray-700">
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>专属客户经理一对一服务</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>定期业务优化建议</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span>免费网络诊断与咨询</span>
               </li>
             </ul>

@@ -6,7 +6,7 @@ const painPoints = [
   {
     icon: Video,
     title: "直播卡顿，观众秒退",
-    image: "https://images.unsplash.com/photo-1651711912897-e90fa4c1f597?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-live-streaming.webp",
     problem: "TikTok/YouTube直播画面卡顿、声音延迟",
     impact: "单场流失15-30%观众，直播权重下降",
     lostValue: "¥5,000 - ¥50,000",
@@ -15,7 +15,7 @@ const painPoints = [
   {
     icon: CreditCard,
     title: "支付失败，订单丢失",
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-payment.webp",
     problem: "PayPal/Stripe支付页面加载慢或超时",
     impact: "支付成功率从85%降至60%",
     lostValue: "月损失200-1000单",
@@ -24,7 +24,7 @@ const painPoints = [
   {
     icon: AlertTriangle,
     title: "IP关联，账号被封",
-    image: "https://images.unsplash.com/photo-1761422458790-6096feb000d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-ip-ban.webp",
     problem: "同一IP登录多个店铺，被平台识别关联",
     impact: "账号限流降权甚至永久封禁",
     lostValue: "¥50,000 - ¥500,000+",
@@ -33,7 +33,7 @@ const painPoints = [
   {
     icon: Clock,
     title: "客服响应慢，客户流失",
-    image: "https://images.unsplash.com/photo-1657056272603-0da051a1474d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-support.webp",
     problem: "WhatsApp/FB消息延迟，客户等待过长",
     impact: "咨询转化率从30%降至15%",
     lostValue: "月流失100-500客户",
@@ -42,7 +42,7 @@ const painPoints = [
   {
     icon: TrendingDown,
     title: "平台访问慢，效率低",
-    image: "https://images.unsplash.com/photo-1762341112870-1eb70d45b23e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-slow-platform.webp",
     problem: "Amazon/Shopify后台卡顿，上传慢",
     impact: "产品上架慢，错过销售窗口",
     lostValue: "效率降低40-60%",
@@ -51,7 +51,7 @@ const painPoints = [
   {
     icon: Users,
     title: "多平台管理混乱",
-    image: "https://images.unsplash.com/photo-1678995632928-298d05d41671?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/images/pain-multi-platform.webp",
     problem: "同时管理多个平台，消息遗漏订单延迟",
     impact: "库存数据不同步，超卖或缺货",
     lostValue: "增加3-5人成本",
@@ -97,14 +97,14 @@ export function PainPoints() {
   };
 
   return (
-    <section id="problems" className="py-16 sm:py-24 bg-slate-50">
+    <section id="problems" aria-labelledby="problems-heading" className="py-16 sm:py-24 bg-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16">
           <div className="inline-block px-4 py-2 bg-red-100 text-red-700 rounded-full mb-4 text-sm sm:text-base">
             真实业务场景
           </div>
-          <h2 className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
+          <h2 id="problems-heading" className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
             这些问题，每天都在吞噬您的利润
           </h2>
           <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
@@ -124,8 +124,12 @@ export function PainPoints() {
                 <div className="relative h-40 sm:h-48 overflow-hidden">
                   <ImageWithFallback
                     src={point.image}
-                    alt={point.title}
+                    alt={`跨境电商痛点：${point.title}（${point.problem}）`}
                     className="w-full h-full object-cover"
+                    width={800}
+                    height={533}
+                    loading="lazy"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   
@@ -176,12 +180,17 @@ export function PainPoints() {
             <p className="text-lg sm:text-xl mb-6 text-red-100">
               平均每月损失 <span className="text-yellow-300">20%-40%</span> 的潜在收入
             </p>
-            <button 
-              onClick={() => document.getElementById('solution')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-red-600 rounded-lg hover:bg-red-50 transition-colors text-base sm:text-lg shadow-lg w-full sm:w-auto"
+            <a
+              href="#solution"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('solution')?.scrollIntoView({ behavior: 'smooth' });
+                if (typeof window !== 'undefined') window.history.replaceState(null, '', '#solution');
+              }}
+              className="inline-block px-6 sm:px-8 py-3 sm:py-4 bg-white text-red-600 rounded-lg hover:bg-red-50 transition-colors text-base sm:text-lg shadow-lg w-full sm:w-auto"
             >
               查看解决方案 →
-            </button>
+            </a>
           </div>
         </div>
       </div>

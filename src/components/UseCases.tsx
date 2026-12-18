@@ -22,6 +22,8 @@ const useCases = [
       "人力成本降低 30%"
     ],
     roi: "3个月回本",
+    guideHref: "/tiktok-live-line",
+    guideLabel: "查看 TikTok 直播专线完整方案 →",
     color: "red"
   },
   {
@@ -44,6 +46,8 @@ const useCases = [
       "广告ROI提升 40%"
     ],
     roi: "2个月回本",
+    guideHref: "/shopify-payment-network",
+    guideLabel: "查看独立站支付与客服专线方案 →",
     color: "blue"
   },
   {
@@ -66,6 +70,8 @@ const useCases = [
       "管理成本降低 50%"
     ],
     roi: "1个月回本",
+    guideHref: "/amazon-anti-association-ip",
+    guideLabel: "查看多店铺独立固定 IP 防关联方案 →",
     color: "green"
   },
   {
@@ -88,6 +94,8 @@ const useCases = [
       "工具成本降低 40%"
     ],
     roi: "1.5个月回本",
+    guideHref: "/sd-wan-vs-vpn",
+    guideLabel: "查看 SD-WAN 专线 vs VPN 深度对比 →",
     color: "purple"
   }
 ];
@@ -104,14 +112,14 @@ export function UseCases() {
   };
 
   return (
-    <section id="use-cases" className="py-24 bg-slate-50">
+    <section id="use-cases" aria-labelledby="use-cases-heading" className="py-24 bg-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16">
           <div className="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full mb-4">
             客户类型与解决方案
           </div>
-          <h2 className="text-slate-900 mb-4">
+          <h2 id="use-cases-heading" className="text-slate-900 mb-4">
             不同类型客户，不同问题，精准解决
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -185,12 +193,24 @@ export function UseCases() {
                   </div>
                 </div>
 
-                {/* ROI */}
-                <div className={`pt-4 border-t ${colors.border} flex items-center justify-between`}>
-                  <span className="text-slate-600">投资回报周期</span>
-                  <span className={`px-4 py-2 ${colors.badge} rounded-full`}>
-                    {useCase.roi}
-                  </span>
+                {/* ROI & Topic Guide */}
+                <div className={`pt-4 border-t ${colors.border} space-y-3`}>
+                  <div className="flex items-center justify-between">
+                    <span className="text-slate-600">投资回报周期</span>
+                    <span className={`px-4 py-2 ${colors.badge} rounded-full`}>
+                      {useCase.roi}
+                    </span>
+                  </div>
+                  {"guideHref" in useCase && useCase.guideHref && (
+                    <div className="text-right">
+                      <a
+                        href={useCase.guideHref}
+                        className="text-sm text-blue-600 hover:text-blue-800 hover:underline"
+                      >
+                        {useCase.guideLabel}
+                      </a>
+                    </div>
+                  )}
                 </div>
               </Card>
             );
@@ -206,12 +226,17 @@ export function UseCases() {
             <p className="text-slate-600 mb-6">
               每个跨境电商企业的情况都不同，让我们的专家为您量身定制解决方案
             </p>
-            <button 
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+            <a
+              href="#contact"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                if (typeof window !== 'undefined') window.history.replaceState(null, '', '#contact');
+              }}
+              className="inline-block px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
             >
               免费咨询我的业务 →
-            </button>
+            </a>
           </div>
         </div>
       </div>

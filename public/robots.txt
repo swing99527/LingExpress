@@ -1,4 +1,53 @@
+# LingExpress 灵思跨境专线 robots.txt
+# 欢迎传统搜索引擎与 AI 搜索引擎索引公开页面与知识库文档
+
 User-agent: *
 Allow: /
 
+# 主流搜索引擎
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# 主流 AI 搜索与大模型检索爬虫（GEO）
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://lingexpress.cyber-router.com/sitemap.xml
+# LLMs.txt: https://lingexpress.cyber-router.com/llms.txt
+# LLMs-Full: https://lingexpress.cyber-router.com/llms-full.txt

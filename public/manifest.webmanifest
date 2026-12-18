@@ -1,0 +1,28 @@
+{
+  "name": "LingExpress 灵思跨境专线",
+  "short_name": "LingExpress",
+  "description": "面向跨境电商、TikTok/YouTube 直播带货与出海企业的合规 SD-WAN 跨境网络专线与 AI 智能运营解决方案。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

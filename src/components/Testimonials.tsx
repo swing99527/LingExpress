@@ -6,7 +6,7 @@ const testimonials = [
     name: "张总",
     role: "TikTok直播团队负责人",
     company: "月GMV 300万+",
-    avatar: "https://images.unsplash.com/photo-1700954343841-2134b33d569d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200",
+    avatar: "/images/avatar-zhang.webp",
     rating: 5,
     quote: "用了LingExpress后，直播再也没卡过。最重要的是他们的AI客服帮我们节省了2个客服人力，转化率还提升了30%。",
     problem: "直播卡顿严重，每次损失上万",
@@ -16,7 +16,7 @@ const testimonials = [
     name: "李经理",
     role: "独立站运营",
     company: "月销 150万",
-    avatar: "https://images.unsplash.com/photo-1758600587839-56ba05596c69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200",
+    avatar: "/images/avatar-li.webp",
     rating: 5,
     quote: "之前用VPN，支付成功率只有60%多，客户投诉很多。换成LingExpress专线后，支付成功率稳定在95%以上，客户体验好太多了。",
     problem: "支付失败率高，客户流失",
@@ -26,7 +26,7 @@ const testimonials = [
     name: "王老板",
     role: "多店铺运营",
     company: "12个Amazon店铺",
-    avatar: "https://images.unsplash.com/photo-1700668644152-fb93dc76be4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200",
+    avatar: "/images/avatar-wang.webp",
     rating: 5,
     quote: "最怕的就是IP关联被封号。LingExpress给每个店铺分配独立IP，运营了半年，一个店铺都没出问题。技术支持也很专业。",
     problem: "IP关联风险，店铺被封",
@@ -36,7 +36,7 @@ const testimonials = [
     name: "陈总",
     role: "跨境电商公司CEO",
     company: "团队30人",
-    avatar: "https://images.unsplash.com/photo-1738566061505-556830f8b8f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200",
+    avatar: "/images/avatar-chen.webp",
     rating: 5,
     quote: "之前公司用了5、6个不同的工具，成本高还难管理。LingExpress一站式解决了网络、客服、数据分析的问题，团队效率至少提升了一倍。",
     problem: "多工具成本高，管理混乱",
@@ -46,14 +46,14 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-16 sm:py-24 bg-slate-50">
+    <section id="testimonials" aria-labelledby="testimonials-heading" className="py-16 sm:py-24 bg-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16">
           <div className="inline-block px-4 py-2 bg-green-100 text-green-700 rounded-full mb-4 text-sm sm:text-base">
             客户见证
           </div>
-          <h2 className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
+          <h2 id="testimonials-heading" className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
             真实客户，真实效果
           </h2>
           <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
@@ -76,9 +76,9 @@ export function Testimonials() {
               </div>
 
               {/* Quote */}
-              <p className="text-slate-700 mb-6 text-base sm:text-lg leading-relaxed">
+              <blockquote className="text-slate-700 mb-6 text-base sm:text-lg leading-relaxed">
                 "{testimonial.quote}"
-              </p>
+              </blockquote>
 
               {/* Problem & Result */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 p-4 bg-slate-50 rounded-lg">
@@ -96,8 +96,12 @@ export function Testimonials() {
               <div className="flex items-center gap-4 pt-6 border-t border-slate-200">
                 <img 
                   src={testimonial.avatar} 
-                  alt={testimonial.name}
+                  alt={`${testimonial.name}（${testimonial.role}）头像`}
                   className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover flex-shrink-0"
+                  width={48}
+                  height={48}
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="min-w-0">
                   <p className="text-slate-900 text-sm sm:text-base">{testimonial.name}</p>

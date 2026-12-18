@@ -8,10 +8,10 @@ const solutions = [
     solution: "企业级专线网络",
     capability: "100% 解决",
     details: [
-      "99.9% 网络可用性保障",
-      "直播延迟 < 200ms，完全流畅",
+      "99.9% 网络可用性 SLA 保障",
+      "跨境网络时延 30-50ms，直播互动延迟 < 200ms",
       "支付成功率提升至 95%+",
-      "平台访问速度提升 5-10 倍"
+      "海外平台访问速度提升 5-10 倍"
     ],
     result: "网络问题彻底消除",
     color: "blue"
@@ -87,14 +87,14 @@ export function Solution() {
   };
 
   return (
-    <section id="solution" className="py-16 sm:py-24 bg-white">
+    <section id="solution" aria-labelledby="solution-heading" className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16">
           <div className="inline-block px-4 py-2 bg-green-100 text-green-700 rounded-full mb-4 text-sm sm:text-base">
             LingExpress 解决方案
           </div>
-          <h2 className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
+          <h2 id="solution-heading" className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
             我们解决什么问题？能解决到什么程度？
           </h2>
           <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
@@ -231,12 +231,17 @@ export function Solution() {
             <p className="text-slate-500 mb-4 sm:mb-6 text-sm sm:text-base">
               硬件设备和软件系统都已准备就绪，开箱即用，无需技术人员
             </p>
-            <button 
-              onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-6 sm:px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm sm:text-base w-full sm:w-auto"
+            <a
+              href="#pricing"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' });
+                if (typeof window !== 'undefined') window.history.replaceState(null, '', '#pricing');
+              }}
+              className="inline-block px-6 sm:px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm sm:text-base w-full sm:w-auto"
             >
               查看套餐价格 →
-            </button>
+            </a>
           </div>
         </div>
 

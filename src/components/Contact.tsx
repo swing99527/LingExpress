@@ -80,10 +80,10 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-blue-900 to-purple-900 text-white">
+    <section id="contact" aria-labelledby="contact-heading" className="py-20 bg-gradient-to-br from-blue-900 to-purple-900 text-white">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="mb-4 text-white">
+          <h2 id="contact-heading" className="mb-4 text-white">
             免费诊断您的业务问题
           </h2>
           <p className="text-blue-200 max-w-2xl mx-auto text-lg">
@@ -102,7 +102,7 @@ export function Contact() {
                   您遇到的主要问题 <span className="text-orange-400">*</span>
                 </Label>
                 <Select onValueChange={handleProblemChange} value={formData.problem}>
-                  <SelectTrigger className="mt-2 bg-white/10 border-white/30 text-white">
+                  <SelectTrigger id="problem" className="mt-2 bg-white/10 border-white/30 text-white">
                     <SelectValue placeholder="请选择您遇到的主要问题" />
                   </SelectTrigger>
                   <SelectContent>
@@ -187,7 +187,7 @@ export function Contact() {
               </Button>
               <p className="text-xs text-blue-200">
                 提交即表示您同意我们的
-                <a href="/privacy-policy.html" className="underline mx-1 text-white">
+                <a href="/privacy-policy" className="underline mx-1 text-white">
                   隐私政策
                 </a>
                 ，我们将严格保护您的业务信息。
@@ -203,7 +203,7 @@ export function Contact() {
                   <Mail className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h4 className="mb-2 text-white">邮件咨询</h4>
+                  <h3 className="mb-2 text-white">邮件咨询</h3>
                   <p className="text-blue-200">
                     24小时内回复
                   </p>
@@ -222,16 +222,19 @@ export function Contact() {
                   <MessageSquare className="w-6 h-6 text-white" />
                 </div>
                 <div className="flex-1">
-                  <h4 className="mb-2 text-white">微信咨询（推荐）</h4>
+                  <h3 className="mb-2 text-white">微信咨询（推荐）</h3>
                   <p className="text-blue-200 mb-3">
                     扫码添加专属顾问，立即沟通
                   </p>
                   <div className="w-32 h-32 bg-white rounded-lg overflow-hidden">
                     <img
                       src={wechatQR}
-                      alt="LingExpress 客服顾问微信二维码"
+                      alt="LingExpress 灵思跨境专线客服顾问微信二维码"
                       className="w-full h-full object-cover"
+                      width={128}
+                      height={128}
                       loading="lazy"
+                      decoding="async"
                     />
                   </div>
                 </div>

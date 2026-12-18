@@ -1,3 +1,4 @@
+import type { MouseEvent } from "react";
 import { Check, Star, Zap } from "lucide-react";
 import { Card } from "./ui/card";
 import { Button } from "./ui/button";
@@ -92,19 +93,26 @@ const plans = [
 ];
 
 export function Pricing() {
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+  const handleContactAnchor = (event: MouseEvent<HTMLAnchorElement>) => {
+    const element = document.getElementById('contact');
+    if (element) {
+      event.preventDefault();
+      element.scrollIntoView({ behavior: 'smooth' });
+      if (typeof window !== 'undefined') {
+        window.history.replaceState(null, '', '#contact');
+      }
+    }
   };
 
   return (
-    <section id="pricing" className="py-24 bg-white">
+    <section id="pricing" aria-labelledby="pricing-heading" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16">
           <div className="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full mb-4">
             价格套餐
           </div>
-          <h2 className="text-slate-900 mb-4">
+          <h2 id="pricing-heading" className="text-slate-900 mb-4">
             根据您的问题选择合适方案
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -186,11 +194,13 @@ export function Pricing() {
               </div>
 
               {/* CTA */}
-              <Button 
-                onClick={scrollToContact}
+              <Button
+                asChild
                 className={`w-full py-6 ${plan.popular ? 'bg-blue-600 hover:bg-blue-700' : 'bg-slate-800 hover:bg-slate-900'} text-white`}
               >
-                {plan.cta}
+                <a href="#contact" onClick={handleContactAnchor}>
+                  {plan.cta}
+                </a>
               </Button>
             </Card>
           ))}
@@ -200,11 +210,11 @@ export function Pricing() {
         <div className="grid md:grid-cols-3 gap-8 mb-12">
           <Card className="p-6 bg-green-50 border-green-200">
             <div className="flex items-start gap-3">
-              <Check className="h-6 w-6 text-green-600 flex-shrink-0" />
+              <Check className="h-6 w-6 text-green-600 flex-shrink-0" aria-hidden="true" />
               <div>
-                <h4 className="text-green-900 mb-2">
+                <h3 className="text-green-900 mb-2">
                   7天无理由退款
-                </h4>
+                </h3>
                 <p className="text-sm text-green-700">
                   不满意全额退款，零风险试用
                 </p>
@@ -214,13 +224,13 @@ export function Pricing() {
 
           <Card className="p-6 bg-blue-50 border-blue-200">
             <div className="flex items-start gap-3">
-              <Zap className="h-6 w-6 text-blue-600 flex-shrink-0" />
+              <Zap className="h-6 w-6 text-blue-600 flex-shrink-0" aria-hidden="true" />
               <div>
-                <h4 className="text-blue-900 mb-2">
+                <h3 className="text-blue-900 mb-2">
                   即开即用
-                </h4>
+                </h3>
                 <p className="text-sm text-blue-700">
-                  硬件包邮，快递到付，插上即用
+                  硬件顺丰包邮，开箱插电即用
                 </p>
               </div>
             </div>
@@ -228,11 +238,11 @@ export function Pricing() {
 
           <Card className="p-6 bg-purple-50 border-purple-200">
             <div className="flex items-start gap-3">
-              <Star className="h-6 w-6 text-purple-600 flex-shrink-0" />
+              <Star className="h-6 w-6 text-purple-600 flex-shrink-0" aria-hidden="true" />
               <div>
-                <h4 className="text-purple-900 mb-2">
+                <h3 className="text-purple-900 mb-2">
                   按月付费，随时取消
-                </h4>
+                </h3>
                 <p className="text-sm text-purple-700">
                   无长期合约，灵活调整
                 </p>
@@ -241,58 +251,19 @@ export function Pricing() {
           </Card>
         </div>
 
-        {/* FAQ Style Comparison */}
-        <div className="bg-slate-50 rounded-2xl p-12">
-          <h3 className="text-slate-900 text-center mb-8">
-            常见问题
-          </h3>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            <div>
-              <p className="text-slate-900 mb-2">
-                Q: 为什么比VPN贵？
-              </p>
-              <p className="text-slate-600 text-sm">
-                A: VPN只解决访问问题，我们解决业务问题。专线稳定性、独立IP、AI工具、专家支持，这些VPN都没有。
-              </p>
-            </div>
-            <div>
-              <p className="text-slate-900 mb-2">
-                Q: 硬件设备需要额外买吗？
-              </p>
-              <p className="text-slate-600 text-sm">
-                A: 不需要。基础方案租用，专业方案买断，企业方案可定制。
-              </p>
-            </div>
-            <div>
-              <p className="text-slate-900 mb-2">
-                Q: 可以先试用吗？
-              </p>
-              <p className="text-slate-600 text-sm">
-                A: 可以！专业方案提供7天免费试用，其他方案7天无理由退款。
-              </p>
-            </div>
-            <div>
-              <p className="text-slate-900 mb-2">
-                Q: 技术支持响应多快？
-              </p>
-              <p className="text-slate-600 text-sm">
-                A: 基础方案工作日响应，专业和企业方案30分钟内响应。
-              </p>
-            </div>
-          </div>
-        </div>
-
         {/* Final CTA */}
         <div className="mt-16 text-center">
           <p className="text-xl text-slate-600 mb-6">
             不确定选哪个方案？让我们帮您分析
           </p>
-          <Button 
+          <Button
             size="lg"
-            onClick={scrollToContact}
+            asChild
             className="bg-blue-600 hover:bg-blue-700 text-white px-12 py-6 text-lg"
           >
-            免费咨询，获取专属方案
+            <a href="#contact" onClick={handleContactAnchor}>
+              免费咨询，获取专属方案
+            </a>
           </Button>
         </div>
       </div>
