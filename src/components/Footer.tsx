@@ -110,6 +110,14 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/b2b-export-network"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  外贸 B2B 与科技研发合规专线
+                </a>
+              </li>
+              <li>
+                <a
                   href="/guides"
                   className="hover:text-blue-400 transition-colors"
                 >

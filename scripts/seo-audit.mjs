@@ -18,6 +18,7 @@ const htmlPages = [
   { file: "amazon-anti-association-ip.html", route: "/amazon-anti-association-ip", expectFaq: 4 },
   { file: "shopify-payment-network.html", route: "/shopify-payment-network", expectFaq: 4 },
   { file: "sd-wan-vs-vpn.html", route: "/sd-wan-vs-vpn", expectFaq: 4 },
+  { file: "b2b-export-network.html", route: "/b2b-export-network", expectFaq: 2 },
   { file: "compliance.html", route: "/compliance", expectFaq: 0 },
   { file: "privacy-policy.html", route: "/privacy-policy", expectFaq: 0 },
   { file: "terms-of-service.html", route: "/terms-of-service", expectFaq: 0 },
@@ -94,7 +95,7 @@ try {
 // 3. Verify sitemap.xml uses clean URLs and all resolve
 const sitemapXml = fs.readFileSync(path.join(BUILD_DIR, "sitemap.xml"), "utf-8");
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
-check(sitemapUrls.length >= 19, `Expected >= 19 URLs in sitemap.xml, found ${sitemapUrls.length}`);
+check(sitemapUrls.length >= 20, `Expected >= 20 URLs in sitemap.xml, found ${sitemapUrls.length}`);
 
 for (const loc of sitemapUrls) {
   check(loc.startsWith(SITE_ORIGIN), `Sitemap URL outside origin: ${loc}`);

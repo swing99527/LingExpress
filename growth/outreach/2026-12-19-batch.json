@@ -1,50 +1,44 @@
 [
   {
-    "company": "Cheriscon (创意时空)",
-    "email": "cheriscon@cheriscon.com",
-    "subject": "生态合作咨询：为 Cheriscon 的 Shopify Plus 出海客户提供合规专线与支付提速保障",
-    "body": "Cheriscon 商务团队您好：\n\n了解到贵司长期深耕中国出海品牌的 Shopify Plus 定制建站与 ERP 集成。很多出海品牌在独立站上线投流后，常因为国内团队使用不稳定代理登录 Shopify/PayPal/Stripe 后台，导致支付成功率下滑、广告账号风控或后台访问卡顿。\n\n我们是 LingExpress 灵思跨境专线，专注提供合规备案的 SD-WAN 跨境专线（30–50ms 低时延、2–5ms 抖动、每店独立固定 IP、G102 智能网关即插即用与 99.9% SLA）。\n\n希望能与贵司探讨轻量化生态合作：\n1. 为贵司交付的 Shopify Plus 客户提供专属「7 天免费试用 + 免费网络与 WebRTC 泄漏体检（https://lingexpress.cyber-router.com/network-check）」；\n2. 双方建立渠道推荐与联合案例互推机制，完全不与贵司建站业务冲突。\n\n如需了解详情，欢迎直接回复本邮件或添加商务顾问 QQ：258368913。\n\n祝商祺！\nLingExpress 商务合作团队"
+    "company": "深圳宠超级智能科技 (Petsuper / LIFETAIL)",
+    "email": "shilin@petsuper.com.cn",
+    "subject": "给 Petsuper 出海团队的一份免费跨境网络体检（解决独立站/TikTok 直播延迟与 IP 风控）",
+    "body": "您好，\n\n看到贵司（Petsuper / LIFETAIL）的智能宠物硬件产品在海外很受欢迎。国内团队在运营跨境独立站、Amazon 多店铺或做欧美 TikTok 直播展示喂食器/饮水机时，如果底层还在用普通 VPN，晚高峰很容易出现直播卡顿、海外后台加载慢或账号 IP 关联风险。\n\n我们是 LingExpress 灵思跨境专线，专门为深圳等出海工贸与品牌团队提供合法合规备案的 SD-WAN 跨境专线：\n- 30–50ms 低时延、2–5ms 超低抖动（直播首帧 < 2 秒、卡顿率 < 1%）；\n- 每店铺分配独立固定目标市场 IP，从网络底层防止账号关联；\n- 一台 G102 智能网关顺丰包邮即插即用，覆盖 5–30 台办公/直播设备；\n- 按月付费无长约（基础 ¥699/月，专业 ¥1,699/月支持 7 天免费试用）。\n\n您可以先用我们免费的纯浏览器体检工具测一下当前办公室到海外电商节点的延迟和 WebRTC 泄漏情况（零隐私上传）：\nhttps://lingexpress.cyber-router.com/network-check\n\n如果测出来延迟或抖动偏高，欢迎直接回复本邮件或加技术顾问 QQ：258368913，安排 7 天免费实测对比。"
   },
   {
-    "company": "TMO Group",
-    "email": "info@tmogroup.asia",
-    "subject": "Partnership Inquiry: Compliant China Cross-Border SD-WAN Infrastructure for TMO's E-Commerce Clients",
-    "body": "Hello TMO Group Partnership Team,\n\nWe follow TMO Group's enterprise cross-border e-commerce work across Asia and global markets. Many brands with China-based operations teams run into high latency, payment gateway friction, and multi-store IP risk when managing Shopify, Amazon, or live-commerce operations internationally.\n\nLingExpress provides registered, compliant enterprise SD-WAN dedicated lines from Mainland China (30-50ms RTT, 2-5ms jitter, dedicated static IPs per store, plug-and-play G102 gateway, 99.9%-99.95% SLA, ISO/IEC 27001 data centers).\n\nOverview (EN): https://lingexpress.cyber-router.com/en\nFree Browser Network & WebRTC Check: https://lingexpress.cyber-router.com/network-check\n\nWe would love to explore a referral or complementary infrastructure partnership where TMO clients receive a complimentary 7-day trial and network audit.\n\nBest regards,\nLingExpress Partnerships Team"
+    "company": "深圳艾瑞豆科技 (IRYDOOZE / KittyBOT)",
+    "email": "sales@irydooze.com",
+    "subject": "提升 KittyBOT 独立站支付稳定与海外运营速度：合规跨境专线 7 天免费试用",
+    "body": "您好，\n\n了解到贵司既做智能宠物硬件研发制造，又运营 KittyBOT 消费品牌独立站。很多深圳工贸一体 DTC 团队在投流放量阶段，常遇到国内登录 Shopify/PayPal/Stripe 后台卡顿、异地跳 IP 触发风控或 WhatsApp 询盘延迟问题。\n\nLingExpress 灵思跨境专线专为国内出海品牌提供合规备案 SD-WAN 专线 + 独立固定 IP + AI 多语言客服聚合，实测可将支付通道稳定性提升至 95%+、海外后台提速 5–10 倍，且一台 G102 网关插上网线全团队即可使用（无需专职网管）。\n\n可以先花 10 秒免费自测贵司当前跨境网络延迟与 WebRTC IP 泄漏状态：\nhttps://lingexpress.cyber-router.com/network-check\n\n独立站完整方案参考：https://lingexpress.cyber-router.com/shopify-payment-network\n如需安排 7 天免费试用，直接回复本邮件或联系 QQ：258368913 即可。"
   },
   {
-    "company": "Shoplazza (店匠)",
-    "email": "global_cs@shoplazza.com",
-    "subject": "生态服务商合作申请：LingExpress 合规跨境专线助力店匠独立站卖家提升支付与投流稳定性",
-    "body": "店匠（Shoplazza）生态合作团队您好：\n\n我是 LingExpress 灵思跨境专线商务负责人。我们面向跨境独立站与直播出海企业提供合规备案的 SD-WAN 跨境网络专线、独立固定 IP 及 AI 智能客服方案（帮助卖家将 PayPal/Stripe 支付稳定性提升至 95%+，海外后台提速 5–10 倍）。\n\n希望能申请对接贵司生态合作伙伴/服务商市场，为店匠商户提供：\n- 免费纯浏览器端「跨境网络与 WebRTC 泄漏在线体检」：https://lingexpress.cyber-router.com/network-check\n- 店匠卖家专属 7 天免费试用与首月 8 折权益。\n\n盼请转交贵司生态/渠道负责同事，感谢！可直接回复邮件或联系 QQ：258368913。"
+    "company": "MEB Outdoor",
+    "email": "peter@meboutdoor.com",
+    "subject": "Peter 您好：外贸团队稳定访问 Google / WhatsApp / Zoom 远程验厂的合规专线方案",
+    "body": "Peter 您好，\n\n看到贵司 MEB Outdoor 长期出口户外帐篷与露营装备。外贸业务团队日常用 Google 找客户、WhatsApp 跟单、Zoom 给海外买家视频看厂时，员工各自买普通 VPN 既容易卡顿掉线、又经常触发 WhatsApp 封号，还存在企业合规隐患。\n\nLingExpress 灵思跨境专线提供合法合规备案的 SD-WAN 企业办公专线：\n- 30–50ms 低时延，Zoom/Teams 视频验厂高清不卡顿；\n- 独立固定纯净 IP，降低 WhatsApp/LinkedIn 获客账号风控；\n- 一台 G102 智能网关即插即用覆盖全办公室（基础方案 ¥699/月支持 5–10 台设备，专业方案支持 10–30 台且享 7 天免费试用）。\n\n外贸企业专线详情：https://lingexpress.cyber-router.com/b2b-export-network\n免费网络体检工具：https://lingexpress.cyber-router.com/network-check\n\n如贵司外贸部有提速或合规替代 VPN 需求，欢迎回复邮件或联系 QQ：258368913，免费安排测试。"
   },
   {
-    "company": "Ueeshop",
-    "email": "sum@ueeshop.com",
-    "subject": "商务合作咨询：为 Ueeshop 独立站卖家提供合规跨境专线与独立固定 IP 配套权益",
-    "body": "Ueeshop 商务负责老师您好：\n\n了解到 Ueeshop 服务了大量中国外贸与跨境独立站卖家。卖家建站上线后，普遍需要稳定合规的海外网络环境来保障 PayPal/Stripe 后台安全、Meta/Google 广告投放稳定以及 WhatsApp 客户实时沟通。\n\nLingExpress 灵思跨境专线提供即插即用的合规 SD-WAN 专线（30–50ms 时延、独立固定 IP、99.9% SLA），支持按月付费和 7 天免费试用（方案详情：https://lingexpress.cyber-router.com/shopify-payment-network）。\n\n诚邀探讨与贵司的渠道联推或客户增值权益合作，欢迎回复邮件或加 QQ：258368913 进一步沟通。"
+    "company": "深圳图美科技 (TOUMEI)",
+    "email": "info@toumeipro.com",
+    "subject": "给图美科技出海团队：合规备案企业跨境专线（替代个人 VPN，7 天免费实测）",
+    "body": "图美科技负责同事您好，\n\n了解到贵司的智能便携投影仪远销海外，深圳团队日常涉及海外电商平台运营、大客户视频演示及 Google/社媒推广。普通共享 VPN 不仅高峰期波动大（150–200ms），还容易引发多店铺关联或 WhatsApp 账号异常。\n\nLingExpress 灵思跨境专线为深圳出海制造与电商企业提供合规备案 SD-WAN 专线（30–50ms 时延、独立固定 IP、G102 硬件网关覆盖全办公室、99.9% SLA 保障），按月付费无长约，支持 7 天免费试用与无理由退款。\n\n先免费测一下当前办公网络到海外核心节点的延迟与抖动：\nhttps://lingexpress.cyber-router.com/network-check\n\n如需获取针对贵司团队规模的报价与试用设备，请回复邮件或加 QQ：258368913。"
   },
   {
-    "company": "Lingxing ERP (领星)",
-    "email": "info@lingxing.com",
-    "subject": "生态互补合作：为领星 Amazon 多店铺卖家提供底层合规 SD-WAN 与独立固定 IP 防关联方案",
-    "body": "领星（Lingxing）商务生态团队您好：\n\n领星 ERP 服务了众多中大型 Amazon 多店铺卖家。在实际运营中，除了 ERP 管理与浏览器隔离外，底层出口 IP 的纯净度与稳定性（防止多店关联封号与 Seller Central 卡顿）也是卖家高频刚需。\n\nLingExpress 灵思跨境专线专为多店铺矩阵提供「每店独享固定 IP + 合规备案 SD-WAN 专线 + G102 智能网关路由级隔离」（已助力 12 店以上矩阵实现半年零封号，详情：https://lingexpress.cyber-router.com/amazon-anti-association-ip）。\n\n希望能与贵司渠道/生态部门探讨联合权益或客户推荐合作，为领星客户提供免费网络防关联体检与 7 天试用。盼复，或直接联系 QQ：258368913。"
+    "company": "深圳盛业科技 (Valdus)",
+    "email": "marketing@valdus.com",
+    "subject": "Valdus 海外营销团队参考：低延迟 TikTok 直播与社媒投放合规跨境专线",
+    "body": "Valdus 市场营销团队您好，\n\n智能穿戴与蓝牙音频是 TikTok 直播、独立站投流和海外达人建联最卷的赛道之一。深圳很多出海营销团队在跑 Meta/Google 广告后台、WhatsApp 建联或做海外直播时，常被普通代理的高抖动（20–30ms）和脏 IP 拖累转化甚至触发广告户风控。\n\nLingExpress 灵思跨境专线采用全球 30+ 节点合规 SD-WAN 专线（30–50ms 时延、2–5ms 抖动）+ 独立固定目标市场 IP，一台 G102 网关即插即用，专业方案支持 7 天免费试用与 A/B 实测对比。\n\n免费 10 秒测速 & WebRTC 泄漏检测：https://lingexpress.cyber-router.com/network-check\nTikTok 直播专线详情：https://lingexpress.cyber-router.com/tiktok-live-line\n\n如需免费试用，欢迎直接回复或联系 QQ：258368913。"
   },
   {
-    "company": "Hubstudio",
-    "email": "support@hubstudio.com",
-    "subject": "产品生态合作：指纹浏览器 + LingExpress 合规 SD-WAN 独立固定 IP 联合防关联方案",
-    "body": "Hubstudio 商务合作团队您好：\n\n指纹浏览器解决的是浏览器环境指纹隔离，而很多跨境卖家仍因搭配了不稳定的共享代理或普通 VPN，导致 WebRTC 泄漏、延迟飙升或账号连坐风控。\n\nLingExpress 灵思跨境专线专注于网络底层：提供合规备案 SD-WAN 专线（30–50ms 低时延、2–5ms 抖动）与每店铺独立固定 IP，与 Hubstudio 在产品上 100% 互补、零竞争。\n\n我们希望探讨：\n1. 成为 Hubstudio 推荐的合规专线/独立 IP 生态伙伴；\n2. 在我们的《Amazon 防关联自查清单》与免费检测页（https://lingexpress.cyber-router.com/network-check）中互相推荐联合方案。\n\n麻烦协助转交贵司 BD/商务合作负责人，感谢！联系方式：lingexpress@cyber-router.com / QQ：258368913。"
+    "company": "广州 ATM Wigs",
+    "email": "contact@atmwigs.com",
+    "subject": "假发独立站与 TikTok 直播防卡顿/防支付风控：合规独立固定 IP 专线 7 天免费试用",
+    "body": "广州 ATM Wigs 运营负责老师您好，\n\n假发品类客单价高，非常依赖 TikTok 直播间高清展示发质以及 Shopify + PayPal/Stripe 顺畅收款。很多广州假发独立站团队反映，用普通代理经常遇到直播画面模糊掉帧、观众秒退，或者 PayPal 频繁异地验证导致掉单。\n\nLingExpress 灵思跨境专线专为跨境直播与独立站打造：\n- 直播首帧 < 2 秒、互动延迟 < 200ms、卡顿率 < 1%；\n- 独立固定美国/欧洲原生匹配 IP，PayPal/Stripe 支付稳定性提升至 95%+；\n- G102 智能网关顺丰包邮，插电连 Wi-Fi 即可让直播手机和电脑全员提速；\n- 按月付费，专业方案提供 7 天免费试用。\n\n欢迎先免费自测当前网络延迟与 WebRTC 泄漏：https://lingexpress.cyber-router.com/network-check\n如需安排免费试播对比，请回复本邮件或加 QQ：258368913。"
   },
   {
-    "company": "FastMoss",
-    "email": "info@fastmoss.com",
-    "subject": "生态合作咨询：为 FastMoss TikTok 直播与 MCN 卖家提供低延迟合规直播专线",
-    "body": "FastMoss 商务合作团队您好：\n\nFastMoss 聚集了大量高活跃度的 TikTok Shop 卖家与直播 MCN 团队。我们在服务 500+ 跨境电商客户时发现，TikTok 直播团队最头疼的痛点之一就是晚高峰推流卡顿、互动延迟高以及共享 IP 触发的直播间限流。\n\nLingExpress 灵思跨境专线提供合规 SD-WAN 直播专线（首帧 < 2 秒、互动延迟 < 200ms、卡顿率 < 1%、每直播间独立固定 IP、支持 7 天免费试用），并上线了免费网络体检工具（https://lingexpress.cyber-router.com/network-check）与直播 OBS 参数手册（https://lingexpress.cyber-router.com/guide-tiktok-obs）。\n\n希望能与贵司探讨会员增值权益、内容联名或生态服务商合作，欢迎回复本邮件或联系 QQ：258368913。"
-  },
-  {
-    "company": "Dianxiaomi (店小秘)",
-    "email": "bd@dianxiaomi.com",
-    "subject": "BD 生态合作：LingExpress 合规跨境专线 × 店小秘多平台卖家增值权益合作",
-    "body": "店小秘 BD 团队您好：\n\n店小秘覆盖了海量 Amazon、Shopify、TikTok Shop 等多平台跨境卖家。卖家在多平台运营中，常面临后台加载慢、多店铺 IP 关联风险与海外直播卡顿问题。\n\nLingExpress 灵思跨境专线提供企业级合规 SD-WAN 专线、每店独立固定 IP、G102 即插即用智能网关与 99.9% SLA 保障（官网：https://lingexpress.cyber-router.com/），按月付费且支持 7 天免费试用与无理由退款。\n\n诚邀与贵司探讨生态入驻、客户专属试用权益或渠道分润合作，期待回复或加 QQ：258368913 详聊！"
+    "company": "宁波丰雅电器 (nbfengya)",
+    "email": "michelle@nbfengya.com",
+    "subject": "Michelle 您好：宁波外贸团队合规访问 Google / WhatsApp / 海外客户会议专线方案",
+    "body": "Michelle 您好，\n\n看到贵司丰雅电器在厨房小家电出口领域深耕多年。外贸业务部日常开发海外客户（Google、LinkedIn、WhatsApp）以及和欧美买家 Zoom 视频看样时，如果依赖不稳定个人 VPN，既影响开发效率又存在账号风控与企业合规压力。\n\nLingExpress 灵思跨境专线面向国内出口制造企业提供合规备案 SD-WAN 办公专线（30–50ms 低时延、独立固定 IP、G102 智能网关插上网线覆盖 5–30 台办公电脑、99.9% SLA），月付 ¥699 起，支持 7 天免费试用与无理由退款。\n\n外贸 B2B 专线方案：https://lingexpress.cyber-router.com/b2b-export-network\n免费网络测速工具：https://lingexpress.cyber-router.com/network-check\n\n如有试用或对比测试需求，欢迎随时回复邮件或联系技术顾问 QQ：258368913。"
   }
 ]

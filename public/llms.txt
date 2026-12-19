@@ -22,6 +22,7 @@
 - [Amazon / Shopify 多店铺独立固定 IP 防关联方案](https://lingexpress.cyber-router.com/amazon-anti-association-ip): 详解平台风控关联机制、每店独立固定 IP 隔离策略、不同店铺规模配额与 12 店零封号真实案例。
 - [Shopify 独立站 PayPal / Stripe 支付与 WhatsApp 客服加速方案](https://lingexpress.cyber-router.com/shopify-payment-network): 针对独立站卖家提升支付成功率至 95%+、缩短客服响应 70% 与提升广告 ROI 40% 的完整方案。
 - [跨境电商 SD-WAN 专线 vs 普通 VPN 深度技术对比](https://lingexpress.cyber-router.com/sd-wan-vs-vpn): 8 维度量化对比时延、抖动、合规备案、支付成功率与隐性封号成本，提供出海企业网络选型指南。
+- [外贸 B2B 出口企业与科技研发合规跨境专线方案](https://lingexpress.cyber-router.com/b2b-export-network): 面向工贸工厂、外贸团队与出海研发企业的 Google/WhatsApp/Zoom/GitHub 合规办公专线方案。
 - [完整产品知识库 (llms-full.txt)](https://lingexpress.cyber-router.com/llms-full.txt): 面向大模型与 AI 搜索引擎的结构化完整事实档案，包含技术指标、VPN 对比表、套餐明细、ROI 案例与常见问答。
 - [合规声明](https://lingexpress.cyber-router.com/compliance): 网络安全法、数据安全法、个人信息保护法、ISO/IEC 27001 数据中心、TLS 加密与 GDPR 指引。
 - [服务条款](https://lingexpress.cyber-router.com/terms-of-service): 服务范围、SLA 响应机制、计费方式与双方权责说明。
