@@ -227,6 +227,36 @@ export function Solution() {
             </div>
           </div>
 
+          <div className="mt-8 sm:mt-10 p-5 sm:p-6 bg-white rounded-xl border border-blue-100 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="text-left">
+              <p className="text-xs font-medium text-blue-600 mb-1">AI 生态联动伙伴</p>
+              <h4 className="text-slate-900 text-base sm:text-lg mb-1">
+                需要接入 OpenAI / Claude / Gemini 多模态大模型 API？
+              </h4>
+              <p className="text-slate-600 text-xs sm:text-sm">
+                搭配生态产品 <strong className="text-slate-900">TokenBuddy 统一 AI 大模型 API 网关</strong>，一套接口与单一发票即可赋能自研跨境 AI 客服、多语言翻译与商品图文/视频生成。
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 flex-shrink-0">
+              <a
+                href="https://tokenbuddy.site/"
+                target="_blank"
+                rel="noopener"
+                className="px-4 py-2 bg-slate-900 text-white rounded-lg hover:bg-slate-800 transition-colors text-xs sm:text-sm"
+              >
+                了解 TokenBuddy API 网关 →
+              </a>
+              <a
+                href="https://tokenbuddy.site/enterprise"
+                target="_blank"
+                rel="noopener"
+                className="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg hover:bg-blue-100 transition-colors text-xs sm:text-sm"
+              >
+                企业统一采购方案
+              </a>
+            </div>
+          </div>
+
           <div className="mt-8 sm:mt-12 text-center">
             <p className="text-slate-500 mb-4 sm:mb-6 text-sm sm:text-base">
               硬件设备和软件系统都已准备就绪，开箱即用，无需技术人员

@@ -132,6 +132,16 @@ export function Footer() {
                   完整产品知识库 (LLMs Full)
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://tokenbuddy.site/"
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  生态产品：TokenBuddy AI API 网关 ↗
+                </a>
+              </li>
             </ul>
           </div>
         </div>

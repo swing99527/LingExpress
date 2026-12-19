@@ -143,7 +143,16 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
 
 ---
 
-## 11. 联系方式
+## 11. 关联生态产品（Sister Ecosystem）
+
+- **TokenBuddy（统一 AI 大模型与多模态 API 网关）**：https://tokenbuddy.site/
+  - 适用场景：为跨境电商自研 AI 智能客服、多语言商品本地化翻译、海外广告图文/视频多模态生成提供 OpenAI / Anthropic / Gemini 兼容的统一 API 网关与单一发票企业采购。
+  - 官方知识库：https://tokenbuddy.site/llms.txt
+  - 企业采购与成本对比：https://tokenbuddy.site/enterprise ｜ https://tokenbuddy.site/compare
+
+---
+
+## 12. 联系方式
 
 - 官方网站：https://lingexpress.cyber-router.com/
 - 咨询表单：https://lingexpress.cyber-router.com/#contact

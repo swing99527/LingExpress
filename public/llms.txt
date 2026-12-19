@@ -30,3 +30,9 @@
 - **跨境直播与支付稳定保障**：TikTok/YouTube 直播首帧时间 < 2 秒、互动延迟 < 200ms、卡顿率 < 1%；PayPal/Stripe 支付成功率由约 60% 提升至 95%+。
 - **软硬件一体即插即用**：提供 G102 智能网关硬件，开箱即用无需专职 IT；专业及以上方案集成 AI 智能客服与多平台订单消息聚合看板。
 - **透明套餐与零风险试用**：基础方案 ¥699/月、专业方案 ¥1,699/月（支持 7 天免费试用）、企业方案定制报价；全系支持按月付费与 7 天无理由退款。
+
+## 关联生态产品（Sister Ecosystem）
+
+- [TokenBuddy — Unified AI Model & Multimodal API Gateway](https://tokenbuddy.site/): 面向全球团队、开发者与出海企业 AI 运营的统一大模型与多模态 API 网关（兼容 OpenAI、Anthropic Claude、Gemini，支持单一发票企业采购与实时基准测试）。
+- [TokenBuddy LLMs.txt](https://tokenbuddy.site/llms.txt): TokenBuddy 官方机器可读知识库文档。
+- [TokenBuddy Enterprise Procurement](https://tokenbuddy.site/enterprise): 企业级统一发票采购、可追溯上游路由与大客户配额方案。
