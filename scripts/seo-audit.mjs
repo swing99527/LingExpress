@@ -6,6 +6,9 @@ const BUILD_DIR = path.resolve(process.cwd(), "build");
 
 const htmlPages = [
   { file: "index.html", route: "/", expectFaq: 8, isHome: true },
+  { file: "en.html", route: "/en", expectFaq: 4 },
+  { file: "network-check.html", route: "/network-check", expectFaq: 3 },
+  { file: "roi-calculator.html", route: "/roi-calculator", expectFaq: 3 },
   { file: "tiktok-live-line.html", route: "/tiktok-live-line", expectFaq: 4 },
   { file: "amazon-anti-association-ip.html", route: "/amazon-anti-association-ip", expectFaq: 4 },
   { file: "shopify-payment-network.html", route: "/shopify-payment-network", expectFaq: 4 },
@@ -75,7 +78,7 @@ try {
 // 3. Verify sitemap.xml uses clean URLs (no .html 308 redirects on Cloudflare Pages) and all resolve
 const sitemapXml = fs.readFileSync(path.join(BUILD_DIR, "sitemap.xml"), "utf-8");
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
-check(sitemapUrls.length >= 10, `Expected >= 10 URLs in sitemap.xml, found ${sitemapUrls.length}`);
+check(sitemapUrls.length >= 13, `Expected >= 13 URLs in sitemap.xml, found ${sitemapUrls.length}`);
 
 for (const loc of sitemapUrls) {
   check(loc.startsWith(SITE_ORIGIN), `Sitemap URL outside origin: ${loc}`);
@@ -147,7 +150,7 @@ for (const page of htmlPages) {
 
   // All local /images/*, /assets/*, and clean page routes exist
   const localRefs = [
-    ...html.matchAll(/(?:src|href)=["'](\/(?:images|assets)\/[^"'#?]+|\/(?:tiktok-live-line|amazon-anti-association-ip|shopify-payment-network|sd-wan-vs-vpn|compliance|privacy-policy|terms-of-service|llms\.txt|llms-full\.txt|sitemap\.xml))["']/gi),
+    ...html.matchAll(/(?:src|href)=["'](\/(?:images|assets)\/[^"'#?]+|\/(?:en|network-check|roi-calculator|tiktok-live-line|amazon-anti-association-ip|shopify-payment-network|sd-wan-vs-vpn|compliance|privacy-policy|terms-of-service|llms\.txt|llms-full\.txt|sitemap\.xml))["']/gi),
   ];
   for (const ref of localRefs) {
     check(Boolean(resolveRouteToBuildFile(ref[1])), `${page.file}: broken local link/asset ${ref[1]}`);

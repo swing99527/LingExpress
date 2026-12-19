@@ -65,7 +65,7 @@ export function Navigation() {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-5">
             {navItems.map((item) => (
               <a
                 key={item.id}
@@ -76,6 +76,19 @@ export function Navigation() {
                 {item.label}
               </a>
             ))}
+            <a
+              href="/network-check"
+              className="text-blue-600 hover:text-blue-700 transition-colors text-sm font-medium"
+            >
+              免费测速体检
+            </a>
+            <a
+              href="/en"
+              hrefLang="en"
+              className="text-gray-500 hover:text-blue-600 transition-colors text-xs border border-gray-300 rounded px-2 py-1"
+            >
+              EN
+            </a>
             <Button className="bg-orange-500 hover:bg-orange-600" asChild>
               <a href="#contact" onClick={(event) => handleAnchorNavigation(event, "contact")}>
                 获取专属方案
@@ -109,6 +122,25 @@ export function Navigation() {
                 {item.label}
               </a>
             ))}
+            <a
+              href="/network-check"
+              className="block w-full text-left py-3 text-blue-600 hover:text-blue-700 transition-colors text-sm font-medium"
+            >
+              免费网络体检工具
+            </a>
+            <a
+              href="/roi-calculator"
+              className="block w-full text-left py-3 text-blue-600 hover:text-blue-700 transition-colors text-sm font-medium"
+            >
+              跨境专线 ROI 计算器
+            </a>
+            <a
+              href="/en"
+              hrefLang="en"
+              className="block w-full text-left py-3 text-gray-600 hover:text-blue-600 transition-colors text-sm"
+            >
+              English Version
+            </a>
             <Button className="w-full mt-4 bg-orange-500 hover:bg-orange-600" asChild>
               <a href="#contact" onClick={(event) => handleAnchorNavigation(event, "contact")}>
                 获取专属方案

@@ -4,16 +4,42 @@
   <url>
     <loc>https://lingexpress.cyber-router.com/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lingexpress.cyber-router.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/" />
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lingexpress.cyber-router.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lingexpress.cyber-router.com/en" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/" />
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lingexpress.cyber-router.com/network-check</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/network-check" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/network-check" />
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lingexpress.cyber-router.com/roi-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/roi-calculator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/roi-calculator" />
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/tiktok-live-line</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/tiktok-live-line" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/tiktok-live-line" />
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -21,7 +47,7 @@
     <loc>https://lingexpress.cyber-router.com/amazon-anti-association-ip</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/amazon-anti-association-ip" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/amazon-anti-association-ip" />
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -29,7 +55,7 @@
     <loc>https://lingexpress.cyber-router.com/shopify-payment-network</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/shopify-payment-network" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/shopify-payment-network" />
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -37,37 +63,37 @@
     <loc>https://lingexpress.cyber-router.com/sd-wan-vs-vpn</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lingexpress.cyber-router.com/sd-wan-vs-vpn" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lingexpress.cyber-router.com/sd-wan-vs-vpn" />
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/llms.txt</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/llms-full.txt</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/compliance</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/privacy-policy</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://lingexpress.cyber-router.com/terms-of-service</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

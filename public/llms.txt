@@ -11,6 +11,9 @@
 ## 核心页面与专题文档
 
 - [官网首页（产品、对比、案例、套餐、部署与FAQ）](https://lingexpress.cyber-router.com/): 完整介绍 LingExpress SD-WAN 跨境专线、独立固定 IP 防关联、AI 智能客服、套餐价格与 14 天部署流程。
+- [English Official Page](https://lingexpress.cyber-router.com/en): Official English overview of LingExpress compliant China cross-border SD-WAN, dedicated static IPs, pricing, and SLA.
+- [免费在线工具：跨境网络与 WebRTC IP 泄漏体检](https://lingexpress.cyber-router.com/network-check): 纯浏览器端免费测速海外电商/支付边缘节点延迟与抖动，检测 WebRTC IP 泄漏与环境时区一致性。
+- [免费在线工具：跨境网络损失与专线 ROI 计算器](https://lingexpress.cyber-router.com/roi-calculator): 量化测算直播卡顿、支付超时与封号风控导致的月度损失及升级合规专线的回本周期。
 - [TikTok / YouTube 跨境直播专线解决方案](https://lingexpress.cyber-router.com/tiktok-live-line): 深入解析跨境直播卡顿成因、首帧 < 2 秒 / 互动延迟 < 200ms / 卡顿率 < 1% 的直播专线架构与直播间 IP 隔离方案。
 - [Amazon / Shopify 多店铺独立固定 IP 防关联方案](https://lingexpress.cyber-router.com/amazon-anti-association-ip): 详解平台风控关联机制、每店独立固定 IP 隔离策略、不同店铺规模配额与 12 店零封号真实案例。
 - [Shopify 独立站 PayPal / Stripe 支付与 WhatsApp 客服加速方案](https://lingexpress.cyber-router.com/shopify-payment-network): 针对独立站卖家提升支付成功率至 95%+、缩短客服响应 70% 与提升广告 ROI 40% 的完整方案。

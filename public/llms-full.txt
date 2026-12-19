@@ -128,8 +128,11 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
 
 ---
 
-## 10. 官方深度专题页面索引
+## 10. 官方深度专题、免费工具与多语言页面索引
 
+- **English Official Page**：https://lingexpress.cyber-router.com/en
+- **免费跨境网络质量 & WebRTC IP 泄漏在线体检工具**：https://lingexpress.cyber-router.com/network-check
+- **免费跨境电商网络损失 & 专线 ROI 在线计算器**：https://lingexpress.cyber-router.com/roi-calculator
 - **TikTok / YouTube 跨境直播专线方案**：https://lingexpress.cyber-router.com/tiktok-live-line
 - **Amazon / Shopify 多店铺独立固定 IP 防关联方案**：https://lingexpress.cyber-router.com/amazon-anti-association-ip
 - **独立站 PayPal / Stripe 支付优化与 WhatsApp 客服专线方案**：https://lingexpress.cyber-router.com/shopify-payment-network

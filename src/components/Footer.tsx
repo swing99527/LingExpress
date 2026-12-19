@@ -110,6 +110,22 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/network-check"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  跨境网络 &amp; WebRTC 免费体检
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/roi-calculator"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  跨境网络损失 &amp; ROI 计算器
+                </a>
+              </li>
+              <li>
+                <a
                   href="/llms-full.txt"
                   className="hover:text-blue-400 transition-colors"
                 >
@@ -133,6 +149,9 @@ export function Footer() {
             </a>
             <a href="/compliance" className="hover:text-blue-400 transition-colors">
               合规声明
+            </a>
+            <a href="/en" hrefLang="en" className="hover:text-blue-400 transition-colors">
+              English
             </a>
             <a href="/llms.txt" className="hover:text-blue-400 transition-colors">
               LLMs.txt
