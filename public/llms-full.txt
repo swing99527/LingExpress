@@ -131,6 +131,12 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
 ## 10. 官方深度专题、免费工具与多语言页面索引
 
 - **English Official Page**：https://lingexpress.cyber-router.com/en
+- **繁體中文官方頁**：https://lingexpress.cyber-router.com/zh-tw
+- **跨境网络实战指南中心**：https://lingexpress.cyber-router.com/guides
+  - TikTok 直播 OBS 推流参数与抖动排查手册：https://lingexpress.cyber-router.com/guide-tiktok-obs
+  - 2026 Amazon 多店铺防关联完整自查清单：https://lingexpress.cyber-router.com/guide-amazon-checklist
+  - Shopify 独立站 PayPal/Stripe 支付风控与提速指南：https://lingexpress.cyber-router.com/guide-payment-risk
+- **RSS 订阅源**：https://lingexpress.cyber-router.com/rss.xml
 - **免费跨境网络质量 & WebRTC IP 泄漏在线体检工具**：https://lingexpress.cyber-router.com/network-check
 - **免费跨境电商网络损失 & 专线 ROI 在线计算器**：https://lingexpress.cyber-router.com/roi-calculator
 - **TikTok / YouTube 跨境直播专线方案**：https://lingexpress.cyber-router.com/tiktok-live-line
@@ -157,3 +163,4 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
 - 官方网站：https://lingexpress.cyber-router.com/
 - 咨询表单：https://lingexpress.cyber-router.com/#contact
 - 商务与合规邮箱：lingexpress@cyber-router.com
+- 客服与技术顾问 QQ：258368913

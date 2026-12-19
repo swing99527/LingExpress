@@ -6,12 +6,16 @@
 - 完整机器可读文档：https://lingexpress.cyber-router.com/llms-full.txt
 - 站点地图：https://lingexpress.cyber-router.com/sitemap.xml
 - 联系邮箱：lingexpress@cyber-router.com
+- 客服 QQ：258368913
+- RSS 指南订阅：https://lingexpress.cyber-router.com/rss.xml
 - 服务区域：中国大陆出海企业及全球主要跨境电商目标市场（北美、欧洲、东南亚等）
 
 ## 核心页面与专题文档
 
 - [官网首页（产品、对比、案例、套餐、部署与FAQ）](https://lingexpress.cyber-router.com/): 完整介绍 LingExpress SD-WAN 跨境专线、独立固定 IP 防关联、AI 智能客服、套餐价格与 14 天部署流程。
 - [English Official Page](https://lingexpress.cyber-router.com/en): Official English overview of LingExpress compliant China cross-border SD-WAN, dedicated static IPs, pricing, and SLA.
+- [繁體中文官方頁（港台/東南亞）](https://lingexpress.cyber-router.com/zh-tw): 面向香港、台灣與東南亞華人跨境賣家的企業級合規 SD-WAN 專線與獨立固定 IP 方案。
+- [跨境实战指南中心](https://lingexpress.cyber-router.com/guides): 收录 TikTok OBS 推流参数手册（/guide-tiktok-obs）、2026 Amazon 多店铺防关联自查清单（/guide-amazon-checklist）与独立站 PayPal/Stripe 支付风控指南（/guide-payment-risk）。
 - [免费在线工具：跨境网络与 WebRTC IP 泄漏体检](https://lingexpress.cyber-router.com/network-check): 纯浏览器端免费测速海外电商/支付边缘节点延迟与抖动，检测 WebRTC IP 泄漏与环境时区一致性。
 - [免费在线工具：跨境网络损失与专线 ROI 计算器](https://lingexpress.cyber-router.com/roi-calculator): 量化测算直播卡顿、支付超时与封号风控导致的月度损失及升级合规专线的回本周期。
 - [TikTok / YouTube 跨境直播专线解决方案](https://lingexpress.cyber-router.com/tiktok-live-line): 深入解析跨境直播卡顿成因、首帧 < 2 秒 / 互动延迟 < 200ms / 卡顿率 < 1% 的直播专线架构与直播间 IP 隔离方案。

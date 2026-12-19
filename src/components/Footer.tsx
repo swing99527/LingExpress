@@ -110,6 +110,14 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/guides"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  跨境实战指南中心
+                </a>
+              </li>
+              <li>
+                <a
                   href="/network-check"
                   className="hover:text-blue-400 transition-colors"
                 >
@@ -160,8 +168,14 @@ export function Footer() {
             <a href="/compliance" className="hover:text-blue-400 transition-colors">
               合规声明
             </a>
+            <a href="/zh-tw" hrefLang="zh-TW" className="hover:text-blue-400 transition-colors">
+              繁體中文
+            </a>
             <a href="/en" hrefLang="en" className="hover:text-blue-400 transition-colors">
               English
+            </a>
+            <a href="/rss.xml" className="hover:text-blue-400 transition-colors">
+              RSS
             </a>
             <a href="/llms.txt" className="hover:text-blue-400 transition-colors">
               LLMs.txt

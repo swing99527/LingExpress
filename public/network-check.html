@@ -25,7 +25,7 @@
       property="og:description"
       content="10 秒免费自测跨境延迟、网络抖动、WebRTC IP 泄漏与环境时区一致性，快速定位 TikTok 直播卡顿与多店铺关联风险。"
     />
-    <meta property="og:image" content="https://lingexpress.cyber-router.com/og-image.png" />
+    <meta property="og:image" content="https://lingexpress.cyber-router.com/og/network-check.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -34,7 +34,7 @@
       name="twitter:description"
       content="浏览器端即开即测：海外电商节点时延/抖动、WebRTC 泄漏与时区语言一致性一键诊断。"
     />
-    <meta name="twitter:image" content="https://lingexpress.cyber-router.com/og-image.png" />
+    <meta name="twitter:image" content="https://lingexpress.cyber-router.com/og/network-check.png" />
     <link rel="canonical" href="https://lingexpress.cyber-router.com/network-check" />
     <link rel="alternate" href="https://lingexpress.cyber-router.com/network-check" hreflang="zh-CN" />
     <link rel="alternate" href="https://lingexpress.cyber-router.com/network-check" hreflang="x-default" />
@@ -248,7 +248,7 @@
             <h3 style="margin-top:0;">诊断结论与优化建议</h3>
             <p id="adviceText" style="margin:0 0 12px;"></p>
             <div class="actions">
-              <a href="/#contact" class="btn-cta">带着报告免费咨询技术顾问（7 天免费试用） →</a>
+              <a id="consultLink" href="/#contact?source=network-check" class="btn-cta">带着报告免费咨询技术顾问（7 天免费试用） →</a>
               <a href="/roi-calculator" class="btn-ghost">测算我的网络月损失与回本周期 →</a>
             </div>
           </div>
@@ -521,6 +521,12 @@
             `结论：${adviceText.textContent}`,
             "工具地址：https://lingexpress.cyber-router.com/network-check"
           ].join("\n");
+
+          const consultLink = document.getElementById("consultLink");
+          if (consultLink) {
+            const summaryNote = `网络体检评分 ${score}/100，平均延迟 ${avgRtt ?? "超时"}ms，抖动 ${avgJitter ?? "-"}ms，WebRTC：${webrtcVal.textContent}`;
+            consultLink.href = `/#contact?source=network-check&problem=${encodeURIComponent("平台访问")}&note=${encodeURIComponent(summaryNote)}`;
+          }
 
           copyBtn.disabled = false;
           runBtn.disabled = false;

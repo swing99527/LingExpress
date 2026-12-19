@@ -1,0 +1,72 @@
+name: SEO & GEO CI Gate + Daily Health Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Run daily at 01:30 UTC (09:30 Beijing Time)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  build-and-seo-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build client + SSR prerender + SEO/GEO audit
+        run: npm run build
+
+  live-health-and-indexnow:
+    needs: build-and-seo-audit
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Wait for Cloudflare Pages deploy on push
+        if: github.event_name == 'push'
+        run: sleep 75
+
+      - name: Verify live production endpoints return HTTP 200
+        run: |
+          node -e '
+            const fs = require("fs");
+            const xml = fs.readFileSync("public/sitemap.xml", "utf8");
+            const urls = [...xml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map(m => m[1]);
+            (async () => {
+              let failed = false;
+              for (const u of urls) {
+                const r = await fetch(u, { redirect: "manual" });
+                console.log(r.status, u);
+                if (r.status !== 200) failed = true;
+              }
+              const homeHtml = await (await fetch("https://lingexpress.cyber-router.com/")).text();
+              if (!homeHtml.includes("id=\"hero-heading\"") || !homeHtml.includes("id=\"faq\"")) {
+                console.error("Home page missing prerendered HTML!");
+                failed = true;
+              }
+              if (failed) process.exit(1);
+            })();
+          '
+
+      - name: Submit live URLs to IndexNow on push/manual
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: npm run seo:indexnow

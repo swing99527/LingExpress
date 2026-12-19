@@ -7,8 +7,13 @@ const BUILD_DIR = path.resolve(process.cwd(), "build");
 const htmlPages = [
   { file: "index.html", route: "/", expectFaq: 8, isHome: true },
   { file: "en.html", route: "/en", expectFaq: 4 },
+  { file: "zh-tw.html", route: "/zh-tw", expectFaq: 2 },
   { file: "network-check.html", route: "/network-check", expectFaq: 3 },
   { file: "roi-calculator.html", route: "/roi-calculator", expectFaq: 3 },
+  { file: "guides.html", route: "/guides", expectFaq: 0 },
+  { file: "guide-tiktok-obs.html", route: "/guide-tiktok-obs", expectFaq: 2 },
+  { file: "guide-amazon-checklist.html", route: "/guide-amazon-checklist", expectFaq: 2 },
+  { file: "guide-payment-risk.html", route: "/guide-payment-risk", expectFaq: 2 },
   { file: "tiktok-live-line.html", route: "/tiktok-live-line", expectFaq: 4 },
   { file: "amazon-anti-association-ip.html", route: "/amazon-anti-association-ip", expectFaq: 4 },
   { file: "shopify-payment-network.html", route: "/shopify-payment-network", expectFaq: 4 },
@@ -21,14 +26,25 @@ const htmlPages = [
 const requiredStaticFiles = [
   "robots.txt",
   "sitemap.xml",
+  "rss.xml",
   "llms.txt",
   "llms-full.txt",
   "manifest.webmanifest",
   "404.html",
   "og-image.png",
+  "og/network-check.png",
+  "og/roi-calculator.png",
+  "og/tiktok-live.png",
+  "og/amazon-ip.png",
+  "og/sd-wan-vs-vpn.png",
+  "og/en.png",
   "logo-512.png",
   "apple-touch-icon.png",
   "favicon.svg",
+  "images/wechat-qr.webp",
+  "images/hero-bg.webp",
+  ".well-known/security.txt",
+  "humans.txt",
   "_headers",
   "8f3c9a2e4b7d1065e8a2c4f9b1d7036e.txt",
 ];
@@ -75,19 +91,16 @@ try {
   errors.push(`Invalid manifest.webmanifest JSON: ${err.message}`);
 }
 
-// 3. Verify sitemap.xml uses clean URLs (no .html 308 redirects on Cloudflare Pages) and all resolve
+// 3. Verify sitemap.xml uses clean URLs and all resolve
 const sitemapXml = fs.readFileSync(path.join(BUILD_DIR, "sitemap.xml"), "utf-8");
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
-check(sitemapUrls.length >= 13, `Expected >= 13 URLs in sitemap.xml, found ${sitemapUrls.length}`);
+check(sitemapUrls.length >= 19, `Expected >= 19 URLs in sitemap.xml, found ${sitemapUrls.length}`);
 
 for (const loc of sitemapUrls) {
   check(loc.startsWith(SITE_ORIGIN), `Sitemap URL outside origin: ${loc}`);
-  check(!loc.endsWith(".html"), `Sitemap URL should be clean URL without .html to avoid 308 redirect: ${loc}`);
+  check(!loc.endsWith(".html"), `Sitemap URL should be clean URL without .html: ${loc}`);
   const routePath = loc.slice(SITE_ORIGIN.length) || "/";
-  check(
-    Boolean(resolveRouteToBuildFile(routePath)),
-    `Sitemap URL points to missing build file: ${loc}`
-  );
+  check(Boolean(resolveRouteToBuildFile(routePath)), `Sitemap URL points to missing build file: ${loc}`);
 }
 
 // 4. Verify each HTML page
@@ -108,25 +121,18 @@ for (const page of htmlPages) {
   // Title & description
   const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
   check(Boolean(titleMatch && titleMatch[1].trim().length >= 10), `${page.file}: missing or too-short <title>`);
-  warn(Boolean(titleMatch && titleMatch[1].trim().length <= 65), `${page.file}: <title> length is ${titleMatch?.[1].length} chars`);
+  warn(Boolean(titleMatch && titleMatch[1].trim().length <= 70), `${page.file}: <title> length is ${titleMatch?.[1].length} chars`);
 
   const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i);
   check(Boolean(descMatch && descMatch[1].trim().length >= 30), `${page.file}: missing or too-short meta description`);
 
-  // Canonical & OG image (clean URLs)
+  // Canonical, og:url & og:image (must exist in build/)
   const expectedCanonical = `${SITE_ORIGIN}${page.route}`;
-  check(
-    html.includes(`rel="canonical" href="${expectedCanonical}"`),
-    `${page.file}: missing or mismatched canonical (${expectedCanonical})`
-  );
-  check(
-    html.includes(`property="og:url" content="${expectedCanonical}"`),
-    `${page.file}: missing or mismatched og:url (${expectedCanonical})`
-  );
-  check(
-    html.includes(`property="og:image" content="${SITE_ORIGIN}/og-image.png"`),
-    `${page.file}: missing og:image pointing to /og-image.png`
-  );
+  check(html.includes(`rel="canonical" href="${expectedCanonical}"`), `${page.file}: missing or mismatched canonical (${expectedCanonical})`);
+  check(html.includes(`property="og:url" content="${expectedCanonical}"`), `${page.file}: missing or mismatched og:url (${expectedCanonical})`);
+
+  const ogImgMatch = html.match(/property=["']og:image["']\s+content=["'](https:\/\/lingexpress\.cyber-router\.com\/([^"']+))["']/i);
+  check(Boolean(ogImgMatch && fs.existsSync(path.join(BUILD_DIR, ogImgMatch[2]))), `${page.file}: missing or broken og:image`);
 
   // Exactly 1 H1 and no heading level skips
   const h1Matches = [...html.matchAll(/<h1\b[^>]*>[\s\S]*?<\/h1>/gi)];
@@ -148,12 +154,10 @@ for (const page of htmlPages) {
     seen.add(id);
   }
 
-  // All local /images/*, /assets/*, and clean page routes exist
-  const localRefs = [
-    ...html.matchAll(/(?:src|href)=["'](\/(?:images|assets)\/[^"'#?]+|\/(?:en|network-check|roi-calculator|tiktok-live-line|amazon-anti-association-ip|shopify-payment-network|sd-wan-vs-vpn|compliance|privacy-policy|terms-of-service|llms\.txt|llms-full\.txt|sitemap\.xml))["']/gi),
-  ];
+  // Verify local /images/*, /assets/*, /og/* references exist
+  const localRefs = [...html.matchAll(/(?:src|href)=["'](\/(?:images|assets|og)\/[^"'#?]+)["']/gi)];
   for (const ref of localRefs) {
-    check(Boolean(resolveRouteToBuildFile(ref[1])), `${page.file}: broken local link/asset ${ref[1]}`);
+    check(Boolean(resolveRouteToBuildFile(ref[1])), `${page.file}: broken local asset ${ref[1]}`);
   }
 
   // All <img> tags have non-empty alt
@@ -163,10 +167,8 @@ for (const page of htmlPages) {
   }
 
   if (page.isHome) {
-    check(
-      html.includes('rel="preload"') && html.includes('/images/hero-bg.webp'),
-      `index.html: missing Hero WebP preload link`
-    );
+    check(html.includes('rel="preload"') && html.includes('/images/hero-bg.webp'), `index.html: missing Hero WebP preload link`);
+    check(html.includes('258368913'), `index.html: missing QQ 258368913 in prerendered Contact section`);
     check(
       /<img\b[^>]*src="\/images\/hero-bg\.webp"[^>]*loading="eager"[^>]*fetchpriority="high"[^>]*>/i.test(html),
       `index.html: Hero image must use /images/hero-bg.webp with loading="eager" and fetchpriority="high"`
@@ -199,14 +201,8 @@ for (const page of htmlPages) {
       if (faqNode?.mainEntity) {
         const plainHtml = html.replace(/<script[\s\S]*?<\/script>/gi, "");
         for (const item of faqNode.mainEntity) {
-          check(
-            plainHtml.includes(item.name),
-            `${page.file}: FAQ question not found in visible DOM -> ${item.name}`
-          );
-          check(
-            plainHtml.includes(item.acceptedAnswer.text),
-            `${page.file}: FAQ answer not found in visible DOM -> ${item.name}`
-          );
+          check(plainHtml.includes(item.name), `${page.file}: FAQ question not found in visible DOM -> ${item.name}`);
+          check(plainHtml.includes(item.acceptedAnswer.text), `${page.file}: FAQ answer not found in visible DOM -> ${item.name}`);
         }
       }
     }

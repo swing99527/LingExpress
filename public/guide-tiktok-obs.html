@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TikTok 直播 OBS 推流最佳参数与跨境网络抖动排查手册 | LingExpress</title>
+    <meta
+      name="description"
+      content="完整拆解 TikTok 跨境直播 OBS 推流推荐码率、帧率、关键帧与编码器参数，并提供 4 步跨境网络抖动（Jitter）与丢帧排查流程，助您实现首帧 < 2 秒、卡顿率 < 1%。"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:site_name" content="LingExpress 灵思跨境专线" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://lingexpress.cyber-router.com/guide-tiktok-obs" />
+    <meta property="og:title" content="TikTok 直播 OBS 推流最佳参数与跨境网络抖动排查手册 | LingExpress" />
+    <meta property="og:description" content="OBS 黄金参数表 + 4 步跨境网络丢帧排障，解决晚高峰卡顿掉人与直播间降权。" />
+    <meta property="og:image" content="https://lingexpress.cyber-router.com/og/tiktok-live.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <link rel="canonical" href="https://lingexpress.cyber-router.com/guide-tiktok-obs" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "headline": "TikTok 直播 OBS 推流最佳参数与跨境网络抖动排查手册",
+            "datePublished": "2026-12-19",
+            "dateModified": "2026-12-19",
+            "inLanguage": "zh-CN",
+            "image": "https://lingexpress.cyber-router.com/og/tiktok-live.png",
+            "author": { "@id": "https://lingexpress.cyber-router.com/#organization" },
+            "publisher": { "@id": "https://lingexpress.cyber-router.com/#organization" },
+            "mainEntityOfPage": "https://lingexpress.cyber-router.com/guide-tiktok-obs"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "LingExpress 首页", "item": "https://lingexpress.cyber-router.com/" },
+              { "@type": "ListItem", "position": 2, "name": "实战指南", "item": "https://lingexpress.cyber-router.com/guides" },
+              { "@type": "ListItem", "position": 3, "name": "TikTok OBS 推流参数与抖动排查", "item": "https://lingexpress.cyber-router.com/guide-tiktok-obs" }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "TikTok 1080p 跨境直播 OBS 视频码率设多少最稳？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "1080p 30fps 跨境带货直播建议视频码率设为 4,000–5,500 Kbps（CBR 恒定码率）、关键帧间隔固定 2 秒、音频 128 Kbps AAC。盲目拉高到 8,000+ Kbps 不仅画质提升有限，在跨国链路上反而更容易引发缓冲和丢帧。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "OBS 右下角一直变黄变红（网络丢帧）怎么判断是电脑问题还是线路问题？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "打开 OBS 菜单「视图 -> 统计」：如果「渲染遗漏帧」或「编码跳过帧」上升，说明是电脑 CPU/显卡过载；如果只有「丢弃的帧（网络）」上升，则 100% 是跨境上行线路抖动或拥堵，需切换低抖动合规 SD-WAN 跨境专线。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: #0f172a; line-height: 1.8; }
+      a { color: #2563eb; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      header { background: #0f172a; color: #fff; padding: 48px 20px; }
+      .wrap { max-width: 880px; margin: 0 auto; }
+      .bc { font-size: 13px; color: #93c5fd; margin-bottom: 12px; }
+      .bc a { color: #bfdbfe; }
+      h1 { margin: 0 0 12px; font-size: clamp(26px, 4vw, 38px); line-height: 1.28; }
+      main { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+      h2 { font-size: 23px; margin: 36px 0 14px; }
+      h3 { font-size: 17px; margin: 20px 0 8px; }
+      table { width: 100%; border-collapse: collapse; margin: 16px 0; border: 1px solid #e2e8f0; }
+      th, td { padding: 12px 14px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 14px; }
+      th { background: #f1f5f9; }
+      .tip { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 20px 0; }
+      .cta { background: linear-gradient(135deg, #1d4ed8, #4f46e5); color: #fff; padding: 28px; border-radius: 14px; margin-top: 40px; text-align: center; }
+      .cta a { display: inline-block; background: #f97316; color: #fff; padding: 10px 24px; border-radius: 8px; font-weight: 700; margin: 8px 6px 0; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav class="bc"><a href="/">首页</a> / <a href="/guides">实战指南</a> / <span>TikTok OBS 推流参数与抖动排查</span></nav>
+        <h1>TikTok 直播 OBS 推流最佳参数与跨境网络抖动排查手册</h1>
+        <p style="color:#cbd5e1;margin:0;">更新于 2026-12-19 · 适用对象：TikTok Shop / YouTube 跨境带货直播团队与场控</p>
+      </div>
+    </header>
+    <main>
+      <div class="tip">
+        <strong>快速自检：</strong>开播前建议先用 <a href="/network-check">LingExpress 免费跨境网络体检工具</a> 测 3 轮延迟与抖动。若平均 RTT &gt; 100ms 或抖动 &gt; 15ms，仅调 OBS 参数无法消除晚高峰卡顿，需同步优化跨境专线线路。
+      </div>
+
+      <h2>一、TikTok 跨境直播 OBS 黄金推流参数表</h2>
+      <table>
+        <thead>
+          <tr><th>OBS 配置项</th><th>推荐生产值（1080p 带货）</th><th>说明与避坑点</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>输出分辨率</td><td>1080 × 1920（竖屏）或 1920 × 1080</td><td>美妆/服饰带货优先竖屏 1080p，避免缩放模糊</td></tr>
+          <tr><td>帧率（FPS）</td><td>30 fps</td><td>电商讲解 30fps 足够流畅且比 60fps 节省 40% 上行压力</td></tr>
+          <tr><td>速率控制</td><td>CBR（恒定码率）</td><td><strong>严禁用 VBR</strong>，跨境链路上码率突增极易触发丢包</td></tr>
+          <tr><td>视频比特率</td><td>4,000 – 5,500 Kbps</td><td>保证稳定上行 ≥ 8–10Mbps 冗余带宽</td></tr>
+          <tr><td>关键帧间隔</td><td>2 秒（严格固定）</td><td>TikTok RTMP 强制要求 2s，设错会导致首帧加载极慢</td></tr>
+          <tr><td>编码器</td><td>NVENC H.264（优先）/ x264</td><td>Preset 选 P5，Profile 选 high，取消勾选 Look-ahead</td></tr>
+          <tr><td>音频码率</td><td>128 Kbps / 48 kHz AAC</td><td>防止高采样率引起音画轻微漂移</td></tr>
+        </tbody>
+      </table>
+
+      <h2>二、4 步精准排查跨境直播卡顿根因</h2>
+      <ol>
+        <li><strong>区分本机性能 vs 网络丢帧</strong>：在 OBS「视图 → 统计」中，仅「丢弃的帧（网络）」增加代表跨境上行链路拥堵或高抖动。</li>
+        <li><strong>关闭本机代理软件改用硬件网关直连</strong>：在电脑和手机上跑软件 VPN 会引入双重封包与随机断连，建议使用 G102 智能网关统一路由出口。</li>
+        <li><strong>确认每直播间独立固定 IP</strong>：多台推流设备共享动态出口 IP 不仅争抢带宽，还极易触发直播间限流。</li>
+        <li><strong>开展 A/B 实测对比</strong>：用合规 SD-WAN 专线（30–50ms RTT、2–5ms 抖动）与原网络在晚高峰做 3 天对比测试，验证首帧 &lt; 2 秒与卡顿率 &lt; 1%。</li>
+      </ol>
+
+      <h2>三、常见问题解答</h2>
+      <h3>TikTok 1080p 跨境直播 OBS 视频码率设多少最稳？</h3>
+      <p>1080p 30fps 跨境带货直播建议视频码率设为 4,000–5,500 Kbps（CBR 恒定码率）、关键帧间隔固定 2 秒、音频 128 Kbps AAC。盲目拉高到 8,000+ Kbps 不仅画质提升有限，在跨国链路上反而更容易引发缓冲和丢帧。</p>
+      <h3>OBS 右下角一直变黄变红（网络丢帧）怎么判断是电脑问题还是线路问题？</h3>
+      <p>打开 OBS 菜单「视图 -> 统计」：如果「渲染遗漏帧」或「编码跳过帧」上升，说明是电脑 CPU/显卡过载；如果只有「丢弃的帧（网络）」上升，则 100% 是跨境上行线路抖动或拥堵，需切换低抖动合规 SD-WAN 跨境专线。</p>
+
+      <div class="cta">
+        <h2 style="color:#fff;margin-top:0;">还在被晚高峰直播卡顿掉人困扰？</h2>
+        <p style="color:#dbeafe;margin:0 0 16px;">查看 <a href="/tiktok-live-line" style="color:#fff;text-decoration:underline;">TikTok 跨境直播专线方案</a>，或直接预约 7 天免费试用做真实直播间 A/B 对比。</p>
+        <a href="/#contact?problem=%E7%9B%B4%E6%92%AD%E5%8D%A1%E9%A1%BF&source=guide-tiktok-obs">预约直播专线免费诊断 →</a>
+        <a href="/network-check" style="background:#fff;color:#0f172a;">先测当前网络延迟 →</a>
+      </div>
+    </main>
+  </body>
+</html>

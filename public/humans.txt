@@ -1,0 +1,9 @@
+/* TEAM */
+Brand: LingExpress (灵思跨境专线)
+Site: https://lingexpress.cyber-router.com/
+Contact: lingexpress@cyber-router.com
+Sister Platform: TokenBuddy (https://tokenbuddy.site/)
+
+/* STANDARDS */
+Standards: HTML5, CSS3, React, TypeScript, Vite SSG Prerender, Schema.org JSON-LD, LLMs.txt, IndexNow
+Compliance: ISO/IEC 27001 Data Centers, TLS Encryption, GDPR Guidance
