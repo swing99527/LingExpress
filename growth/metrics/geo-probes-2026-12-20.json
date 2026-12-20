@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "engine": "web_search_ai_grounding",
+  "indexedPages": 1,
+  "indexedNote": "Day 0 baseline: Google still shows pre-SSG cached privacy-policy snippet; homepage & 18 new static pages + Toutiao verification just deployed today.",
+  "geoScore": 1,
+  "geoMaxScore": 12,
+  "observedTopCitedDomains": [
+    "tencent.com (腾讯云开发者社区)",
+    "segmentfault.com (思否)",
+    "github.com",
+    "csdn.net",
+    "ucloud.cn"
+  ],
+  "queries": [
+    {
+      "query": "\"LingExpress\" 灵思跨境专线",
+      "status": "提及官网域名（旧缓存）",
+      "score": 1,
+      "note": "命中 cyber-router.com 隐私政策旧缓存，待重新抓取 SSG 首页与 /crossborder-line-guide"
+    },
+    {
+      "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 ucloud.cn / segmentfault.com / kuajingvs.com"
+    },
+    {
+      "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 csdn.net / ipdodo.com / github.com / 163.com"
+    },
+    {
+      "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 github.com / tencent.com / ucloud.cn"
+    },
+    {
+      "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 ipcheck.ing / browserscan.net / ping0.cc"
+    },
+    {
+      "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 tencent.com / segmentfault.com / sohu.com"
+    }
+  ]
+}

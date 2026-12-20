@@ -60,6 +60,7 @@
             "prerender": "node scripts/prerender.mjs",
             "seo:audit": "node scripts/seo-audit.mjs",
             "seo:indexnow": "node scripts/submit-indexnow.mjs",
+            "seo:check": "node scripts/check-seo-geo.mjs",
             "build": "npm run build:client && npm run build:ssr && npm run prerender && npm run seo:audit"
       }
 }
