@@ -1,10 +1,28 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import nodemailer from "nodemailer";
 
+// Load local .env if present (gitignored), with fallback to main repo .env in git worktrees
+function resolveEnvPath() {
+  const localEnv = path.resolve(process.cwd(), ".env");
+  if (fs.existsSync(localEnv)) return localEnv;
+  try {
+    const commonDir = execFileSync("git", ["rev-parse", "--git-common-dir"], {
+      encoding: "utf-8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    if (commonDir) {
+      const mainRepoEnv = path.resolve(process.cwd(), commonDir, "..", ".env");
+      if (fs.existsSync(mainRepoEnv)) return mainRepoEnv;
+    }
+  } catch {}
+  return null;
+}
+
 function loadLocalEnv() {
-  const envPath = path.resolve(process.cwd(), ".env");
-  if (!fs.existsSync(envPath)) return;
+  const envPath = resolveEnvPath();
+  if (!envPath) return;
   const lines = fs.readFileSync(envPath, "utf-8").split(/\r?\n/);
   for (const raw of lines) {
     const line = raw.trim();
@@ -48,7 +66,7 @@ function findLatestBatch() {
   if (!fs.existsSync(dir)) return null;
   const files = fs
     .readdirSync(dir)
-    .filter((f) => f.endsWith("-batch.json"))
+    .filter((f) => /-batch\d*\.json$/.test(f))
     .sort()
     .reverse();
   return files.length ? path.join(dir, files[0]) : null;
@@ -234,7 +252,7 @@ if (isTestSelf) {
 }
 
 if (!batchFile || !fs.existsSync(batchFile)) {
-  console.error("[outreach] No batch file found in growth/outreach/*-batch.json");
+  console.error("[outreach] No batch file found in growth/outreach/*-batch*.json");
   process.exit(1);
 }
 
@@ -244,9 +262,10 @@ const alreadySent = new Set(log.sent.map((x) => x.email.toLowerCase()));
 
 const today = new Date().toISOString().slice(0, 10);
 const sentTodayEntries = log.sent.filter((x) => x.sentAt.startsWith(today));
-const totalCap = smtpAccounts.length > 1
-  ? Math.max(DAILY_CAP, smtpAccounts.length * PER_ACCOUNT_CAP)
-  : DAILY_CAP;
+const totalCap =
+  smtpAccounts.length > 1
+    ? Math.max(DAILY_CAP, smtpAccounts.length * PER_ACCOUNT_CAP)
+    : DAILY_CAP;
 const remainingQuota = Math.max(0, totalCap - sentTodayEntries.length);
 
 const queue = batch
@@ -254,7 +273,7 @@ const queue = batch
   .slice(0, remainingQuota);
 
 console.log(
-  `[outreach] Batch: ${path.basename(batchFile)} | Total: ${batch.length} | Eligible unsent: ${queue.length} | Daily cap: ${totalCap} (remaining: ${remainingQuota}) | Delay: ${Math.round(MIN_DELAY_MS / 1000)}-${Math.round(MAX_DELAY_MS / 1000)}s | Senders: ${
+  `[outreach] Batch: ${path.basename(batchFile)} | Total: ${batch.length} | Eligible unsent: ${queue.length} | Daily cap: ${totalCap} (sent today: ${sentTodayEntries.length}, remaining: ${remainingQuota}) | Delay: ${Math.round(MIN_DELAY_MS / 1000)}-${Math.round(MAX_DELAY_MS / 1000)}s | Senders: ${
     smtpAccounts.length
       ? smtpAccounts.map((a) => `${a.user}@${a.host}`).join(", ")
       : process.env.RESEND_API_KEY

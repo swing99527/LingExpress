@@ -48,6 +48,55 @@
       "subject": "Michelle 您好：宁波外贸团队合规访问 Google / WhatsApp / 海外客户会议专线方案",
       "provider": "smtp:smtp.qq.com",
       "sentAt": "2026-12-20T01:28:08.189Z"
+    },
+    {
+      "company": "东莞威格仕照明 (Wilgex Lighting)",
+      "email": "flora@wilgex-led.com",
+      "subject": "Flora 您好：东莞 LED 照明外贸团队 WhatsApp 防封与远程视频沟通合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:20.162Z"
+    },
+    {
+      "company": "广州海之光车灯科技 (HAIZG)",
+      "email": "sales@haizgled.com",
+      "subject": "给海之光车灯 (HAIZG) 外贸团队：汽配出海 WhatsApp 防封与海外社媒提速合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:25.819Z"
+    },
+    {
+      "company": "广州辛迪汽车电子 (iPHCAR)",
+      "email": "liya@iphcar.com.cn",
+      "subject": "Liya 您好：给 iPHCAR 车灯出海团队的合规跨境办公专线（7 天免费试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:31.378Z"
+    },
+    {
+      "company": "厦门 MKT 卫浴五金 (MKT Plumbing)",
+      "email": "info@mktfaucet.com",
+      "subject": "厦门卫浴出口团队参考：WhatsApp 稳定跟单与欧美大客户 Zoom 远程验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:37.054Z"
+    },
+    {
+      "company": "杭州 Shawstent 户外 (Hangzhou Shaws Outdoor)",
+      "email": "sales@shawstent.com",
+      "subject": "给 Shawstent 户外帐篷出海团队：合规 SD-WAN 企业跨境专线（解决海外访问与视频验厂卡顿）",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:42.664Z"
+    },
+    {
+      "company": "杭州 Auscamotek 户外装备",
+      "email": "sales@auscamotek.com",
+      "subject": "提升 Auscamotek Shopify 独立站支付稳定与海外运营速度：合规独立 IP 专线 7 天免费试用",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:48.282Z"
+    },
+    {
+      "company": "苏州双向新能源 (Suzhou Bilateral)",
+      "email": "sales@szbilateral.com",
+      "subject": "苏州光伏外贸团队参考：WhatsApp 防封与跨国工程方案视频会议合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:37:53.892Z"
     }
   ]
 }
