@@ -1,0 +1,53 @@
+{
+  "sent": [
+    {
+      "company": "深圳宠超级智能科技 (Petsuper / LIFETAIL)",
+      "email": "shilin@petsuper.com.cn",
+      "subject": "给 Petsuper 出海团队的一份免费跨境网络体检（解决独立站/TikTok 直播延迟与 IP 风控）",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:27:34.419Z"
+    },
+    {
+      "company": "深圳艾瑞豆科技 (IRYDOOZE / KittyBOT)",
+      "email": "sales@irydooze.com",
+      "subject": "提升 KittyBOT 独立站支付稳定与海外运营速度：合规跨境专线 7 天免费试用",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:27:40.160Z"
+    },
+    {
+      "company": "MEB Outdoor",
+      "email": "peter@meboutdoor.com",
+      "subject": "Peter 您好：外贸团队稳定访问 Google / WhatsApp / Zoom 远程验厂的合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:27:45.822Z"
+    },
+    {
+      "company": "深圳图美科技 (TOUMEI)",
+      "email": "info@toumeipro.com",
+      "subject": "给图美科技出海团队：合规备案企业跨境专线（替代个人 VPN，7 天免费实测）",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:27:51.398Z"
+    },
+    {
+      "company": "深圳盛业科技 (Valdus)",
+      "email": "marketing@valdus.com",
+      "subject": "Valdus 海外营销团队参考：低延迟 TikTok 直播与社媒投放合规跨境专线",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:27:57.005Z"
+    },
+    {
+      "company": "广州 ATM Wigs",
+      "email": "contact@atmwigs.com",
+      "subject": "假发独立站与 TikTok 直播防卡顿/防支付风控：合规独立固定 IP 专线 7 天免费试用",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:28:02.572Z"
+    },
+    {
+      "company": "宁波丰雅电器 (nbfengya)",
+      "email": "michelle@nbfengya.com",
+      "subject": "Michelle 您好：宁波外贸团队合规访问 Google / WhatsApp / 海外客户会议专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sentAt": "2026-12-20T01:28:08.189Z"
+    }
+  ]
+}
