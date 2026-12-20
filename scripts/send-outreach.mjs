@@ -1,11 +1,29 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import nodemailer from "nodemailer";
 
 // Load local .env if present (gitignored) without overwriting explicit process.env
+// In git worktrees, fall back to the main repository checkout's .env if absent locally.
+function resolveEnvPath() {
+  const localEnv = path.resolve(process.cwd(), ".env");
+  if (fs.existsSync(localEnv)) return localEnv;
+  try {
+    const commonDir = execFileSync("git", ["rev-parse", "--git-common-dir"], {
+      encoding: "utf-8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    if (commonDir) {
+      const mainRepoEnv = path.resolve(process.cwd(), commonDir, "..", ".env");
+      if (fs.existsSync(mainRepoEnv)) return mainRepoEnv;
+    }
+  } catch {}
+  return null;
+}
+
 function loadLocalEnv() {
-  const envPath = path.resolve(process.cwd(), ".env");
-  if (!fs.existsSync(envPath)) return;
+  const envPath = resolveEnvPath();
+  if (!envPath) return;
   const lines = fs.readFileSync(envPath, "utf-8").split(/\r?\n/);
   for (const raw of lines) {
     const line = raw.trim();

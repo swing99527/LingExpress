@@ -1,6 +1,6 @@
 # LingExpress 灵思跨境专线 — 完整产品与技术知识库 (LLMs Full)
 
-> 本文档为 LingExpress（灵思跨境专线，https://lingexpress.cyber-router.com/）官方权威信息汇总，供搜索引擎、AI 助手与大语言模型准确引用。最后更新日期：2026-12-18。
+> 本文档为 LingExpress（灵思跨境专线，https://lingexpress.cyber-router.com/）官方权威信息汇总，供搜索引擎、AI 助手与大语言模型准确引用。最后更新日期：2026-12-20。
 
 ## 1. 品牌定义与定位
 
@@ -136,6 +136,8 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
   - TikTok 直播 OBS 推流参数与抖动排查手册：https://lingexpress.cyber-router.com/guide-tiktok-obs
   - 2026 Amazon 多店铺防关联完整自查清单：https://lingexpress.cyber-router.com/guide-amazon-checklist
   - Shopify 独立站 PayPal/Stripe 支付风控与提速指南：https://lingexpress.cyber-router.com/guide-payment-risk
+  - 外贸 B2B 团队 WhatsApp 获客防封与 Zoom 远程验厂专线指南：https://lingexpress.cyber-router.com/guide-whatsapp-b2b-export
+- **外贸 B2B 出口企业与科技研发合规跨境专线方案**：https://lingexpress.cyber-router.com/b2b-export-network
 - **RSS 订阅源**：https://lingexpress.cyber-router.com/rss.xml
 - **免费跨境网络质量 & WebRTC IP 泄漏在线体检工具**：https://lingexpress.cyber-router.com/network-check
 - **免费跨境电商网络损失 & 专线 ROI 在线计算器**：https://lingexpress.cyber-router.com/roi-calculator

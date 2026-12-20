@@ -14,6 +14,7 @@ const htmlPages = [
   { file: "guide-tiktok-obs.html", route: "/guide-tiktok-obs", expectFaq: 2 },
   { file: "guide-amazon-checklist.html", route: "/guide-amazon-checklist", expectFaq: 2 },
   { file: "guide-payment-risk.html", route: "/guide-payment-risk", expectFaq: 2 },
+  { file: "guide-whatsapp-b2b-export.html", route: "/guide-whatsapp-b2b-export", expectFaq: 3 },
   { file: "tiktok-live-line.html", route: "/tiktok-live-line", expectFaq: 4 },
   { file: "amazon-anti-association-ip.html", route: "/amazon-anti-association-ip", expectFaq: 4 },
   { file: "shopify-payment-network.html", route: "/shopify-payment-network", expectFaq: 4 },

@@ -5,8 +5,15 @@
     <link>https://lingexpress.cyber-router.com/</link>
     <description>面向跨境电商、TikTok/YouTube 直播带货、Shopify 独立站与多店铺出海企业的合规 SD-WAN 跨境网络技术指南与工具更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:00:00 GMT</lastBuildDate>
     <atom:link href="https://lingexpress.cyber-router.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>外贸 B2B 团队 WhatsApp 获客防封与 Zoom 远程验厂专线实战指南</title>
+      <link>https://lingexpress.cyber-router.com/guide-whatsapp-b2b-export</link>
+      <guid>https://lingexpress.cyber-router.com/guide-whatsapp-b2b-export</guid>
+      <pubDate>Sun, 20 Dec 2026 02:00:00 GMT</pubDate>
+      <description>深度拆解中国外贸工厂 WhatsApp/LinkedIn 封号与 Zoom 远程验厂卡顿的 4 大网络根因，提供 G102 网关全办公室合规替代个人 VPN 落地清单。</description>
+    </item>
     <item>
       <title>TikTok 直播 OBS 推流最佳参数与跨境网络抖动排查手册</title>
       <link>https://lingexpress.cyber-router.com/guide-tiktok-obs</link>
