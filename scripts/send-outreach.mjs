@@ -2,7 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 import nodemailer from "nodemailer";
 
-// Load local .env if present (gitignored) without overwriting explicit process.env
 function loadLocalEnv() {
   const envPath = path.resolve(process.cwd(), ".env");
   if (!fs.existsSync(envPath)) return;
@@ -38,7 +37,10 @@ const batchFile =
     : findLatestBatch();
 
 const SENT_LOG_PATH = path.resolve(process.cwd(), "growth/sent-log.json");
-const DAILY_CAP = 15;
+const DAILY_CAP = Number(process.env.OUTREACH_DAILY_CAP || 25);
+const PER_ACCOUNT_CAP = Number(process.env.OUTREACH_PER_ACCOUNT_CAP || 25);
+const MIN_DELAY_MS = Number(process.env.OUTREACH_MIN_DELAY_MS || 12000);
+const MAX_DELAY_MS = Number(process.env.OUTREACH_MAX_DELAY_MS || 25000);
 const REPLY_TO = process.env.OUTREACH_REPLY_TO || "lingexpress@cyber-router.com";
 
 function findLatestBatch() {
@@ -62,20 +64,26 @@ function saveSentLog(log) {
   fs.writeFileSync(SENT_LOG_PATH, JSON.stringify(log, null, 2) + "\n", "utf-8");
 }
 
+function randomDelayMs() {
+  const min = Math.max(3000, MIN_DELAY_MS);
+  const max = Math.max(min, MAX_DELAY_MS);
+  return Math.floor(min + Math.random() * (max - min));
+}
+
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-function resolveSmtpConfig() {
-  const user = (process.env.SMTP_USER || "").trim();
-  const pass = (process.env.SMTP_PASS || "").trim();
-  if (!user || !pass) return null;
+function buildSmtpConfig(user, pass, explicitHost = "", explicitPort = 0) {
+  const u = (user || "").trim();
+  const p = (pass || "").trim();
+  if (!u || !p) return null;
 
-  let host = (process.env.SMTP_HOST || "").trim();
-  let port = Number(process.env.SMTP_PORT || 0);
+  let host = (explicitHost || "").trim();
+  let port = Number(explicitPort || 0);
 
   if (!host) {
-    const domain = (user.split("@")[1] || "").toLowerCase();
+    const domain = (u.split("@")[1] || "").toLowerCase();
     const presets = {
       "qq.com": { host: "smtp.qq.com", port: 465 },
       "foxmail.com": { host: "smtp.qq.com", port: 465 },
@@ -87,49 +95,76 @@ function resolveSmtpConfig() {
       "feishu.cn": { host: "smtp.feishu.cn", port: 465 },
     };
     const preset = presets[domain];
-    if (preset) {
-      host = preset.host;
-      port = port || preset.port;
-    } else {
-      host = `smtp.${domain}`;
-      port = port || 465;
-    }
+    host = preset ? preset.host : `smtp.${domain}`;
+    port = port || (preset ? preset.port : 465);
   }
   if (!port) port = 465;
-  const secure = process.env.SMTP_SECURE
-    ? process.env.SMTP_SECURE === "true"
-    : port === 465;
-
-  return { host, port, secure, user, pass };
+  const secure = port === 465;
+  return { host, port, secure, user: u, pass: p };
 }
 
-let cachedTransporter = null;
+function resolveSmtpAccounts() {
+  const accounts = [];
+  const primary = buildSmtpConfig(
+    process.env.SMTP_USER,
+    process.env.SMTP_PASS,
+    process.env.SMTP_HOST,
+    process.env.SMTP_PORT
+  );
+  if (primary) accounts.push(primary);
 
-async function sendViaProvider({ to, subject, text }) {
+  for (let i = 2; i <= 5; i++) {
+    const extra = buildSmtpConfig(
+      process.env[`SMTP_USER_${i}`],
+      process.env[`SMTP_PASS_${i}`],
+      process.env[`SMTP_HOST_${i}`],
+      process.env[`SMTP_PORT_${i}`]
+    );
+    if (extra) accounts.push(extra);
+  }
+  return accounts;
+}
+
+const smtpAccounts = resolveSmtpAccounts();
+const transporters = new Map();
+
+function getTransporter(acct) {
+  const key = `${acct.host}:${acct.port}:${acct.user}`;
+  if (!transporters.has(key)) {
+    transporters.set(
+      key,
+      nodemailer.createTransport({
+        host: acct.host,
+        port: acct.port,
+        secure: acct.secure,
+        auth: { user: acct.user, pass: acct.pass },
+      })
+    );
+  }
+  return transporters.get(key);
+}
+
+async function sendViaProvider({ to, subject, text, account }) {
   const footer =
     "\n\n---\nLingExpress 灵思跨境专线 | https://lingexpress.cyber-router.com/\n商务邮箱：lingexpress@cyber-router.com | 客服 QQ：258368913\n如本封邮件打扰到您，请直接回复“退订 / Unsubscribe”，我们将立即把贵司邮箱移出联系名单。";
   const bodyText = text.trim() + footer;
 
-  const smtp = resolveSmtpConfig();
-  if (smtp) {
-    if (!cachedTransporter) {
-      cachedTransporter = nodemailer.createTransport({
-        host: smtp.host,
-        port: smtp.port,
-        secure: smtp.secure,
-        auth: { user: smtp.user, pass: smtp.pass },
-      });
-    }
+  if (account) {
+    const transporter = getTransporter(account);
     const fromHeader =
-      process.env.OUTREACH_FROM || `"LingExpress 灵思跨境专线" <${smtp.user}>`;
-    const info = await cachedTransporter.sendMail({
+      process.env.OUTREACH_FROM || `"LingExpress 灵思跨境专线" <${account.user}>`;
+    const info = await transporter.sendMail({
       from: fromHeader,
       to,
       replyTo: REPLY_TO,
       subject,
       text: bodyText,
     });
-    return { provider: `smtp:${smtp.host}`, data: { messageId: info.messageId } };
+    return {
+      provider: `smtp:${account.host}`,
+      sender: account.user,
+      data: { messageId: info.messageId },
+    };
   }
 
   const apiFrom =
@@ -151,7 +186,7 @@ async function sendViaProvider({ to, subject, text }) {
       }),
     });
     if (!res.ok) throw new Error(`Resend HTTP ${res.status}: ${await res.text()}`);
-    return { provider: "resend", data: await res.json() };
+    return { provider: "resend", sender: apiFrom, data: await res.json() };
   }
 
   if (process.env.BREVO_API_KEY) {
@@ -170,16 +205,16 @@ async function sendViaProvider({ to, subject, text }) {
       }),
     });
     if (!res.ok) throw new Error(`Brevo HTTP ${res.status}: ${await res.text()}`);
-    return { provider: "brevo", data: await res.json() };
+    return { provider: "brevo", sender: REPLY_TO, data: await res.json() };
   }
 
   throw new Error(
-    "No sender configured. Set SMTP_USER + SMTP_PASS (or RESEND_API_KEY / BREVO_API_KEY) in .env or environment."
+    "No sender configured. Set SMTP_USER + SMTP_PASS (and optional SMTP_USER_2/SMTP_PASS_2) or RESEND_API_KEY / BREVO_API_KEY."
   );
 }
 
 const hasConfiguredSender = Boolean(
-  resolveSmtpConfig() || process.env.RESEND_API_KEY || process.env.BREVO_API_KEY
+  smtpAccounts.length > 0 || process.env.RESEND_API_KEY || process.env.BREVO_API_KEY
 );
 
 if (isTestSelf) {
@@ -191,9 +226,10 @@ if (isTestSelf) {
   const res = await sendViaProvider({
     to: target,
     subject: "[自测通过] LingExpress 自动发信通道测试邮件",
-    text: `这是一封来自 LingExpress 发信脚本的自测邮件。\n\n发信时间：${new Date().toISOString()}\n回复地址（Reply-To）：${REPLY_TO}\n\n收到此邮件说明您的 SMTP/API 发信通道、中文编码与回复路由均已正常工作。`,
+    text: `这是一封来自 LingExpress 发信脚本的自测邮件。\n\n发信时间：${new Date().toISOString()}\n已配置 SMTP 账号数：${smtpAccounts.length}\n回复地址（Reply-To）：${REPLY_TO}`,
+    account: smtpAccounts[0] || null,
   });
-  console.log(`[outreach] TEST SENT (${res.provider}) -> ${target}`, res.data);
+  console.log(`[outreach] TEST SENT (${res.provider} as ${res.sender}) -> ${target}`, res.data);
   process.exit(0);
 }
 
@@ -207,18 +243,20 @@ const log = loadSentLog();
 const alreadySent = new Set(log.sent.map((x) => x.email.toLowerCase()));
 
 const today = new Date().toISOString().slice(0, 10);
-const sentToday = log.sent.filter((x) => x.sentAt.startsWith(today)).length;
-const remainingQuota = Math.max(0, DAILY_CAP - sentToday);
+const sentTodayEntries = log.sent.filter((x) => x.sentAt.startsWith(today));
+const totalCap = smtpAccounts.length > 1
+  ? Math.max(DAILY_CAP, smtpAccounts.length * PER_ACCOUNT_CAP)
+  : DAILY_CAP;
+const remainingQuota = Math.max(0, totalCap - sentTodayEntries.length);
 
 const queue = batch
   .filter((item) => item.email && !alreadySent.has(item.email.toLowerCase()))
   .slice(0, remainingQuota);
 
-const smtpInfo = resolveSmtpConfig();
 console.log(
-  `[outreach] Batch: ${path.basename(batchFile)} | Total: ${batch.length} | Eligible unsent: ${queue.length} | Daily quota remaining: ${remainingQuota} | Sender: ${
-    smtpInfo
-      ? `SMTP(${smtpInfo.host}:${smtpInfo.port} as ${smtpInfo.user})`
+  `[outreach] Batch: ${path.basename(batchFile)} | Total: ${batch.length} | Eligible unsent: ${queue.length} | Daily cap: ${totalCap} (remaining: ${remainingQuota}) | Delay: ${Math.round(MIN_DELAY_MS / 1000)}-${Math.round(MAX_DELAY_MS / 1000)}s | Senders: ${
+    smtpAccounts.length
+      ? smtpAccounts.map((a) => `${a.user}@${a.host}`).join(", ")
       : process.env.RESEND_API_KEY
       ? "Resend"
       : process.env.BREVO_API_KEY
@@ -236,31 +274,39 @@ if (!isSend) {
 }
 
 if (!hasConfiguredSender) {
-  console.error(
-    "[outreach] Refusing to send: configure SMTP_USER + SMTP_PASS (or RESEND_API_KEY / BREVO_API_KEY) in .env first."
-  );
+  console.error("[outreach] Refusing to send: no sender configured in .env or environment.");
   process.exit(2);
 }
 
 let delivered = 0;
-for (const item of queue) {
+for (let idx = 0; idx < queue.length; idx++) {
+  const item = queue[idx];
+  const account = smtpAccounts.length ? smtpAccounts[idx % smtpAccounts.length] : null;
   try {
     const result = await sendViaProvider({
       to: item.email,
       subject: item.subject,
       text: item.body,
+      account,
     });
     log.sent.push({
       company: item.company,
       email: item.email.toLowerCase(),
       subject: item.subject,
       provider: result.provider,
+      sender: result.sender,
       sentAt: new Date().toISOString(),
     });
     saveSentLog(log);
     delivered += 1;
-    console.log(`[outreach] SENT (${result.provider}) -> ${item.company} <${item.email}>`);
-    await sleep(5000);
+    console.log(
+      `[outreach] SENT (${result.provider} via ${result.sender}) -> ${item.company} <${item.email}>`
+    );
+    if (idx < queue.length - 1) {
+      const waitMs = randomDelayMs();
+      console.log(`[outreach] Waiting ${(waitMs / 1000).toFixed(1)}s before next email...`);
+      await sleep(waitMs);
+    }
   } catch (err) {
     console.error(`[outreach] FAILED -> ${item.company} <${item.email}>: ${err.message}`);
   }
