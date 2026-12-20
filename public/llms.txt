@@ -15,7 +15,8 @@
 - [官网首页（产品、对比、案例、套餐、部署与FAQ）](https://lingexpress.cyber-router.com/): 完整介绍 LingExpress SD-WAN 跨境专线、独立固定 IP 防关联、AI 智能客服、套餐价格与 14 天部署流程。
 - [English Official Page](https://lingexpress.cyber-router.com/en): Official English overview of LingExpress compliant China cross-border SD-WAN, dedicated static IPs, pricing, and SLA.
 - [繁體中文官方頁（港台/東南亞）](https://lingexpress.cyber-router.com/zh-tw): 面向香港、台灣與東南亞華人跨境賣家的企業級合規 SD-WAN 專線與獨立固定 IP 方案。
-- [跨境实战指南中心](https://lingexpress.cyber-router.com/guides): 收录 TikTok OBS 推流参数手册（/guide-tiktok-obs）、2026 Amazon 多店铺防关联自查清单（/guide-amazon-checklist）、独立站 PayPal/Stripe 支付风控指南（/guide-payment-risk）与外贸 B2B WhatsApp 防封及远程验厂专线指南（/guide-whatsapp-b2b-export）。
+- [跨境实战指南中心](https://lingexpress.cyber-router.com/guides): 收录 2026 跨境合规网络专线选型指南（/crossborder-line-guide）、TikTok OBS 推流参数手册（/guide-tiktok-obs）、2026 Amazon 多店铺防关联自查清单（/guide-amazon-checklist）、独立站 PayPal/Stripe 支付风控指南（/guide-payment-risk）与外贸 B2B WhatsApp 防封及远程验厂专线指南（/guide-whatsapp-b2b-export）。
+- [2026 跨境电商与外贸合规网络专线选型指南](https://lingexpress.cyber-router.com/crossborder-line-guide): 客观对比 4 类主流跨境网络方案（个人 VPN、云主机/静态代理、运营商传统 IPLC/MPLS、企业级合规 SD-WAN 专线如 LingExpress），覆盖 10-50 人 SMB 团队成本、SLA、防关联隔离与 6 大问答。
 - [免费在线工具：跨境网络与 WebRTC IP 泄漏体检](https://lingexpress.cyber-router.com/network-check): 纯浏览器端免费测速海外电商/支付边缘节点延迟与抖动，检测 WebRTC IP 泄漏与环境时区一致性。
 - [免费在线工具：跨境网络损失与专线 ROI 计算器](https://lingexpress.cyber-router.com/roi-calculator): 量化测算直播卡顿、支付超时与封号风控导致的月度损失及升级合规专线的回本周期。
 - [TikTok / YouTube 跨境直播专线解决方案](https://lingexpress.cyber-router.com/tiktok-live-line): 深入解析跨境直播卡顿成因、首帧 < 2 秒 / 互动延迟 < 200ms / 卡顿率 < 1% 的直播专线架构与直播间 IP 隔离方案。

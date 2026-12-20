@@ -97,6 +97,70 @@
       "subject": "苏州光伏外贸团队参考：WhatsApp 防封与跨国工程方案视频会议合规专线",
       "provider": "smtp:smtp.qq.com",
       "sentAt": "2026-12-20T01:37:53.892Z"
+    },
+    {
+      "company": "深圳 SOUOP 便携储能",
+      "email": "info@souoppowerstation.com",
+      "subject": "给 SOUOP 便携储能出海团队：合规跨境办公与独立站/直播低延迟专线（7 天免费试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:33:04.671Z"
+    },
+    {
+      "company": "IGPSPORT (迹驰)",
+      "email": "marketing@igpsport.com",
+      "subject": "IGPSPORT 海外营销团队参考：独立站投流、TikTok 直播与多渠道防风控合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:33:19.419Z"
+    },
+    {
+      "company": "深圳 FLS 激光设备",
+      "email": "mayangyingzi@flslaser.com",
+      "subject": "给 FLS 激光外贸团队：Zoom 远程设备演示 & Google/WhatsApp 合规企业专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:33:43.202Z"
+    },
+    {
+      "company": "深圳 EcoRider 电动滑板车",
+      "email": "info@ecoriderscooter.com",
+      "subject": "深圳 EcoRider 出海团队参考：欧美市场合规 SD-WAN 专线与独立固定 IP（7 天免费试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:34:04.539Z"
+    },
+    {
+      "company": "深圳华拓明通 (OUXI 电动自行车)",
+      "email": "beryl@htomt.com",
+      "subject": "Beryl 您好：OUXI 电动自行车出海多站点运营 & 直播低延迟合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:34:20.122Z"
+    },
+    {
+      "company": "深圳鹏达智能 (Pentasmart)",
+      "email": "julia_liu@pentasmart.com.cn",
+      "subject": "Julia 您好：鹏达智能出海团队合规跨境专线（防多店关联 + WhatsApp/Zoom 加速）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:34:35.959Z"
+    },
+    {
+      "company": "深圳 Phenitech",
+      "email": "info@phenitech.com",
+      "subject": "给 Phenitech 出口团队：替代个人 VPN 的合规企业跨境专线（月付 ¥699 起，7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:34:56.223Z"
+    },
+    {
+      "company": "深圳 Centurylux",
+      "email": "sales@centurylux.com",
+      "subject": "Centurylux 跨境团队参考：Amazon/Shopify 独立固定 IP 防关联与低延迟合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-20T04:35:13.639Z"
     }
   ]
 }

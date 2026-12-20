@@ -11,6 +11,7 @@ const htmlPages = [
   { file: "network-check.html", route: "/network-check", expectFaq: 3 },
   { file: "roi-calculator.html", route: "/roi-calculator", expectFaq: 3 },
   { file: "guides.html", route: "/guides", expectFaq: 0 },
+  { file: "crossborder-line-guide.html", route: "/crossborder-line-guide", expectFaq: 6 },
   { file: "guide-tiktok-obs.html", route: "/guide-tiktok-obs", expectFaq: 2 },
   { file: "guide-amazon-checklist.html", route: "/guide-amazon-checklist", expectFaq: 2 },
   { file: "guide-payment-risk.html", route: "/guide-payment-risk", expectFaq: 2 },
@@ -96,7 +97,7 @@ try {
 // 3. Verify sitemap.xml uses clean URLs and all resolve
 const sitemapXml = fs.readFileSync(path.join(BUILD_DIR, "sitemap.xml"), "utf-8");
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
-check(sitemapUrls.length >= 20, `Expected >= 20 URLs in sitemap.xml, found ${sitemapUrls.length}`);
+check(sitemapUrls.length >= 22, `Expected >= 22 URLs in sitemap.xml, found ${sitemapUrls.length}`);
 
 for (const loc of sitemapUrls) {
   check(loc.startsWith(SITE_ORIGIN), `Sitemap URL outside origin: ${loc}`);

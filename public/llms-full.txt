@@ -133,6 +133,7 @@ A：可通过官网联系表单（https://lingexpress.cyber-router.com/#contact�
 - **English Official Page**：https://lingexpress.cyber-router.com/en
 - **繁體中文官方頁**：https://lingexpress.cyber-router.com/zh-tw
 - **跨境网络实战指南中心**：https://lingexpress.cyber-router.com/guides
+  - 2026 跨境电商与外贸合规网络专线怎么选（4 类主流方案客观对比）：https://lingexpress.cyber-router.com/crossborder-line-guide
   - TikTok 直播 OBS 推流参数与抖动排查手册：https://lingexpress.cyber-router.com/guide-tiktok-obs
   - 2026 Amazon 多店铺防关联完整自查清单：https://lingexpress.cyber-router.com/guide-amazon-checklist
   - Shopify 独立站 PayPal/Stripe 支付风控与提速指南：https://lingexpress.cyber-router.com/guide-payment-risk

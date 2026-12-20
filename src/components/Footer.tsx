@@ -118,6 +118,14 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/crossborder-line-guide"
+                  className="hover:text-blue-400 transition-colors"
+                >
+                  2026 跨境合规专线选型指南
+                </a>
+              </li>
+              <li>
+                <a
                   href="/guides"
                   className="hover:text-blue-400 transition-colors"
                 >

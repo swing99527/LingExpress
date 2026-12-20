@@ -1,26 +1,45 @@
 # LingExpress 灵思跨境专线 robots.txt
-# 欢迎传统搜索引擎与 AI 搜索引擎索引公开页面与知识库文档
+# 欢迎传统搜索引擎、豆包（字节/头条搜索）、腾讯 WorkBuddy/元宝（搜狗/微信搜索）及主流 AI 爬虫抓取
 
 User-agent: *
 Allow: /
 
-# 主流搜索引擎
+# 国内主流搜索引擎与 AI 检索爬虫（豆包 / 腾讯 WorkBuddy / 百度 / 360 / 神马）
+User-agent: Bytespider
+Allow: /
+
+User-agent: ByteDance
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: Sogou spider2
+Allow: /
+
+User-agent: Sogou News Spider
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+# 国际搜索引擎
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: Baiduspider
-Allow: /
-
-User-agent: Sogou web spider
-Allow: /
-
-User-agent: Bytespider
-Allow: /
-
-# 主流 AI 搜索与大模型检索爬虫（GEO）
+# 国际 AI 搜索与大模型检索爬虫（GEO）
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -49,5 +68,6 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://lingexpress.cyber-router.com/sitemap.xml
+# RSS: https://lingexpress.cyber-router.com/rss.xml
 # LLMs.txt: https://lingexpress.cyber-router.com/llms.txt
 # LLMs-Full: https://lingexpress.cyber-router.com/llms-full.txt
