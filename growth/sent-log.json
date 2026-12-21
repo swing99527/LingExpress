@@ -161,6 +161,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-20T04:35:13.639Z"
+    },
+    {
+      "company": "东莞 ESC 电子科技 (ESC Electronics)",
+      "email": "amy@esccharge.com",
+      "subject": "Amy 您好：东莞 3C 快充出海团队合规跨境专线（WhatsApp 防封 + 远程验厂不卡顿）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:36:17.557Z"
+    },
+    {
+      "company": "东莞荣俊电子 (Rongjun GaN Charger)",
+      "email": "yasin@rongjunelc.com",
+      "subject": "Yasin 您好：给荣俊电子外贸团队的合规企业跨境专线方案（替代个人 VPN，7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:36:39.414Z"
+    },
+    {
+      "company": "苏州德尔美美妆工具 (DELM Beauty Tools)",
+      "email": "info@delmgroup.cn",
+      "subject": "给苏州德尔美 (DELM) 出口团队：外贸合规跨境专线与海外社媒/独立站提速方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:36:58.270Z"
+    },
+    {
+      "company": "杭州宾嘉科技 (LockedAir 缓冲包装)",
+      "email": "info@lockedair.com",
+      "subject": "给 LockedAir 出海团队：海外设备远程演示 & 欧美独立站/B2B 合规跨境专线（7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:37:11.405Z"
+    },
+    {
+      "company": "宁波亚茂光电 (Ningbo Yamao LED)",
+      "email": "sales@chinayamao.com",
+      "subject": "宁波照明外贸团队参考：WhatsApp 防封与欧美工程客户 Zoom 沟通合规跨境专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:37:34.986Z"
+    },
+    {
+      "company": "宁波固莱户外 (Ningbo Goodlife Outdoor)",
+      "email": "sales@nbgoodlife.com",
+      "subject": "给固莱户外 (Goodlife Outdoor) 出口团队：合规 SD-WAN 跨境办公与多渠道防风控专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:37:59.173Z"
+    },
+    {
+      "company": "宁波领豪户外 (Linghao Outdoor)",
+      "email": "jenny@linghaotech.com",
+      "subject": "Jenny 您好：车顶帐篷出海视频展示、TikTok 直播与欧美独立站合规低延迟专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:38:16.515Z"
+    },
+    {
+      "company": "厦门奥瑞迪箱包 (Xiamen Oready Bags)",
+      "email": "sales@oreadybags.com",
+      "subject": "给厦门奥瑞迪箱包 (Oready Bags) 外贸团队：合规跨境办公专线（WhatsApp 防封 + 远程验厂加速）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-21T01:38:35.499Z"
     }
   ]
 }

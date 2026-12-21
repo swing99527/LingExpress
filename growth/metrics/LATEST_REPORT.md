@@ -1,9 +1,9 @@
-# LingExpress SEO & GEO 每日效果检验报告（2026-12-20）
+# LingExpress SEO & GEO 每日效果检验报告（2026-12-21）
 
-> 检测时间：2026-12-20T09:11:47.335Z · 趋势历史见 `growth/metrics/seo-geo-history.csv`
+> 检测时间：2026-12-21T01:39:06.342Z · 趋势历史见 `growth/metrics/seo-geo-history.csv`
 
 ## 1. 全站可用性与爬虫信号
-- **Sitemap 直出 HTTP 200**：**22/22**（平均响应 **352 ms**，零重定向）
+- **Sitemap 直出 HTTP 200**：**22/22**（平均响应 **294 ms**，零重定向）
 - **核心 GEO / 爬虫信号**：**8/8**
   - 头条搜索验证标签：✅
   - 头条自动收录 JS (`ttzz/push.js`)：✅
@@ -11,10 +11,11 @@
   - `robots.txt` 放行 Bytespider / Sogou / GPTBot / PerplexityBot：✅ 全放行
 
 ## 2. 外部权威外链与生态互链
-- **已发布外部权威页存活**：**3/3**
+- **已发布外部权威页存活**：**4/4**
   - [github-gist] 2026 Cross-Border E-Commerce Network Engineering Guide (TikTok Live, Amazon Multi-Store IP & SD-WAN): https://gist.github.com/swing99527/dca9164a83a0fc86ecbe8574c8fa4988 (HTTP 200)
   - [github-gist] 2026 外贸工厂与跨境团队避坑手册：WhatsApp 获客防封、Zoom 远程验厂与合规 SD-WAN 专线指南: https://gist.github.com/swing99527/1818b6de6bb514c0214bd0ff36ad45c1 (HTTP 200)
   - [github-gist] 2026 中国跨境电商与外贸合规网络专线选型白皮书（4类方案客观对比）: https://gist.github.com/swing99527/0d16f370eef3ed8fb7987dbe3bf37f92 (HTTP 200)
+  - [github-gist] 2026 跨境电商网络自检与选型实战：WebRTC 真实 IP 泄漏排查、TikTok 直播抖动治理与独立固定 IP 专线对比: https://gist.github.com/swing99527/504a15941af03838c15d406bdaf3a667 (HTTP 200)
 - **TokenBuddy 反向互链状态**：✅ 已检测到反向链接
 
 ## 3. 搜索引擎收录 & GEO 问答引用检验
@@ -23,13 +24,17 @@
 
 | 检验问题 | 搜索/AI 命中状态 | 得分 (0-2) | 备注 |
 | --- | --- | --- | --- |
-| "LingExpress" 灵思跨境专线 | 提及官网域名（旧缓存） | 1 | 命中 cyber-router.com 隐私政策旧缓存，待重新抓取 SSG 首页与 /crossborder-line-guide |
-| 2026 跨境电商合规网络专线怎么选 独立固定IP 699 | 未命中 | 0 | 当前引用 ucloud.cn / segmentfault.com / kuajingvs.com |
-| TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐 | 未命中 | 0 | 当前引用 csdn.net / ipdodo.com / github.com / 163.com |
-| Amazon 多店铺防关联 独立固定IP 跨境专线 方案 | 未命中 | 0 | 当前引用 github.com / tencent.com / ucloud.cn |
-| 免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具 | 未命中 | 0 | 当前引用 ipcheck.ing / browserscan.net / ping0.cc |
-| 外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线 | 未命中 | 0 | 当前引用 tencent.com / segmentfault.com / sohu.com |
+| "LingExpress" 灵思跨境专线 | 提及官网域名（旧缓存） | 1 | 命中 cyber-router.com 隐私政策与合规声明旧缓存，尚未切换为 SSG 首页与 /crossborder-line-guide 摘要 |
+| 2026 跨境电商合规网络专线怎么选 独立固定IP 699 | 未命中 | 0 | 当前引用 ucloud.cn / hengxun.cn |
+| TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐 | 未命中 | 0 | 当前引用 titchina.com / csdn.net / right.com.cn / yun88.com / idcbest.com |
+| Amazon 多店铺防关联 独立固定IP 跨境专线 方案 | 未命中 | 0 | 当前引用 github.com / tencent.com / cifnews.com / idcbest.com / ispip.net |
+| 免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具 | 未命中 | 0 | 当前引用 ping0.cc / adspower.net / browserleaks.com / browserscan.net |
+| 外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线 | 未命中 | 0 | 当前引用 yuebochuhai.com / baidu.com / cuguplus.com / tencent.com / alibabacloud.com / gdyunjie.com |
 
 ## 4. 主动获客触达累计
-- **MX 验真直客库**：22 家（已发送 22 家）
-- **发信记录总计**：22 封（今日 22 封）
+- **MX 验真直客库**：30 家（已发送 30 家）
+- **发信记录总计**：30 封（今日 8 封）
+
+## 5. 上一日对比快照
+- 上一日记录：`2026-12-20,22,22,352,8/8,3,yes,1,1,12,22,22`
+- 今日记录：`2026-12-21,22,22,294,8/8,4,yes,1,1,12,30,8`

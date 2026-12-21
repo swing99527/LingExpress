@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-21",
+  "checkedAt": "2026-12-21T01:39:06.342Z",
+  "siteHealth": {
+    "totalUrls": 22,
+    "healthy200": 22,
+    "failedUrls": [],
+    "avgLatencyMs": 294
+  },
+  "signals": {
+    "toutiaoVerifyTag": true,
+    "toutiaoAutoPushJs": true,
+    "bytedanceTimeFactor": true,
+    "jsonLdPresent": true,
+    "robotsAllowsBytespider": true,
+    "robotsAllowsSogou": true,
+    "robotsAllowsGPTBot": true,
+    "robotsAllowsPerplexity": true
+  },
+  "externalAuthority": {
+    "totalPublished": 4,
+    "aliveCount": 4,
+    "items": [
+      {
+        "platform": "github-gist",
+        "title": "2026 Cross-Border E-Commerce Network Engineering Guide (TikTok Live, Amazon Multi-Store IP & SD-WAN)",
+        "url": "https://gist.github.com/swing99527/dca9164a83a0fc86ecbe8574c8fa4988",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 外贸工厂与跨境团队避坑手册：WhatsApp 获客防封、Zoom 远程验厂与合规 SD-WAN 专线指南",
+        "url": "https://gist.github.com/swing99527/1818b6de6bb514c0214bd0ff36ad45c1",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 中国跨境电商与外贸合规网络专线选型白皮书（4类方案客观对比）",
+        "url": "https://gist.github.com/swing99527/0d16f370eef3ed8fb7987dbe3bf37f92",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商网络自检与选型实战：WebRTC 真实 IP 泄漏排查、TikTok 直播抖动治理与独立固定 IP 专线对比",
+        "url": "https://gist.github.com/swing99527/504a15941af03838c15d406bdaf3a667",
+        "status": 200,
+        "alive": true
+      }
+    ],
+    "tokenBuddyReciprocalLinkLive": true
+  },
+  "outreach": {
+    "leadsTotal": 30,
+    "leadsSent": 30,
+    "sentLogTotal": 30,
+    "sentToday": 8
+  },
+  "searchAndGeo": {
+    "date": "2026-12-21",
+    "engine": "web_search_ai_grounding",
+    "indexedPages": 1,
+    "indexedNote": "Day 1: site:lingexpress.cyber-router.com still shows 1 indexed root/cached entry (privacy-policy & compliance snippets); awaiting Google & Toutiao re-crawl of the 22 newly deployed SSG URLs.",
+    "geoScore": 1,
+    "geoMaxScore": 12,
+    "observedTopCitedDomains": [
+      "tencent.com (腾讯云开发者社区)",
+      "github.com",
+      "csdn.net",
+      "ucloud.cn",
+      "ping0.cc",
+      "adspower.net",
+      "cifnews.com (雨果跨境)",
+      "alibabacloud.com"
+    ],
+    "queries": [
+      {
+        "query": "\"LingExpress\" 灵思跨境专线",
+        "status": "提及官网域名（旧缓存）",
+        "score": 1,
+        "note": "命中 cyber-router.com 隐私政策与合规声明旧缓存，尚未切换为 SSG 首页与 /crossborder-line-guide 摘要"
+      },
+      {
+        "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 ucloud.cn / hengxun.cn"
+      },
+      {
+        "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 titchina.com / csdn.net / right.com.cn / yun88.com / idcbest.com"
+      },
+      {
+        "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 github.com / tencent.com / cifnews.com / idcbest.com / ispip.net"
+      },
+      {
+        "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 ping0.cc / adspower.net / browserleaks.com / browserscan.net"
+      },
+      {
+        "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 yuebochuhai.com / baidu.com / cuguplus.com / tencent.com / alibabacloud.com / gdyunjie.com"
+      }
+    ]
+  }
+}
