@@ -225,6 +225,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-21T01:38:35.499Z"
+    },
+    {
+      "company": "厦门安菲尼宠物用品 (Anfinee Pet)",
+      "email": "info@anfinee-pet.com",
+      "subject": "给安菲尼宠物用品 (Anfinee Pet) 出口团队：WhatsApp 防封与跨境多平台独立 IP 合规专线（7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:34:45.460Z"
+    },
+    {
+      "company": "杭州福杰户外用品 (Hangzhou Fujie Outdoor)",
+      "email": "catherine@hangzhou-outdoor.com",
+      "subject": "Catherine 您好：杭州户外装备外贸团队合规访问 Google / WhatsApp / Zoom 远程验厂专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:35:08.040Z"
+    },
+    {
+      "company": "广州英耀盛电子 (R8 Gaming Peripherals)",
+      "email": "zoe@yysr8.com",
+      "subject": "Zoe 您好：R8 电竞机械键盘出海直播推流与海外多平台防关联合规专线（7 天免费试播）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:35:30.816Z"
+    },
+    {
+      "company": "佛山恩福莱照明 (Foshan Enfolite Lighting)",
+      "email": "info@enfolite.com",
+      "subject": "佛山照明外贸团队参考：WhatsApp 防封与海外工程客户 Zoom 沟通合规跨境专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:35:46.295Z"
+    },
+    {
+      "company": "广州凡威皮具箱包 (Guangzhou Fineway Bags)",
+      "email": "info@finewaybags.com",
+      "subject": "给凡威皮具箱包 (Fineway Bags) 出海团队：独立站/社媒提速与 WhatsApp 防封合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:36:02.700Z"
+    },
+    {
+      "company": "宁波摩菲智能科技 (Ningbo Moffee)",
+      "email": "wayne@moffee.com.cn",
+      "subject": "Wayne 您好：咖啡机出海远程开机演示 & 欧美独立站/Amazon 防关联合规专线（7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:36:22.365Z"
+    },
+    {
+      "company": "苏州亮明电动工具 (Suzhou Liangming Power Tools)",
+      "email": "info@liangming-tools.com",
+      "subject": "给苏州亮明电动工具出口团队：无专职 IT 也能即插即用的外贸合规跨境办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:36:41.879Z"
+    },
+    {
+      "company": "义乌联创商贸 (Yiwu Trading / Union Grand)",
+      "email": "sales@yiwutrading.com",
+      "subject": "义乌跨境出口团队参考：高频 WhatsApp 获客防封 & 多渠道运营合规独立 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-22T01:37:07.293Z"
     }
   ]
 }

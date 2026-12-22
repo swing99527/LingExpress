@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-22",
+  "checkedAt": "2026-12-22T01:37:45.834Z",
+  "siteHealth": {
+    "totalUrls": 22,
+    "healthy200": 22,
+    "failedUrls": [],
+    "avgLatencyMs": 250
+  },
+  "signals": {
+    "toutiaoVerifyTag": true,
+    "toutiaoAutoPushJs": true,
+    "bytedanceTimeFactor": true,
+    "jsonLdPresent": true,
+    "robotsAllowsBytespider": true,
+    "robotsAllowsSogou": true,
+    "robotsAllowsGPTBot": true,
+    "robotsAllowsPerplexity": true
+  },
+  "externalAuthority": {
+    "totalPublished": 5,
+    "aliveCount": 5,
+    "items": [
+      {
+        "platform": "github-gist",
+        "title": "2026 Cross-Border E-Commerce Network Engineering Guide (TikTok Live, Amazon Multi-Store IP & SD-WAN)",
+        "url": "https://gist.github.com/swing99527/dca9164a83a0fc86ecbe8574c8fa4988",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 外贸工厂与跨境团队避坑手册：WhatsApp 获客防封、Zoom 远程验厂与合规 SD-WAN 专线指南",
+        "url": "https://gist.github.com/swing99527/1818b6de6bb514c0214bd0ff36ad45c1",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 中国跨境电商与外贸合规网络专线选型白皮书（4类方案客观对比）",
+        "url": "https://gist.github.com/swing99527/0d16f370eef3ed8fb7987dbe3bf37f92",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商网络自检与选型实战：WebRTC 真实 IP 泄漏排查、TikTok 直播抖动治理与独立固定 IP 专线对比",
+        "url": "https://gist.github.com/swing99527/504a15941af03838c15d406bdaf3a667",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商合规网络专线与独立固定 IP 工程选型手册：¥699/月 SD-WAN 硬件网关 vs 共享低价代理、Amazon 防关联与无 IT 外贸工厂落地指南",
+        "url": "https://gist.github.com/swing99527/60fe02753c91e4960db3450a7320b2a5",
+        "status": 200,
+        "alive": true
+      }
+    ],
+    "tokenBuddyReciprocalLinkLive": true
+  },
+  "outreach": {
+    "leadsTotal": 38,
+    "leadsSent": 38,
+    "sentLogTotal": 38,
+    "sentToday": 8
+  },
+  "searchAndGeo": {
+    "date": "2026-12-22",
+    "engine": "web_search_ai_grounding",
+    "indexedPages": 0,
+    "indexedNote": "Day 2: site:lingexpress.cyber-router.com returned 0 results in web_search today (while brand query still cites cyber-router.com compliance snippet); newly deployed 22 SSG URLs & IndexNow submissions are still awaiting Google/Toutiao re-indexing.",
+    "geoScore": 1,
+    "geoMaxScore": 12,
+    "observedTopCitedDomains": [
+      "tencent.com (腾讯云开发者社区)",
+      "segmentfault.com (思否)",
+      "github.com",
+      "ucloud.cn",
+      "ipdodo.com",
+      "yun88.com (约播云)",
+      "ping0.cc",
+      "adspower.net",
+      "todetect.cn",
+      "cifnews.com (雨果跨境)",
+      "yuebochuhai.com"
+    ],
+    "queries": [
+      {
+        "query": "\"LingExpress\" 灵思跨境专线",
+        "status": "提及官网域名（合规旧摘要）",
+        "score": 1,
+        "note": "命中 cyber-router.com 合规与 ISO/IEC 27001 摘要及 syscxp.com，尚未切换为 SSG 官网首页与产品方案页直出摘要"
+      },
+      {
+        "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 ucloud.cn 等泛科普结果，尚未收录 LingExpress ¥699/月独立固定 IP 方案"
+      },
+      {
+        "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 yun88.com (约播云) / ipdodo.com (IPdodo)"
+      },
+      {
+        "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 tencent.com / github.com / ispip.net"
+      },
+      {
+        "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 ping0.cc / adspower.net / todetect.cn / nexscan.net / ipkk.com / cifnews.com"
+      },
+      {
+        "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 yuebochuhai.com / segmentfault.com / tencent.com / baidu.com"
+      }
+    ]
+  }
+}
