@@ -289,6 +289,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-22T01:37:07.293Z"
+    },
+    {
+      "company": "深圳奥迪美克科技 (Audiomek)",
+      "email": "sales@audiomek.com",
+      "subject": "给奥迪美克 (Audiomek) 出海团队：无线音频外贸 WhatsApp 防封 & 远程验厂低延迟合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:37:14.247Z"
+    },
+    {
+      "company": "深圳爱洛瓦声学 (Alova Audio)",
+      "email": "sales@alovaaudio.com",
+      "subject": "给爱洛瓦声学 (Alova Audio) 出海团队：开放式耳机出海 TikTok 直播与多渠道防关联合规专线（7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:37:36.168Z"
+    },
+    {
+      "company": "东莞源哲声学 (KZ Acoustics)",
+      "email": "judy@kzhifi.com",
+      "subject": "Judy 您好：KZ 声学全球 DTC 独立站、TikTok 直播与 Amazon 多店防关联合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:37:59.040Z"
+    },
+    {
+      "company": "东莞索爱电子 (Dongguan Suoai / Auladio)",
+      "email": "kelly@szsoai.com",
+      "subject": "Kelly 您好：电竞外设与音频出海团队合规 SD-WAN 专线（TikTok 直播抗抖动 + 外贸防封）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:38:13.405Z"
+    },
+    {
+      "company": "佛山顺德 OGPS 户外家具 (OGPS Group)",
+      "email": "olivia.huang@ogpsgroup.com",
+      "subject": "Olivia 您好：佛山户外家具出口团队无专职 IT 也能即插即用的合规外贸跨境专线（WhatsApp 防封 + Zoom 验厂）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:38:29.084Z"
+    },
+    {
+      "company": "深圳奥迪源电子 (Audiosources)",
+      "email": "marketing@audiosources.net",
+      "subject": "给奥迪源 (Audiosources) 海外营销团队：汽配影音出海社媒投流、独立站与 WhatsApp 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:38:44.289Z"
+    },
+    {
+      "company": "深圳益顺光电 (Shenzhen Yesun LED)",
+      "email": "sales@yesun-led.com",
+      "subject": "给益顺光电 (Yesun LED) 出口团队：植物照明出海 Google / WhatsApp 防封与 Zoom 验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:38:58.186Z"
+    },
+    {
+      "company": "深圳菲亚特光电 (FYTLED)",
+      "email": "info@fytled.com",
+      "subject": "给 FYTLED 照明出海团队：欧美工程客户 Zoom 沟通 & 多渠道防风控合规企业跨境专线（7 天试用）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-23T01:39:22.892Z"
     }
   ]
 }

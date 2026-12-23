@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "engine": "web_search_ai_grounding",
+  "indexedPages": 2,
+  "indexedNote": "Day 3: site:lingexpress.cyber-router.com returned 2 indexed results on cyber-router.com (privacy policy & compliance statement mentioning LingExpress 灵思跨境专线 and lingexpress@cyber-router.com), recovering from 0 on 2026-12-22; newly deployed 22 SSG business/pricing/tool URLs are still awaiting full search re-indexing.",
+  "geoScore": 1,
+  "geoMaxScore": 12,
+  "observedTopCitedDomains": [
+    "segmentfault.com (思否)",
+    "tencent.com (腾讯云开发者社区)",
+    "github.com",
+    "cifnews.com (雨果跨境)",
+    "ucloud.cn",
+    "yun88.com (约播云)",
+    "yuebochuhai.com",
+    "ipdodo.com",
+    "browserscan.net",
+    "browserleaks.com",
+    "ping0.cc",
+    "nodemaven.com"
+  ],
+  "queries": [
+    {
+      "query": "\"LingExpress\" 灵思跨境专线",
+      "status": "提及官网域名（合规旧摘要）",
+      "score": 1,
+      "note": "命中 cyber-router.com 与 syscxp.com 合规及 ISO/IEC 27001、GDPR 声明摘要，尚未切换为 SSG 官网首页、方案定价与测速工具页直出摘要"
+    },
+    {
+      "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 segmentfault.com / ucloud.cn（且将 699 误解为低价 699/年共享账号版），尚未收录 LingExpress ¥699/月合规 SD-WAN 独立固定 IP 方案"
+    },
+    {
+      "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 yun88.com (约播云) / ipdodo.com (IPdodo) / yuebochuhai.com"
+    },
+    {
+      "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 tencent.com (腾讯云开发者社区) / cifnews.com / github.com / wallmama.com"
+    },
+    {
+      "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 browserscan.net / browserleaks.com / ping0.cc / nodemaven.com"
+    },
+    {
+      "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 segmentfault.com (思否) / baidu.com / yuebochuhai.com / allbrightlaw.com"
+    }
+  ]
+}
