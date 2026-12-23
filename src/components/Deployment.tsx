@@ -1,134 +1,159 @@
 import { Card } from "./ui/card";
-import { CheckCircle2, ClipboardCheck, Rocket, BarChart3, ArrowRight } from "lucide-react";
+import {
+  ClipboardCheck,
+  Router,
+  Wifi,
+  Headphones,
+  Clock,
+  CheckCircle2,
+  ArrowRight,
+} from "lucide-react";
 
 export function Deployment() {
   const steps = [
     {
+      step: "01",
       icon: ClipboardCheck,
-      title: "需求确认",
-      description: "深入了解您的业务场景和网络需求",
-      timeline: "第1-2天"
+      title: "确认地区与配置",
+      description: "告知目标国家和地区、原生住宅 IP 数量、主要用途及同时上网设备数，确认套餐与组合。",
     },
     {
-      icon: Rocket,
-      title: "开通试点",
-      description: "快速部署G102设备，开通专属通道",
-      timeline: "第3-5天"
+      step: "02",
+      icon: Router,
+      title: "预配专线设备发货",
+      description: "出厂前预配置所选地区的原生家庭住宅 IP 与智能分流策略，顺丰包邮快速寄达。",
     },
     {
-      icon: BarChart3,
-      title: "效果对比",
-      description: "A/B测试对比，验证性能提升",
-      timeline: "第6-10天"
+      step: "03",
+      icon: Wifi,
+      title: "Wi-Fi / 网线即插即用",
+      description: "插电联网即可投入使用：手机和平板连 Wi-Fi，电脑接网线，国内外流量自动分流。",
     },
     {
-      icon: CheckCircle2,
-      title: "全量上线",
-      description: "全面切换，持续优化保障",
-      timeline: "第11-14天"
-    }
+      step: "04",
+      icon: Headphones,
+      title: "24 小时售后护航",
+      description: "如遇设备无法联网、访问异常或网速问题，随时联系售后团队第一时间定位排查。",
+    },
   ];
 
   return (
-    <section id="deployment" aria-labelledby="deployment-heading" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-12">
-          <h2 id="deployment-heading" className="mb-4 text-gray-900">
-            我们承诺，专业护航
-          </h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
-            两周快速上线，全程专业团队支持，让您的跨境业务快速起飞
+    <section
+      id="deployment"
+      aria-labelledby="deployment-heading"
+      className="py-20 sm:py-24 bg-[#F4F8FB] border-y border-slate-200/80"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-slate-200 mb-12">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">
+              开通流程与售后服务
+            </p>
+            <h2
+              id="deployment-heading"
+              className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tracking-tight"
+            >
+              快速开通，24 小时售后全程护航
+            </h2>
+          </div>
+          <p className="text-slate-600 text-base sm:text-lg max-w-xl">
+            设备预配好地区与分流策略，无需专职网管，插上网线或连接 Wi-Fi 即可全员上手。
           </p>
         </div>
 
-        <div className="relative">
-          {/* Timeline Line - Hidden on mobile */}
-          <div className="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-blue-200 via-blue-400 to-green-400 -translate-y-1/2 z-0"></div>
-
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 relative z-10">
-            {steps.map((step, index) => {
-              const Icon = step.icon;
-              return (
-                <Card key={index} className="p-6 bg-white hover:shadow-xl transition-shadow border-2">
-                  <div className="flex flex-col items-center text-center">
-                    <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
-                      <Icon className="w-8 h-8 text-white" />
-                    </div>
-                    <div className="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm mb-3">
-                      {step.timeline}
-                    </div>
-                    <h3 className="mb-2 text-gray-900">
-                      {step.title}
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      {step.description}
-                    </p>
+        {/* 4 Steps Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+          {steps.map((item) => {
+            const Icon = item.icon;
+            return (
+              <Card
+                key={item.step}
+                className="p-6 bg-white border border-slate-200 hover:border-teal-500/60 hover:shadow-md transition-all duration-200 rounded-xl flex flex-col"
+              >
+                <div className="flex items-center justify-between mb-5">
+                  <div className="w-11 h-11 rounded-xl bg-[#0A1D42] text-teal-300 flex items-center justify-center">
+                    <Icon className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  {index < steps.length - 1 && (
-                    <div className="hidden md:flex absolute top-1/2 -right-3 -translate-y-1/2 z-20">
-                      <ArrowRight className="w-6 h-6 text-blue-400" />
-                    </div>
-                  )}
-                </Card>
-              );
-            })}
-          </div>
+                  <span className="text-2xl font-bold text-slate-200 tabular-nums">
+                    {item.step}
+                  </span>
+                </div>
+                <h3 className="text-lg font-bold text-[#0A1D42] mb-2">{item.title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{item.description}</p>
+              </Card>
+            );
+          })}
         </div>
 
-        <div className="mt-12 grid md:grid-cols-3 gap-6">
-          <Card className="p-6 bg-gradient-to-br from-blue-50 to-blue-100 border-2 border-blue-200">
-            <h3 className="mb-3 text-gray-900">明确的KPI承诺</h3>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>直播首帧时间 {'<'} 2秒</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>卡顿率 {'<'} 1%</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>支付成功率 95%+（高优链路目标 99.5%）</span>
-              </li>
-            </ul>
-          </Card>
+        {/* Prominent 24h After-Sales Support Card (Mirrors PDF Page 4 Dark Navy Box) */}
+        <div className="rounded-2xl bg-[#0A1D42] text-white p-7 sm:p-10 shadow-lg">
+          <div className="grid lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 text-teal-300 text-xs font-bold uppercase tracking-widest mb-3">
+                <Clock className="w-4 h-4" aria-hidden="true" />
+                24/7 TECHNICAL SUPPORT
+              </div>
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+                <span className="text-teal-300 tabular-nums">24 小时</span> 售后服务
+              </h3>
+              <p className="text-slate-200 text-base leading-relaxed mb-4">
+                如遇设备无法联网、访问异常或网速问题，可随时联系售后。请告知
+                <strong className="text-white font-semibold">
+                  故障出现的时间、设备类型和接入方式
+                </strong>
+                ，方便我们快速排查。
+              </p>
+              <div className="flex flex-wrap gap-4 text-xs sm:text-sm text-slate-300">
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-teal-400" aria-hidden="true" />
+                  全天候故障响应
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-teal-400" aria-hidden="true" />
+                  远程诊断与分流调优
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-teal-400" aria-hidden="true" />
+                  多地区 IP 组合咨询
+                </span>
+              </div>
+            </div>
 
-          <Card className="p-6 bg-gradient-to-br from-green-50 to-green-100 border-2 border-green-200">
-            <h3 className="mb-3 text-gray-900">SLA服务保障</h3>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>网络可用性 99.9%（企业方案 99.95%）</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>7×24小时技术支持</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>故障响应时间 {'<'} 30分钟</span>
-              </li>
-            </ul>
-          </Card>
-
-          <Card className="p-6 bg-gradient-to-br from-purple-50 to-purple-100 border-2 border-purple-200">
-            <h3 className="mb-3 text-gray-900">专业团队支持</h3>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>专属客户经理一对一服务</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>定期业务优化建议</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                <span>免费网络诊断与咨询</span>
-              </li>
-            </ul>
-          </Card>
+            <div className="lg:col-span-5 bg-white/8 border border-white/15 rounded-xl p-6">
+              <h4 className="text-base font-bold text-teal-300 mb-2">开通咨询准备清单</h4>
+              <p className="text-sm text-slate-200 leading-relaxed mb-5">
+                为了更快为您匹配方案，开通咨询时请告知以下 4 项信息：
+              </p>
+              <ul className="grid grid-cols-2 gap-2.5 text-sm text-white mb-5">
+                <li className="px-3 py-2 rounded-lg bg-white/8 border border-white/10 font-medium">
+                  1. 目标地区
+                </li>
+                <li className="px-3 py-2 rounded-lg bg-white/8 border border-white/10 font-medium">
+                  2. IP 数量
+                </li>
+                <li className="px-3 py-2 rounded-lg bg-white/8 border border-white/10 font-medium">
+                  3. 主要用途
+                </li>
+                <li className="px-3 py-2 rounded-lg bg-white/8 border border-white/10 font-medium">
+                  4. 同时上网设备数
+                </li>
+              </ul>
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+                  if (typeof window !== "undefined")
+                    window.history.replaceState(null, "", "#contact");
+                }}
+                className="inline-flex items-center justify-center w-full gap-2 px-5 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-[#06112B] font-bold text-sm transition-colors"
+              >
+                立即填写开通咨询
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react-swc';
+import tailwindcss from '@tailwindcss/vite';
 import fs from 'node:fs';
 import path from 'path';
 
@@ -22,7 +23,7 @@ function cleanUrlDevPlugin(): Plugin {
 }
 
 export default defineConfig(({ isSsrBuild }) => ({
-  plugins: [react(), cleanUrlDevPlugin()],
+  plugins: [tailwindcss(), react(), cleanUrlDevPlugin()],
   resolve: {
     extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
     alias: {

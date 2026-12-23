@@ -5,68 +5,63 @@ export function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="bg-gray-900 text-gray-300 py-12">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+    <footer className="bg-[#06112B] text-slate-300 py-14 border-t border-white/10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <Logo className="w-10 h-10" />
-              <div className="flex flex-col">
-                <span className="text-white text-xl">LingExpress</span>
-                <span className="text-sm text-gray-400">灵思跨境专线</span>
+              <Logo className="w-9 h-9" />
+              <div className="flex flex-col leading-tight">
+                <span className="text-white text-lg font-bold tracking-tight">LingExpress</span>
+                <span className="text-xs text-teal-300 font-medium">灵思跨境专线</span>
               </div>
             </div>
-            <p className="text-gray-400 mb-4">
-              专注解决跨境电商网络与运营问题
+            <p className="text-slate-200 font-medium mb-2.5 text-sm sm:text-base">
+              面向跨境电商、TikTok 店铺与海外 AI 应用的跨境网络专线
             </p>
-            <p className="text-sm text-gray-500">
-              为跨境电商、TikTok/YouTube 直播带货与多店铺出海企业提供合规 SD-WAN 专线、独立固定 IP 防关联与 AI 智能运营一站式解决方案。
+            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-lg">
+              配备 21 个国家和地区原生家庭住宅 IP，国内外流量自动分流，一台专线设备支持 Wi-Fi 与网线接入多台电脑和手机，¥599/月起并配备 24 小时售后服务。
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h2 className="text-white mb-4 text-base font-medium">快速导航</h2>
-            <ul className="space-y-2 text-sm">
+            <h2 className="text-white mb-4 text-sm font-bold uppercase tracking-wider">快速导航</h2>
+            <ul className="space-y-2.5 text-sm">
               <li>
-                <a href="#problems" className="hover:text-blue-400 transition-colors">
-                  业务痛点
+                <a href="#solution" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  应用与流量分流
                 </a>
               </li>
               <li>
-                <a href="#solution" className="hover:text-blue-400 transition-colors">
-                  解决方案
+                <a href="#coverage" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  覆盖 21 个国家和地区
                 </a>
               </li>
               <li>
-                <a href="#comparison" className="hover:text-blue-400 transition-colors">
-                  专线 vs VPN 对比
+                <a href="#comparison" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  专线 vs 普通 VPN
                 </a>
               </li>
               <li>
-                <a href="#use-cases" className="hover:text-blue-400 transition-colors">
-                  客户案例与 ROI
+                <a href="#pricing" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  三档套餐报价
                 </a>
               </li>
               <li>
-                <a href="#pricing" className="hover:text-blue-400 transition-colors">
-                  价格套餐
+                <a href="#deployment" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  开通流程与 24h 售后
                 </a>
               </li>
               <li>
-                <a href="#deployment" className="hover:text-blue-400 transition-colors">
-                  14 天部署流程
+                <a href="#faq" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  常见问题解答
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-blue-400 transition-colors">
-                  常见问题
-                </a>
-              </li>
-              <li>
-                <a href="#contact" className="hover:text-blue-400 transition-colors">
-                  联系我们
+                <a href="#contact" className="text-slate-300 hover:text-teal-300 transition-colors">
+                  开通咨询
                 </a>
               </li>
             </ul>
@@ -74,84 +69,83 @@ export function Footer() {
 
           {/* Topic Solutions */}
           <div>
-            <h2 className="text-white mb-4 text-base font-medium">专题解决方案</h2>
-            <ul className="space-y-2 text-sm">
+            <h2 className="text-white mb-4 text-sm font-bold uppercase tracking-wider">
+              专题与工具
+            </h2>
+            <ul className="space-y-2.5 text-sm">
               <li>
                 <a
                   href="/tiktok-live-line"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  TikTok / YouTube 跨境直播专线
+                  TikTok 店铺与跨境直播专线
                 </a>
               </li>
               <li>
                 <a
                   href="/amazon-anti-association-ip"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  Amazon / Shopify 多店铺独立 IP 防关联
+                  多店铺原生住宅 IP 防关联
                 </a>
               </li>
               <li>
                 <a
                   href="/shopify-payment-network"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  独立站 PayPal / Stripe 支付与客服加速
+                  独立站支付与客服专线方案
                 </a>
               </li>
               <li>
                 <a
                   href="/sd-wan-vs-vpn"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  SD-WAN 跨境专线 vs 普通 VPN 对比
+                  SD-WAN 专线 vs 普通 VPN 对比
                 </a>
               </li>
               <li>
                 <a
                   href="/b2b-export-network"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  外贸 B2B 与科技研发合规专线
+                  外贸 B2B 与海外 AI 办公专线
                 </a>
               </li>
               <li>
                 <a
                   href="/crossborder-line-guide"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
                   2026 跨境合规专线选型指南
                 </a>
               </li>
               <li>
-                <a
-                  href="/guides"
-                  className="hover:text-blue-400 transition-colors"
-                >
+                <a href="/guides" className="text-slate-300 hover:text-teal-300 transition-colors">
                   跨境实战指南中心
                 </a>
               </li>
               <li>
                 <a
                   href="/network-check"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  跨境网络 &amp; WebRTC 免费体检
+                  免费网络测速 &amp; WebRTC 体检
                 </a>
               </li>
               <li>
                 <a
                   href="/roi-calculator"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  跨境网络损失 &amp; ROI 计算器
+                  跨境专线 ROI 计算器
                 </a>
               </li>
               <li>
                 <a
                   href="/llms-full.txt"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
                   完整产品知识库 (LLMs Full)
                 </a>
@@ -161,42 +155,42 @@ export function Footer() {
                   href="https://tokenbuddy.site/"
                   target="_blank"
                   rel="noopener"
-                  className="hover:text-blue-400 transition-colors"
+                  className="text-slate-300 hover:text-teal-300 transition-colors"
                 >
-                  生态产品：TokenBuddy AI API 网关 ↗
+                  生态产品：TokenBuddy AI API 网关
                 </a>
               </li>
             </ul>
           </div>
         </div>
 
-        <Separator className="bg-gray-700 mb-8" />
+        <Separator className="bg-white/10 mb-7" />
 
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-slate-400">
           <p>© {currentYear} LingExpress 灵思跨境专线. 版权所有</p>
-          <div className="flex flex-wrap justify-center gap-6">
-            <a href="/privacy-policy" className="hover:text-blue-400 transition-colors">
+          <div className="flex flex-wrap justify-center gap-5">
+            <a href="/privacy-policy" className="hover:text-teal-300 transition-colors">
               隐私政策
             </a>
-            <a href="/terms-of-service" className="hover:text-blue-400 transition-colors">
+            <a href="/terms-of-service" className="hover:text-teal-300 transition-colors">
               服务条款
             </a>
-            <a href="/compliance" className="hover:text-blue-400 transition-colors">
+            <a href="/compliance" className="hover:text-teal-300 transition-colors">
               合规声明
             </a>
-            <a href="/zh-tw" hrefLang="zh-TW" className="hover:text-blue-400 transition-colors">
+            <a href="/zh-tw" hrefLang="zh-TW" className="hover:text-teal-300 transition-colors">
               繁體中文
             </a>
-            <a href="/en" hrefLang="en" className="hover:text-blue-400 transition-colors">
+            <a href="/en" hrefLang="en" className="hover:text-teal-300 transition-colors">
               English
             </a>
-            <a href="/rss.xml" className="hover:text-blue-400 transition-colors">
+            <a href="/rss.xml" className="hover:text-teal-300 transition-colors">
               RSS
             </a>
-            <a href="/llms.txt" className="hover:text-blue-400 transition-colors">
+            <a href="/llms.txt" className="hover:text-teal-300 transition-colors">
               LLMs.txt
             </a>
-            <a href="/sitemap.xml" className="hover:text-blue-400 transition-colors">
+            <a href="/sitemap.xml" className="hover:text-teal-300 transition-colors">
               站点地图
             </a>
           </div>

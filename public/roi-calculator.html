@@ -90,18 +90,18 @@
               },
               {
                 "@type": "Question",
-                "name": "中小跨境团队升级 ¥699/月或 ¥1,699/月的专线通常多久能回本？",
+                "name": "中小跨境团队升级 ¥599/月、¥1,299/月或 ¥1,899/月的专线通常多久能回本？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "根据已上线客户实测，多店铺运营商平均 1 个月回本、成长型电商公司约 1.5 个月回本、独立站卖家约 2 个月回本、TikTok 直播电商团队约 3 个月回本；且支持 7 天免费试用（专业方案）与 7 天无理由全额退款。"
+                  "text": "根据跨境卖家与 TikTok 店铺实测，消除共享 IP 风控、支付超时与视频上传卡顿后，多数团队 1-3 个月内即可收回月度网络投入，同时省去员工各自购买与切换个人 VPN 的维护成本。"
                 }
               },
               {
                 "@type": "Question",
-                "name": "测算出的推荐方案是否需要一次性签年约或额外买硬件？",
+                "name": "基础版、进阶版与专业版三档套餐如何按设备和带宽选择？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "不需要。LingExpress 全部套餐均支持按月付费、随时取消，且基础方案含 G102 网关硬件租用、专业方案含硬件买断，顺丰包邮开箱即用，无隐形费用。"
+                  "text": "基础版 ¥599/月（20M、1 个原生家庭住宅 IP、5-8 台设备）适合日常运营；进阶版 ¥1,299/月（50M、3 个原生住宅 IP、8-15 台设备）适合团队协作上传商品图和短视频；专业版 ¥1,899/月（100M、5 个原生住宅 IP、15-30 台设备）适合批量上传高清视频或大文件，三档均配 24 小时售后服务。"
                 }
               }
             ]
@@ -260,8 +260,8 @@
 
             <div class="plan-rec">
               <div class="tag">系统为您匹配的推荐方案</div>
-              <div id="recPlanName" class="name">专业方案 · ¥1,699 / 月</div>
-              <p id="recPlanDesc">含 100Mbps SD-WAN 专线、5 个独立固定 IP、AI 智能客服、多平台订单聚合、G102 网关买断与 7×24h 专家支持，支持 7 天免费试用。</p>
+              <div id="recPlanName" class="name">进阶版 · ¥1,299 / 月（50M）</div>
+              <p id="recPlanDesc">50M 专线带宽、3 个原生家庭住宅 IP（21 地可选）、支持 8-15 台电脑和手机同时连接，国内外流量自动分流，配备 24 小时售后服务。</p>
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:12px;">
@@ -280,12 +280,12 @@
             <p>测算模型基于 LingExpress 已服务的 500+ 跨境电商客户真实数据沉淀：包括支付成功率从约 60%-75% 恢复至 95%+ 挽回的订单、直播卡顿消除后提升的观看与转化收益，以及多店铺独立 IP 防关联降低的资产风控敞口。</p>
           </div>
           <div class="card">
-            <h3>中小跨境团队升级 ¥699/月或 ¥1,699/月的专线通常多久能回本？</h3>
-            <p>根据已上线客户实测，多店铺运营商平均 1 个月回本、成长型电商公司约 1.5 个月回本、独立站卖家约 2 个月回本、TikTok 直播电商团队约 3 个月回本；且支持 7 天免费试用（专业方案）与 7 天无理由全额退款。</p>
+            <h3>中小跨境团队升级 ¥599/月、¥1,299/月或 ¥1,899/月的专线通常多久能回本？</h3>
+            <p>根据跨境卖家与 TikTok 店铺实测，消除共享 IP 风控、支付超时与视频上传卡顿后，多数团队 1-3 个月内即可收回月度网络投入，同时省去员工各自购买与切换个人 VPN 的维护成本。</p>
           </div>
           <div class="card">
-            <h3>测算出的推荐方案是否需要一次性签年约或额外买硬件？</h3>
-            <p>不需要。LingExpress 全部套餐均支持按月付费、随时取消，且基础方案含 G102 网关硬件租用、专业方案含硬件买断，顺丰包邮开箱即用，无隐形费用。</p>
+            <h3>基础版、进阶版与专业版三档套餐如何按设备和带宽选择？</h3>
+            <p>基础版 ¥599/月（20M、1 个原生家庭住宅 IP、5-8 台设备）适合日常运营；进阶版 ¥1,299/月（50M、3 个原生住宅 IP、8-15 台设备）适合团队协作上传商品图和短视频；专业版 ¥1,899/月（100M、5 个原生住宅 IP、15-30 台设备）适合批量上传高清视频或大文件，三档均配 24 小时售后服务。</p>
           </div>
         </div>
       </section>
@@ -364,18 +364,18 @@
           const totalMonthlyLoss = payLossProfit + liveLossProfit + opsRiskLoss;
           const recoverableGain = totalMonthlyLoss * 0.7;
 
-          // Plan recommendation
-          let planCost = 699;
-          let planName = "基础方案 · ¥699 / 月";
-          let planDesc = "含 50Mbps SD-WAN 专线、2 个独立固定 IP、支持 5-10 台设备、G102 网关硬件租用与 99.9% SLA 保障。";
-          if (gmvWan > 300 || shops > 6) {
-            planCost = 3999;
-            planName = "企业定制方案 · 按需报价";
-            planDesc = "含 200Mbps+ 可扩展专线、无限独立固定 IP 按需分配、定制 AI 训练、多硬件支持与 99.95% SLA 保障（上表按参考企业级月投入测算）。";
-          } else if (gmvWan >= 50 || shops > 2 || sessions >= 10) {
-            planCost = 1699;
-            planName = "专业方案 · ¥1,699 / 月（最受欢迎）";
-            planDesc = "含 100Mbps SD-WAN 专线、5 个独立固定 IP、AI 智能客服、多平台订单聚合、G102 网关买断与 7×24h 30 分钟响应，支持 7 天免费试用。";
+          // Plan recommendation (aligned with latest service manual: ¥599 / ¥1,299 / ¥1,899)
+          let planCost = 599;
+          let planName = "基础版 · ¥599 / 月（20M 日常运营）";
+          let planDesc = "20M 专线带宽、1 个原生家庭住宅 IP、支持 5-8 台设备同时连接，国内外流量自动分流，支持跨境电商、TikTok 店铺、ChatGPT 与 Gemini，配 24 小时售后。";
+          if (gmvWan > 150 || shops > 3 || sessions >= 20) {
+            planCost = 1899;
+            planName = "专业版 · ¥1,899 / 月（100M 批量上传）";
+            planDesc = "100M 专线带宽、5 个原生家庭住宅 IP（21 地可选）、支持 15-30 台设备并发传输高清视频与大文件，国内外流量自动分流，配 24 小时售后。";
+          } else if (gmvWan >= 50 || shops > 1 || sessions >= 8) {
+            planCost = 1299;
+            planName = "进阶版 · ¥1,299 / 月（50M 团队协作）";
+            planDesc = "50M 专线带宽、3 个原生家庭住宅 IP（21 地可选）、支持 8-15 台设备多人协作并上传商品图与短视频，国内外流量自动分流，配 24 小时售后。";
           }
 
           const paybackDays = Math.max(1, Math.round((planCost / Math.max(1, recoverableGain)) * 30));

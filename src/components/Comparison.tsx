@@ -1,128 +1,144 @@
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "./ui/table";
-import { Check, X, Zap, Activity, Shield, Briefcase, Server, Clock } from "lucide-react";
+import { Check, X, Zap, Shield, Split, Server, Sparkles, Headphones, ArrowRight } from "lucide-react";
 
 export function Comparison() {
   const comparisonData = [
     {
-      metric: "响应速度（网络 RTT 时延）",
-      icon: Zap,
-      vpn: { value: "150-200ms", status: "bad", desc: "公网转发，忽高忽低" },
-      lingexpress: { value: "30-50ms", status: "good", desc: "SD-WAN 专线稳定快速" }
-    },
-    {
-      metric: "画面流畅度（网络抖动）",
-      icon: Activity,
-      vpn: { value: "20-30ms", status: "bad", desc: "直播易卡顿丢包" },
-      lingexpress: { value: "2-5ms", status: "good", desc: "直播卡顿率 < 1%" }
-    },
-    {
-      metric: "账号安全性（合规与 IP）",
+      metric: "IP 类型与纯净度",
       icon: Shield,
-      vpn: { value: "共享动态 IP / 高风险", status: "bad", desc: "易触发平台关联封号" },
-      lingexpress: { value: "合规备案 + 独立固定 IP", status: "good", desc: "每店铺物理/路由隔离" }
+      vpn: { value: "共享机房动态 IP", desc: "万人复用，易触发店铺关联与风控" },
+      lingexpress: { value: "原生家庭住宅 IP", desc: "21 个国家和地区可选，每档配 1-5 个独立 IP" },
     },
     {
-      metric: "网络可用性（SLA 保障）",
-      icon: Clock,
-      vpn: { value: "无 SLA 保障", status: "bad", desc: "高峰期频繁断连" },
-      lingexpress: { value: "99.9% - 99.95% SLA", status: "good", desc: "7×24h 专家 30 分钟响应" }
+      metric: "国内外访问体验",
+      icon: Split,
+      vpn: { value: "全局代理 / 手动切换", desc: "开代理微信卡顿，关代理外网断开" },
+      lingexpress: { value: "国内外流量自动分流", desc: "微信与国内物流走本地，海外业务走专线" },
     },
     {
-      metric: "团队部署方式",
+      metric: "多设备接入方式",
       icon: Server,
-      vpn: { value: "终端逐台装软件", status: "bad", desc: "维护繁琐易掉线" },
-      lingexpress: { value: "G102 智能网关即插即用", status: "good", desc: "插电联网覆盖全团队设备" }
+      vpn: { value: "逐台安装代理软件", desc: "电脑/手机维护繁琐，易掉线难管控" },
+      lingexpress: { value: "一台专线设备覆盖全组", desc: "支持 Wi-Fi 与网线接入，同时连 5-30 台设备" },
     },
     {
-      metric: "推荐用途",
-      icon: Briefcase,
-      vpn: { value: "个人临时浏览", status: "bad", desc: "轻量非商用" },
-      lingexpress: { value: "跨境核心生产业务", status: "good", desc: "直播、独立站与多店铺运营" }
-    }
+      metric: "带宽与传输稳定性",
+      icon: Zap,
+      vpn: { value: "共享公网拥堵波动", desc: "150-200ms 时延，上传视频频繁失败" },
+      lingexpress: { value: "20M / 50M / 100M 独享专线", desc: "低时延低抖动，支持日常运营至高清批量上传" },
+    },
+    {
+      metric: "海外 AI 与平台适配",
+      icon: Sparkles,
+      vpn: { value: "ChatGPT / TikTok 频遭拦截", desc: "脏 IP 容易拒绝访问或验证死循环" },
+      lingexpress: { value: "全档支持电商 / TikTok / AI", desc: "三档均支持跨境电商、TikTok 店铺、ChatGPT 与 Gemini" },
+    },
+    {
+      metric: "售后与故障排查",
+      icon: Headphones,
+      vpn: { value: "无售后或工单响应慢", desc: "断网无人处理，直接耽误发货与直播" },
+      lingexpress: { value: "24 小时售后服务", desc: "断网、访问异常或网速问题随时响应排查" },
+    },
   ];
 
   return (
     <section
       id="comparison"
       aria-labelledby="comparison-heading"
-      className="py-20 bg-gradient-to-br from-gray-50 to-blue-50"
+      className="py-20 sm:py-24 bg-[#F4F8FB] border-y border-slate-200/80"
     >
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-12">
-          <h2 id="comparison-heading" className="mb-4 text-gray-900">
-            为什么 LingExpress 跨境专线是您的唯一正确选择？
-          </h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
-            带宽大 ≠ 体验好。跨境电商与海外直播的核心是低时延、低抖动与独立固定 IP，这正是合规 SD-WAN 专线的强项
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-slate-200 mb-10">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">
+              技术与体验对比 · 03
+            </p>
+            <h2
+              id="comparison-heading"
+              className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tracking-tight"
+            >
+              原生住宅 IP 专线 vs 普通 VPN
+            </h2>
+          </div>
+          <p className="text-slate-600 text-base max-w-xl">
+            商用出海的核心在于 IP 纯净度、自动分流与多端稳定承载，而非廉价共享节点。
           </p>
         </div>
 
-        <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
-          <Table>
-            <caption className="sr-only">
-              LingExpress 灵思跨境专线（SD-WAN）与普通 VPN 在网络时延、抖动、独立 IP 合规性、SLA 与部署方式上的核心指标对比
-            </caption>
-            <TableHeader>
-              <TableRow className="bg-gray-100">
-                <TableHead className="w-1/4">对比指标</TableHead>
-                <TableHead className="w-[37.5%] text-center bg-gray-200">
-                  <div className="flex items-center justify-center gap-2">
-                    <X className="w-5 h-5 text-red-500" aria-hidden="true" />
-                    <span>普通 VPN</span>
-                  </div>
-                </TableHead>
-                <TableHead className="w-[37.5%] text-center bg-blue-600 text-white">
-                  <div className="flex items-center justify-center gap-2">
-                    <Check className="w-5 h-5" aria-hidden="true" />
-                    <span>LingExpress 跨境专线</span>
-                  </div>
-                </TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {comparisonData.map((row, index) => {
-                const Icon = row.icon;
-                return (
-                  <TableRow key={index} className="hover:bg-gray-50">
-                    <TableCell>
-                      <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                          <Icon className="w-5 h-5 text-gray-600" aria-hidden="true" />
+        <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div className="overflow-x-auto">
+            <Table className="min-w-[680px]">
+              <caption className="sr-only">
+                LingExpress 原生家庭住宅 IP 跨境专线与普通 VPN 在 IP 纯净度、流量分流、多设备接入、带宽、海外 AI 支持与 24 小时售后方面的对比
+              </caption>
+              <TableHeader>
+                <TableRow className="border-b border-slate-200 hover:bg-transparent">
+                  <TableHead className="w-1/4 py-4 px-5 bg-slate-100 text-[#0A1D42] font-bold">
+                    对比维度
+                  </TableHead>
+                  <TableHead className="w-[37.5%] py-4 px-5 text-center bg-slate-100 text-slate-700 font-bold">
+                    <div className="flex items-center justify-center gap-2">
+                      <X className="w-4 h-4 text-rose-600" aria-hidden="true" />
+                      <span>普通共享 VPN</span>
+                    </div>
+                  </TableHead>
+                  <TableHead className="w-[37.5%] py-4 px-5 text-center bg-[#0A1D42] text-white font-bold">
+                    <div className="flex items-center justify-center gap-2">
+                      <Check className="w-4 h-4 text-teal-300" aria-hidden="true" />
+                      <span>LingExpress 跨境网络专线</span>
+                    </div>
+                  </TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {comparisonData.map((row, index) => {
+                  const Icon = row.icon;
+                  return (
+                    <TableRow
+                      key={row.metric}
+                      className={`border-b border-slate-200/80 ${
+                        index % 2 === 1 ? "bg-slate-50/40" : "bg-white"
+                      }`}
+                    >
+                      <TableCell className="py-4 px-5 font-semibold text-[#0A1D42]">
+                        <div className="flex items-center gap-3">
+                          <div className="w-9 h-9 bg-slate-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <Icon className="w-4 h-4 text-[#0A1D42]" aria-hidden="true" />
+                          </div>
+                          <span>{row.metric}</span>
                         </div>
-                        <span>{row.metric}</span>
-                      </div>
-                    </TableCell>
-                    <TableCell className="text-center bg-red-50/50">
-                      <div className="py-2">
-                        <div className="text-red-600 mb-1">{row.vpn.value}</div>
-                        <div className="text-sm text-gray-500">{row.vpn.desc}</div>
-                      </div>
-                    </TableCell>
-                    <TableCell className="text-center bg-blue-50/50">
-                      <div className="py-2">
-                        <div className="text-blue-600 mb-1">{row.lingexpress.value}</div>
-                        <div className="text-sm text-gray-600">{row.lingexpress.desc}</div>
-                      </div>
-                    </TableCell>
-                  </TableRow>
-                );
-              })}
-            </TableBody>
-          </Table>
+                      </TableCell>
+                      <TableCell className="py-4 px-5 text-center">
+                        <div className="font-semibold text-rose-700 mb-0.5">{row.vpn.value}</div>
+                        <div className="text-xs sm:text-sm text-slate-500">{row.vpn.desc}</div>
+                      </TableCell>
+                      <TableCell className="py-4 px-5 text-center bg-teal-50/45 border-l border-teal-100">
+                        <div className="font-bold text-[#0A1D42] mb-0.5">
+                          {row.lingexpress.value}
+                        </div>
+                        <div className="text-xs sm:text-sm text-teal-800">
+                          {row.lingexpress.desc}
+                        </div>
+                      </TableCell>
+                    </TableRow>
+                  );
+                })}
+              </TableBody>
+            </Table>
+          </div>
         </div>
 
-        <div className="mt-8 text-center space-y-4">
-          <div className="inline-block bg-gradient-to-r from-orange-500 to-orange-600 text-white px-8 py-4 rounded-xl shadow-lg">
-            <p className="text-xl">做正经生意，用专业网络 🚀</p>
-          </div>
-          <div>
-            <a
-              href="/sd-wan-vs-vpn"
-              className="inline-flex items-center gap-1 text-blue-700 hover:text-blue-900 underline underline-offset-4 text-sm sm:text-base"
-            >
-              查看完整《SD-WAN 跨境专线 vs 普通 VPN 8 维度技术与合规对比》 →
-            </a>
-          </div>
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-white rounded-xl border border-slate-200">
+          <p className="text-sm sm:text-base font-semibold text-[#0A1D42]">
+            想了解 8 维度底层技术与合规差异？
+          </p>
+          <a
+            href="/sd-wan-vs-vpn"
+            className="inline-flex items-center gap-1.5 text-teal-700 hover:text-teal-800 font-semibold text-sm sm:text-base"
+          >
+            查看《SD-WAN 跨境专线 vs 普通 VPN 8 维度深度对比》
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>

@@ -47,10 +47,12 @@
             "vaul": "^1.1.2"
       },
       "devDependencies": {
+            "@tailwindcss/vite": "^4.3.5",
             "@types/node": "^20.10.0",
             "@vitejs/plugin-react-swc": "^3.10.2",
             "nodemailer": "^10.6.8",
             "qrcode": "^1.5.4",
+            "tailwindcss": "^4.3.5",
             "vite": "6.3.5"
       },
       "scripts": {

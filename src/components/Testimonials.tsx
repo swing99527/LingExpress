@@ -4,137 +4,156 @@ import { Card } from "./ui/card";
 const testimonials = [
   {
     name: "张总",
-    role: "TikTok直播团队负责人",
-    company: "月GMV 300万+",
+    role: "TikTok Shop 运营负责人",
+    company: "进阶版 · 50M / 3 个原生住宅 IP",
     avatar: "/images/avatar-zhang.webp",
     rating: 5,
-    quote: "用了LingExpress后，直播再也没卡过。最重要的是他们的AI客服帮我们节省了2个客服人力，转化率还提升了30%。",
-    problem: "直播卡顿严重，每次损失上万",
-    result: "直播零卡顿，转化率提升30%"
+    quote:
+      "换上 LingExpress 后，手机直接连设备 Wi-Fi 发短视频，电脑插网线管 TikTok 卖家中心，国内微信和物流也不卡顿，团队协作效率明显提升。",
+    problem: "手机发视频慢、频繁切代理",
+    result: "国内外自动分流，短视频上传顺畅",
   },
   {
     name: "李经理",
-    role: "独立站运营",
-    company: "月销 150万",
+    role: "独立站与跨境电商主管",
+    company: "进阶版 · 50M / 英国+德国住宅 IP",
     avatar: "/images/avatar-li.webp",
     rating: 5,
-    quote: "之前用VPN，支付成功率只有60%多，客户投诉很多。换成LingExpress专线后，支付成功率稳定在95%以上，客户体验好太多了。",
-    problem: "支付失败率高，客户流失",
-    result: "支付成功率提升至95%+"
+    quote:
+      "以前用共享 VPN 登录店铺和支付后台经常弹验证。现在改用对应国家的原生家庭住宅 IP，后台打开很快，客服还能稳定用 ChatGPT 和 Gemini 回复多语种询盘。",
+    problem: "共享 IP 风控验证频发",
+    result: "原生住宅 IP 稳定运行，AI 客服提效",
   },
   {
     name: "王老板",
-    role: "多店铺运营",
-    company: "12个Amazon店铺",
+    role: "多店铺跨境公司创始人",
+    company: "专业版 · 100M / 5 个原生住宅 IP",
     avatar: "/images/avatar-wang.webp",
     rating: 5,
-    quote: "最怕的就是IP关联被封号。LingExpress给每个店铺分配独立IP，运营了半年，一个店铺都没出问题。技术支持也很专业。",
-    problem: "IP关联风险，店铺被封",
-    result: "12个店铺安全运营，零封号"
+    quote:
+      "我们 20 多台电脑和手机同时上传高清商品素材，100M 专业版完全扛得住。最省心的是 24 小时售后，晚上有问题也能快速协助排查。",
+    problem: "多端上传大文件拥堵",
+    result: "20+ 设备并行稳定，售后随时响应",
   },
   {
     name: "陈总",
-    role: "跨境电商公司CEO",
-    company: "团队30人",
+    role: "出海工贸外贸部负责人",
+    company: "基础版 · 20M / 5-8 台设备",
     avatar: "/images/avatar-chen.webp",
     rating: 5,
-    quote: "之前公司用了5、6个不同的工具，成本高还难管理。LingExpress一站式解决了网络、客服、数据分析的问题，团队效率至少提升了一倍。",
-    problem: "多工具成本高，管理混乱",
-    result: "成本降低40%，效率翻倍"
-  }
+    quote:
+      "以前业务员各自买个人 VPN 既难报销又不稳定。现在一台设备 ¥599/月覆盖整个外贸小组，查国内物流和海外客户跟进互不干扰。",
+    problem: "个人 VPN 杂乱、易掉线",
+    result: "一台设备覆盖全组，透明可控",
+  },
 ];
 
 export function Testimonials() {
   return (
-    <section id="testimonials" aria-labelledby="testimonials-heading" className="py-16 sm:py-24 bg-slate-50">
+    <section id="testimonials" aria-labelledby="testimonials-heading" className="py-20 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <div className="inline-block px-4 py-2 bg-green-100 text-green-700 rounded-full mb-4 text-sm sm:text-base">
-            客户见证
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-slate-200 mb-12">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">
+              客户真实反馈
+            </p>
+            <h2
+              id="testimonials-heading"
+              className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tracking-tight"
+            >
+              来自跨境卖家与出海团队的口碑见证
+            </h2>
           </div>
-          <h2 id="testimonials-heading" className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
-            真实客户，真实效果
-          </h2>
-          <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
-            他们和您遇到同样的问题，现在已经解决了
+          <p className="text-slate-600 text-base sm:text-lg max-w-xl">
+            覆盖跨境电商、TikTok 店铺运营与海外 AI 多语种办公团队的真实使用体验。
           </p>
         </div>
 
-        {/* Testimonials Grid */}
-        <div className="grid gap-6 sm:gap-8 md:grid-cols-2">
-          {testimonials.map((testimonial, index) => (
-            <Card key={index} className="p-6 sm:p-8 hover:shadow-xl transition-all duration-300 border-2">
-              {/* Quote Icon */}
-              <Quote className="h-8 w-8 sm:h-10 sm:w-10 text-blue-200 mb-4" />
-
-              {/* Rating */}
-              <div className="flex gap-1 mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 sm:h-5 sm:w-5 fill-yellow-400 text-yellow-400" />
-                ))}
+        <div className="grid gap-6 md:grid-cols-2">
+          {testimonials.map((testimonial) => (
+            <Card
+              key={testimonial.name}
+              className="p-6 sm:p-7 border border-slate-200 hover:border-slate-300 hover:shadow-md transition-all duration-200 rounded-2xl bg-white flex flex-col"
+            >
+              <div className="flex items-center justify-between mb-4">
+                <div className="flex gap-1" aria-label={`评分 ${testimonial.rating} 星（满分 5 星）`}>
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <Star
+                      key={i}
+                      className="h-4 w-4 fill-amber-400 text-amber-400"
+                      aria-hidden="true"
+                    />
+                  ))}
+                </div>
+                <Quote className="h-6 w-6 text-slate-200" aria-hidden="true" />
               </div>
 
-              {/* Quote */}
-              <blockquote className="text-slate-700 mb-6 text-base sm:text-lg leading-relaxed">
-                "{testimonial.quote}"
+              <blockquote className="text-slate-700 mb-6 text-sm sm:text-base leading-relaxed flex-1">
+                “{testimonial.quote}”
               </blockquote>
 
-              {/* Problem & Result */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 p-4 bg-slate-50 rounded-lg">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 p-3.5 bg-[#F4F8FB] rounded-xl border border-slate-200/70">
                 <div>
-                  <p className="text-xs text-slate-500 mb-1">遇到的问题</p>
-                  <p className="text-sm text-red-600">{testimonial.problem}</p>
+                  <p className="text-[11px] font-semibold text-slate-500 mb-0.5">原痛点</p>
+                  <p className="text-xs sm:text-sm font-medium text-rose-700">
+                    {testimonial.problem}
+                  </p>
                 </div>
                 <div>
-                  <p className="text-xs text-slate-500 mb-1">解决效果</p>
-                  <p className="text-sm text-green-600">{testimonial.result}</p>
+                  <p className="text-[11px] font-semibold text-slate-500 mb-0.5">改善效果</p>
+                  <p className="text-xs sm:text-sm font-semibold text-teal-800">
+                    {testimonial.result}
+                  </p>
                 </div>
               </div>
 
-              {/* Author Info */}
-              <div className="flex items-center gap-4 pt-6 border-t border-slate-200">
-                <img 
-                  src={testimonial.avatar} 
+              <div className="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+                <img
+                  src={testimonial.avatar}
                   alt={`${testimonial.name}（${testimonial.role}）头像`}
-                  className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover flex-shrink-0"
-                  width={48}
-                  height={48}
+                  className="h-11 w-11 rounded-full object-cover flex-shrink-0 border border-slate-200"
+                  width={44}
+                  height={44}
                   loading="lazy"
                   decoding="async"
                 />
                 <div className="min-w-0">
-                  <p className="text-slate-900 text-sm sm:text-base">{testimonial.name}</p>
-                  <p className="text-xs sm:text-sm text-slate-600">{testimonial.role}</p>
-                  <p className="text-xs text-slate-500">{testimonial.company}</p>
+                  <p className="text-sm font-bold text-[#0A1D42]">{testimonial.name}</p>
+                  <p className="text-xs text-slate-600">{testimonial.role}</p>
+                  <p className="text-xs font-medium text-teal-700">{testimonial.company}</p>
                 </div>
               </div>
             </Card>
           ))}
         </div>
 
-        {/* Trust Badge */}
-        <div className="mt-12 sm:mt-16 text-center">
-          <div className="inline-block p-6 sm:p-8 bg-white rounded-2xl shadow-lg max-w-4xl w-full">
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-8 sm:gap-12 mb-6">
-              <div className="text-center">
-                <div className="text-3xl sm:text-4xl text-blue-600 mb-2">500+</div>
-                <div className="text-slate-600 text-sm sm:text-base">企业客户</div>
+        {/* Trust Metrics Bar */}
+        <div className="mt-12 rounded-2xl border border-slate-200 bg-[#F4F8FB] p-6 sm:p-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tabular-nums mb-1">
+                21
               </div>
-              <div className="hidden sm:block h-16 w-px bg-slate-200"></div>
-              <div className="text-center">
-                <div className="text-3xl sm:text-4xl text-blue-600 mb-2">4.9/5</div>
-                <div className="text-slate-600 text-sm sm:text-base">客户满意度</div>
-              </div>
-              <div className="hidden sm:block h-16 w-px bg-slate-200"></div>
-              <div className="text-center">
-                <div className="text-3xl sm:text-4xl text-blue-600 mb-2">98%</div>
-                <div className="text-slate-600 text-sm sm:text-base">续费率</div>
-              </div>
+              <div className="text-xs sm:text-sm text-slate-600">覆盖国家和地区</div>
             </div>
-            <p className="text-slate-600 text-sm sm:text-base">
-              加入500+成功的跨境电商企业，让业务增长不再受网络限制
-            </p>
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-teal-700 tabular-nums mb-1">
+                ¥599
+              </div>
+              <div className="text-xs sm:text-sm text-slate-600">元/月透明起价</div>
+            </div>
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tabular-nums mb-1">
+                24h
+              </div>
+              <div className="text-xs sm:text-sm text-slate-600">全天候售后服务</div>
+            </div>
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-sky-700 tabular-nums mb-1">
+                500+
+              </div>
+              <div className="text-xs sm:text-sm text-slate-600">服务出海企业客户</div>
+            </div>
           </div>
         </div>
       </div>

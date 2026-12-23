@@ -1,169 +1,118 @@
-import { Video, CreditCard, Users, TrendingDown, Clock, AlertTriangle } from "lucide-react";
+import { Video, CreditCard, Users, TrendingDown, Clock, AlertTriangle, ArrowRight } from "lucide-react";
 import { Card } from "./ui/card";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 const painPoints = [
   {
+    icon: AlertTriangle,
+    title: "共享机房 IP，账号关联封禁",
+    image: "/images/pain-ip-ban.webp",
+    problem: "普通代理复用被污染的数据中心 IP，多店铺登录易触发风控",
+    impact: "店铺限流、资金冻结甚至永久封号",
+    lostValue: "原生住宅 IP 隔离",
+  },
+  {
     icon: Video,
-    title: "直播卡顿，观众秒退",
+    title: "TikTok 推流与上传卡顿",
     image: "/images/pain-live-streaming.webp",
-    problem: "TikTok/YouTube直播画面卡顿、声音延迟",
-    impact: "单场流失15-30%观众，直播权重下降",
-    lostValue: "¥5,000 - ¥50,000",
-    color: "red"
+    problem: "晚高峰国际公网高抖动，手机发短视频与直播画面频繁转圈",
+    impact: "观众秒退、直播间推流权重下降",
+    lostValue: "最高 100M 专线带宽",
   },
   {
     icon: CreditCard,
-    title: "支付失败，订单丢失",
+    title: "支付与卖家后台频发风控",
     image: "/images/pain-payment.webp",
-    problem: "PayPal/Stripe支付页面加载慢或超时",
-    impact: "支付成功率从85%降至60%",
-    lostValue: "月损失200-1000单",
-    color: "orange"
-  },
-  {
-    icon: AlertTriangle,
-    title: "IP关联，账号被封",
-    image: "/images/pain-ip-ban.webp",
-    problem: "同一IP登录多个店铺，被平台识别关联",
-    impact: "账号限流降权甚至永久封禁",
-    lostValue: "¥50,000 - ¥500,000+",
-    color: "red"
+    problem: "节点跨国跳变导致 PayPal / Stripe 与店铺后台反复验证",
+    impact: "结账超时掉单、订单处理受阻",
+    lostValue: "21 地固定住宅归属",
   },
   {
     icon: Clock,
-    title: "客服响应慢，客户流失",
+    title: "国内外软件反复切网络",
     image: "/images/pain-support.webp",
-    problem: "WhatsApp/FB消息延迟，客户等待过长",
-    impact: "咨询转化率从30%降至15%",
-    lostValue: "月流失100-500客户",
-    color: "yellow"
+    problem: "开普通 VPN 后微信卡顿、国内物流查不了，关了又登不上外网",
+    impact: "团队每天反复开关客户端、极易误连",
+    lostValue: "国内外流量自动分流",
   },
   {
     icon: TrendingDown,
-    title: "平台访问慢，效率低",
+    title: "海外 AI 访问不稳定",
     image: "/images/pain-slow-platform.webp",
-    problem: "Amazon/Shopify后台卡顿，上传慢",
-    impact: "产品上架慢，错过销售窗口",
-    lostValue: "效率降低40-60%",
-    color: "blue"
+    problem: "使用 ChatGPT、Gemini 撰写多语种文案与脚本频频报错断线",
+    impact: "多语言运营与选品分析效率受限",
+    lostValue: "全档套餐原生支持",
   },
   {
     icon: Users,
-    title: "多平台管理混乱",
+    title: "多人多端部署维护繁琐",
     image: "/images/pain-multi-platform.webp",
-    problem: "同时管理多个平台，消息遗漏订单延迟",
-    impact: "库存数据不同步，超卖或缺货",
-    lostValue: "增加3-5人成本",
-    color: "purple"
-  }
+    problem: "每台电脑和手机逐个装软件、续费报销混乱且离职难回收",
+    impact: "网管与沟通成本居高不下",
+    lostValue: "一台设备连 5-30 台",
+  },
 ];
 
 export function PainPoints() {
-  const getColorClasses = (color: string) => {
-    const colors = {
-      red: {
-        bg: "bg-red-50",
-        border: "border-red-200",
-        icon: "text-red-600",
-        badge: "bg-red-500 text-white"
-      },
-      orange: {
-        bg: "bg-orange-50",
-        border: "border-orange-200",
-        icon: "text-orange-600",
-        badge: "bg-orange-500 text-white"
-      },
-      yellow: {
-        bg: "bg-yellow-50",
-        border: "border-yellow-200",
-        icon: "text-yellow-600",
-        badge: "bg-yellow-500 text-white"
-      },
-      blue: {
-        bg: "bg-blue-50",
-        border: "border-blue-200",
-        icon: "text-blue-600",
-        badge: "bg-blue-500 text-white"
-      },
-      purple: {
-        bg: "bg-purple-50",
-        border: "border-purple-200",
-        icon: "text-purple-600",
-        badge: "bg-purple-500 text-white"
-      }
-    };
-    return colors[color as keyof typeof colors] || colors.blue;
-  };
-
   return (
-    <section id="problems" aria-labelledby="problems-heading" className="py-16 sm:py-24 bg-slate-50">
+    <section id="problems" aria-labelledby="problems-heading" className="py-20 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <div className="inline-block px-4 py-2 bg-red-100 text-red-700 rounded-full mb-4 text-sm sm:text-base">
-            真实业务场景
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-slate-200 mb-12">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">
+              业务痛点剖析
+            </p>
+            <h2
+              id="problems-heading"
+              className="text-3xl sm:text-4xl font-bold text-[#0A1D42] tracking-tight"
+            >
+              告别普通代理带来的 6 大隐形内耗
+            </h2>
           </div>
-          <h2 id="problems-heading" className="text-slate-900 mb-4 text-3xl sm:text-4xl lg:text-5xl">
-            这些问题，每天都在吞噬您的利润
-          </h2>
-          <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
-            500+跨境电商企业最头疼的6大问题
+          <p className="text-slate-600 text-base sm:text-lg max-w-xl">
+            跨境电商、TikTok 店铺与海外 AI 办公，需要的是稳定、洁净、免切换的网络底座。
           </p>
         </div>
 
         {/* Pain Points Grid */}
-        <div className="grid gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {painPoints.map((point, index) => {
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {painPoints.map((point) => {
             const Icon = point.icon;
-            const colors = getColorClasses(point.color);
-            
             return (
-              <Card key={index} className={`overflow-hidden border-2 ${colors.border} hover:shadow-2xl transition-all duration-300 hover:-translate-y-1`}>
-                {/* Image */}
-                <div className="relative h-40 sm:h-48 overflow-hidden">
+              <Card
+                key={point.title}
+                className="overflow-hidden border border-slate-200 hover:border-slate-300 hover:shadow-md transition-all duration-200 rounded-xl bg-white flex flex-col"
+              >
+                <div className="relative h-40 overflow-hidden bg-slate-900">
                   <ImageWithFallback
                     src={point.image}
-                    alt={`跨境电商痛点：${point.title}（${point.problem}）`}
+                    alt={`跨境网络痛点：${point.title}`}
                     className="w-full h-full object-cover"
                     width={800}
                     height={533}
                     loading="lazy"
                     decoding="async"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  
-                  {/* Icon Badge */}
-                  <div className={`absolute top-3 sm:top-4 left-3 sm:left-4 p-2 sm:p-3 ${colors.badge} rounded-lg shadow-lg`}>
-                    <Icon className="h-5 w-5 sm:h-6 sm:w-6" />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#06112B]/80 via-[#06112B]/25 to-transparent"
+                    aria-hidden="true"
+                  />
+                  <div className="absolute top-3.5 left-3.5 w-9 h-9 bg-[#0A1D42]/90 backdrop-blur-sm border border-white/15 text-teal-300 rounded-lg flex items-center justify-center">
+                    <Icon className="h-4 w-4" aria-hidden="true" />
                   </div>
                 </div>
 
-                {/* Content */}
-                <div className="p-5 sm:p-6">
-                  {/* Title */}
-                  <h3 className="text-slate-900 mb-3 text-lg sm:text-xl">
-                    {point.title}
-                  </h3>
+                <div className="p-5 sm:p-6 flex flex-col flex-1">
+                  <h3 className="text-lg font-bold text-[#0A1D42] mb-2">{point.title}</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed mb-2">{point.problem}</p>
+                  <p className="text-xs text-slate-500 mb-4">{point.impact}</p>
 
-                  {/* Problem */}
-                  <p className="text-slate-600 mb-3 leading-relaxed text-sm sm:text-base">
-                    {point.problem}
-                  </p>
-
-                  {/* Impact */}
-                  <p className="text-xs sm:text-sm text-slate-500 mb-4">
-                    {point.impact}
-                  </p>
-
-                  {/* Lost Value */}
-                  <div className={`pt-4 border-t ${colors.border}`}>
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs sm:text-sm text-slate-600">平均损失</span>
-                      <span className={`px-2 sm:px-3 py-1 ${colors.badge} rounded-full text-xs sm:text-sm`}>
-                        {point.lostValue}
-                      </span>
-                    </div>
+                  <div className="mt-auto pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                    <span className="text-xs text-slate-500">专线对应解决</span>
+                    <span className="px-2.5 py-1 bg-teal-50 text-teal-800 border border-teal-200/80 rounded-md text-xs font-semibold">
+                      {point.lostValue}
+                    </span>
                   </div>
                 </div>
               </Card>
@@ -171,25 +120,29 @@ export function PainPoints() {
           })}
         </div>
 
-        {/* Bottom CTA */}
-        <div className="mt-12 sm:mt-16 text-center px-4">
-          <div className="inline-block p-6 sm:p-8 bg-gradient-to-br from-red-500 to-orange-500 rounded-2xl shadow-2xl text-white max-w-3xl">
-            <p className="text-2xl sm:text-3xl mb-4">
-              这些问题加起来，每月让您损失多少？
+        {/* Bottom Action Strip */}
+        <div className="mt-12 rounded-2xl bg-[#0A1D42] p-6 sm:p-8 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <p className="text-xl sm:text-2xl font-bold mb-1.5">
+              不确定当前办公室网络延迟、抖动或 IP 泄漏情况？
             </p>
-            <p className="text-lg sm:text-xl mb-6 text-red-100">
-              平均每月损失 <span className="text-yellow-300">20%-40%</span> 的潜在收入
+            <p className="text-sm sm:text-base text-slate-300">
+              10 秒纯浏览器体检，或用 ROI 计算器测算升级原生住宅 IP 专线的月度回报。
             </p>
+          </div>
+          <div className="flex flex-wrap gap-3 flex-shrink-0">
             <a
-              href="#solution"
-              onClick={(e) => {
-                e.preventDefault();
-                document.getElementById('solution')?.scrollIntoView({ behavior: 'smooth' });
-                if (typeof window !== 'undefined') window.history.replaceState(null, '', '#solution');
-              }}
-              className="inline-block px-6 sm:px-8 py-3 sm:py-4 bg-white text-red-600 rounded-lg hover:bg-red-50 transition-colors text-base sm:text-lg shadow-lg w-full sm:w-auto"
+              href="/network-check"
+              className="inline-flex items-center gap-2 px-5 py-3 bg-teal-500 hover:bg-teal-400 text-[#06112B] font-bold rounded-xl transition-colors text-sm sm:text-base"
             >
-              查看解决方案 →
+              免费测速体检
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </a>
+            <a
+              href="/roi-calculator"
+              className="inline-flex items-center px-5 py-3 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold rounded-xl transition-colors text-sm sm:text-base"
+            >
+              测算专线 ROI
             </a>
           </div>
         </div>

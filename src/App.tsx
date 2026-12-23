@@ -2,8 +2,9 @@ import { useEffect, useState } from "react";
 import { Toaster } from "./components/ui/sonner";
 import { Navigation } from "./components/Navigation";
 import { Hero } from "./components/Hero";
-import { PainPoints } from "./components/PainPoints";
 import { Solution } from "./components/Solution";
+import { CoverageRegions } from "./components/CoverageRegions";
+import { PainPoints } from "./components/PainPoints";
 import { Comparison } from "./components/Comparison";
 import { UseCases } from "./components/UseCases";
 import { Pricing } from "./components/Pricing";
@@ -24,7 +25,7 @@ export default function App() {
     <div className="min-h-screen bg-white flex flex-col">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:shadow-lg"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-[#0A1D42] focus:font-semibold focus:shadow-lg"
       >
         跳转到主要内容
       </a>
@@ -33,8 +34,9 @@ export default function App() {
       </header>
       <main id="main-content" className="flex-1">
         <Hero />
-        <PainPoints />
         <Solution />
+        <CoverageRegions />
+        <PainPoints />
         <Comparison />
         <UseCases />
         <Pricing />
