@@ -52,6 +52,11 @@ function getSitemapUrls() {
   return [...xml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
 }
 
+function sogouCode(html) {
+  const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] || "";
+  return head.match(/<meta\s+name=["']sogou_site_verification["']\s+content=["']([^"']+)["']/i)?.[1];
+}
+
 function getGrowthCounts() {
   let leadsTotal = 0;
   let leadsSent = 0;
@@ -111,9 +116,11 @@ async function main() {
   const homeHtml = homeResult?.text || "";
   const robotsRes = await timedFetch(`${SITE_ORIGIN}/robots.txt`, { redirect: "manual", readBody: true });
   const robotsTxt = robotsRes.text || "";
+  const expectedSogouCode = sogouCode(fs.readFileSync(path.join(ROOT, "index.html"), "utf-8"));
 
   const signals = {
     toutiaoVerifyTag: homeHtml.includes('name="bytedance-verification-code"'),
+    sogouVerifyTag: homeResult?.status === 200 && !!expectedSogouCode && sogouCode(homeHtml) === expectedSogouCode,
     toutiaoAutoPushJs: homeHtml.includes("ttzz/push.js"),
     bytedanceTimeFactor: homeHtml.includes('property="bytedance:updated_time"'),
     jsonLdPresent: homeHtml.includes('application/ld+json'),
@@ -238,6 +245,7 @@ async function main() {
     `- **Sitemap 直出 HTTP 200**：**${healthyUrls}/${urls.length}**（平均响应 **${avgTtfbMs} ms**，零重定向）`,
     `- **核心 GEO / 爬虫信号**：**${signalsOk}/${signalsTotal}**`,
     `  - 头条搜索验证标签：${signals.toutiaoVerifyTag ? "✅" : "❌"}`,
+    `  - 搜狗站点验证标签：${signals.sogouVerifyTag ? "✅" : "❌"}`,
     `  - 头条自动收录 JS (\`ttzz/push.js\`)：${signals.toutiaoAutoPushJs ? "✅" : "❌"}`,
     `  - 字节时间因子 (\`bytedance:updated_time\`)：${signals.bytedanceTimeFactor ? "✅" : "❌"}`,
     `  - \`robots.txt\` 放行 Bytespider / Sogou / GPTBot / PerplexityBot：${
