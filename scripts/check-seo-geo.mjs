@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { SOGOU_URL, describeSogou, sogouMetrics } from "./sogou-index.mjs";
 
 const ROOT = process.cwd();
 const SITE_ORIGIN = "https://lingexpress.cyber-router.com";
@@ -158,12 +159,33 @@ async function main() {
   if (fs.existsSync(probePath)) {
     try {
       probes = JSON.parse(fs.readFileSync(probePath, "utf-8"));
-    } catch {}
+    } catch {
+      console.warn(`[seo-geo-check] 无法解析 ${probePath}`);
+    }
   }
 
   const indexedPages = probes?.indexedPages ?? null;
   const geoScore = probes?.geoScore ?? null;
   const geoMaxScore = probes?.geoMaxScore ?? 12;
+
+  const csvPath = path.join(METRICS_DIR, "seo-geo-history.csv");
+  const header =
+    "date,urls_200,urls_total,avg_ms,signals_ok,ext_alive,tokenbuddy_backlink,indexed_pages,geo_score,geo_max,outreach_sent_total,outreach_sent_today," +
+    "sogou_status,sogou_data_date,sogou_included_pages,sogou_indexed_pages,sogou_previous_data_date,sogou_included_delta,sogou_indexed_delta";
+  const columns = header.split(",");
+  // History contains only dates, counts and fixed status codes. Keep legacy rows blank for new fields.
+  const [oldHeader, ...rows] = fs.existsSync(csvPath)
+    ? fs.readFileSync(csvPath, "utf-8").trim().split(/\r?\n/) : [header];
+  const names = oldHeader.split(",");
+  function parseRow(line, keys) {
+    const fields = line.split(",");
+    return Object.fromEntries(keys.map((name, i) => [name, fields[i]]));
+  }
+  const history = rows.filter(line => line && !line.startsWith(`${today},`))
+    .sort().map(line => parseRow(line, names));
+  const prior = history.findLast(r => r.date < today && r.sogou_status === "ok" && r.sogou_data_date);
+  const sogou = sogouMetrics(probes, today, prior);
+  const sogouSummary = describeSogou(sogou);
 
   const report = {
     date: today,
@@ -189,12 +211,15 @@ async function main() {
       sentLogTotal: growth.sentTotal,
       sentToday: growth.sentToday,
     },
-    searchAndGeo: probes || {
-      note: `Run daily search_web probes and write ${path.relative(ROOT, probePath)} to track indexed pages & 6-prompt GEO Citation Share.`,
-      indexedPages: null,
-      geoScore: null,
-      geoMaxScore: 12,
-      queries: [],
+    searchAndGeo: {
+      ...(probes || {
+        note: `Run daily search probes and write ${path.relative(ROOT, probePath)} to track web results and GEO citations.`,
+        indexedPages: null,
+        geoScore: null,
+        geoMaxScore: 12,
+        queries: [],
+      }),
+      sogou,
     },
   };
 
@@ -203,9 +228,6 @@ async function main() {
   fs.writeFileSync(dailyJsonPath, JSON.stringify(report, null, 2) + "\n", "utf-8");
 
   // Append/update CSV history
-  const csvPath = path.join(METRICS_DIR, "seo-geo-history.csv");
-  const header =
-    "date,urls_200,urls_total,avg_ms,signals_ok,ext_alive,tokenbuddy_backlink,indexed_pages,geo_score,geo_max,outreach_sent_total,outreach_sent_today";
   const signalsOk = Object.values(signals).filter(Boolean).length;
   const signalsTotal = Object.keys(signals).length;
   const row = [
@@ -221,21 +243,29 @@ async function main() {
     geoMaxScore,
     growth.sentTotal,
     growth.sentToday,
+    sogou.status,
+    sogou.dataDate,
+    sogou.includedPages,
+    sogou.indexedPages,
+    sogou.previousDataDate,
+    sogou.includedDelta,
+    sogou.indexedDelta,
   ].join(",");
 
-  let existingLines = [];
-  if (fs.existsSync(csvPath)) {
-    existingLines = fs
-      .readFileSync(csvPath, "utf-8")
-      .split(/\r?\n/)
-      .filter((l) => l.trim().length > 0 && !l.startsWith("date,") && !l.startsWith(`${today},`));
-  }
+  const existingLines = history.map(record => columns.map(name => record[name]).join(","));
   existingLines.push(row);
   existingLines.sort();
   fs.writeFileSync(csvPath, [header, ...existingLines].join("\n") + "\n", "utf-8");
 
   // Render readable Markdown dashboard
-  const prevLine = existingLines.length >= 2 ? existingLines[existingLines.length - 2] : null;
+  const previous = history.findLast(record => record.date < today);
+  function comparisonRow(r) {
+    return "| " + [
+      r.date, `${r.urls_200}/${r.urls_total}`, r.indexed_pages, r.sogou_included_pages,
+      r.sogou_indexed_pages, r.sogou_data_date, r.geo_score && `${r.geo_score}/${r.geo_max}`,
+      r.outreach_sent_total,
+    ].map(value => value || "—").join(" | ") + " |";
+  }
   const md = [
     `# LingExpress SEO & GEO 每日效果检验报告（${today}）`,
     ``,
@@ -263,7 +293,8 @@ async function main() {
     `- **TokenBuddy 反向互链状态**：${tokenBuddyReciprocal ? "✅ 已检测到反向链接" : "⏳ 尚未检测到（待对方站点部署互链补丁）"}`,
     ``,
     `## 3. 搜索引擎收录 & GEO 问答引用检验`,
-    `- **网页搜索已收录页数 (\`site:lingexpress.cyber-router.com\`)**：${indexedPages === null ? "待每日探针写入" : indexedPages}`,
+    `- **[搜狗收录与索引](${SOGOU_URL})**　${sogouSummary}`,
+    `- **通用网页搜索可见结果数 (\`site:lingexpress.cyber-router.com\`)**：${indexedPages === null ? "待每日探针写入" : indexedPages}`,
     `- **6 题 GEO 可见度得分**：${geoScore === null ? "待每日探针写入" : `**${geoScore} / ${geoMaxScore}**`}`,
     ...(probes?.queries?.length
       ? [
@@ -277,17 +308,26 @@ async function main() {
     `## 4. 主动获客触达累计`,
     `- **MX 验真直客库**：${growth.leadsTotal} 家（已发送 ${growth.leadsSent} 家）`,
     `- **发信记录总计**：${growth.sentTotal} 封（今日 ${growth.sentToday} 封）`,
-    ...(prevLine ? [``, `## 5. 上一日对比快照`, `- 上一日记录：\`${prevLine}\``, `- 今日记录：\`${row}\``] : []),
+    ...(previous ? [
+      ``,
+      `## 5. 与上次日报对比`,
+      ``,
+      `| 查询日 | 正常网址 | 通用搜索结果 | 搜狗收录量 | 搜狗索引量 | 搜狗统计日 | GEO 得分 | 累计发信 |`,
+      `| --- | --- | --- | --- | --- | --- | --- | --- |`,
+      comparisonRow(previous),
+      comparisonRow(parseRow(row, columns)),
+    ] : []),
     ``,
   ].join("\n");
 
   fs.writeFileSync(path.join(METRICS_DIR, "LATEST_REPORT.md"), md, "utf-8");
 
   console.log(`[seo-geo-check] ${today}: URLs ${healthyUrls}/${urls.length} (${avgTtfbMs}ms) | Signals ${signalsOk}/${signalsTotal} | External ${externalAlive}/${externalChecks.length} | TokenBuddy backlink: ${tokenBuddyReciprocal ? "YES" : "NO"} | Indexed: ${indexedPages ?? "n/a"} | GEO: ${geoScore ?? "n/a"}/${geoMaxScore}`);
+  console.log(`[seo-geo-check] 搜狗 ${sogouSummary}`);
   if (report.siteHealth.failedUrls.length > 0) {
     console.error("[seo-geo-check] FAILED URLs:", report.siteHealth.failedUrls);
     process.exitCode = 1;
   }
 }
 
-main();
+await main();

@@ -1,6 +1,13 @@
 {
   "date": "2026-12-23",
   "engine": "web_search_ai_grounding",
+  "sogou": {
+    "site": "lingexpress.cyber-router.com",
+    "status": "no_data",
+    "dataDate": null,
+    "includedPages": null,
+    "indexedPages": null
+  },
   "indexedPages": 2,
   "indexedNote": "Day 3: site:lingexpress.cyber-router.com returned 2 indexed results on cyber-router.com (privacy policy & compliance statement mentioning LingExpress 灵思跨境专线 and lingexpress@cyber-router.com), recovering from 0 on 2026-12-22; newly deployed 22 SSG business/pricing/tool URLs are still awaiting full search re-indexing.",
   "geoScore": 1,

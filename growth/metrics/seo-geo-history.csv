@@ -1,5 +1,5 @@
-date,urls_200,urls_total,avg_ms,signals_ok,ext_alive,tokenbuddy_backlink,indexed_pages,geo_score,geo_max,outreach_sent_total,outreach_sent_today
-2026-12-20,22,22,352,8/8,3,yes,1,1,12,22,22
-2026-12-21,22,22,294,8/8,4,yes,1,1,12,30,8
-2026-12-22,22,22,250,8/8,5,yes,0,1,12,38,8
-2026-12-23,22,22,282,8/8,6,yes,2,1,12,46,8
+date,urls_200,urls_total,avg_ms,signals_ok,ext_alive,tokenbuddy_backlink,indexed_pages,geo_score,geo_max,outreach_sent_total,outreach_sent_today,sogou_status,sogou_data_date,sogou_included_pages,sogou_indexed_pages,sogou_previous_data_date,sogou_included_delta,sogou_indexed_delta
+2026-12-20,22,22,352,8/8,3,yes,1,1,12,22,22,,,,,,,
+2026-12-21,22,22,294,8/8,4,yes,1,1,12,30,8,,,,,,,
+2026-12-22,22,22,250,8/8,5,yes,0,1,12,38,8,,,,,,,
+2026-12-23,22,22,282,8/8,6,yes,2,1,12,46,8,no_data,,,,,,

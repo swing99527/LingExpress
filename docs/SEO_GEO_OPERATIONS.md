@@ -59,6 +59,23 @@ npm run seo:indexnow
 
 ---
 
+## 每日搜狗收录与索引
+
+每天北京时间 09:30，定时任务用已登录的 Chrome 查看[搜狗资源平台的收录索引查询](https://zhanzhang.sogou.com/index.php/analysis/index)，核对站点为 `lingexpress.cyber-router.com`。从同一统计日读取全站收录量和索引量，将结果写入当天 `growth/metrics/geo-probes-YYYY-MM-DD.json` 的 `sogou` 字段。文件顶层 `date` 是查询日，`sogou.dataDate` 是后台实际统计日。顶层 `indexedPages` 仅用于通用网页搜索。
+
+| `sogou.status` | 记录方式 |
+| --- | --- |
+| `ok` | 填入 `site`、`dataDate`（YYYY-MM-DD）、`includedPages`（收录量）、`indexedPages`（索引量）。只记录明确显示的非负整数，单项缺失填 `null`。 |
+| `no_data` | 后台明确提示暂无数据。 |
+| `login_required` | 搜狗登录已失效。 |
+| `unavailable` | 无法打开后台、确认域名或读到有效数据。 |
+
+没有有效统计时保留目标域名，日期和两项数量填 `null`。禁止保存登录凭据和后台截图。检查期间不重复提交网址。
+
+`npm run seo:check` 读取上述记录，更新日报、每日 JSON 和趋势 CSV。仅当统计日期比上次有效记录更新时计算差值。旧记录缺少搜狗数据时保留空值。同一天重新生成会替换当天的行。单独运行脚本不会自动登录搜狗。
+
+---
+
 ## 4. 品牌权威实体 `sameAs` 回填指引
 
 当拥有已认证且长期运营的官方主页（如知乎机构号、官方 GitHub、LinkedIn、微信公众号介绍页、官方媒体报道等）时，将其 URL 添加至 `index.html` 中 `Organization` 节点的 `sameAs` 数组：
