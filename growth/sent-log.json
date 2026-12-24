@@ -353,6 +353,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-23T01:39:22.892Z"
+    },
+    {
+      "company": "深圳 AFH 光电 (AFH Lighting Technology)",
+      "email": "info@afhlighting.com",
+      "subject": "给 AFH 光电外贸团队：太阳能与 LED 照明出海 WhatsApp 防封及欧美 Zoom 验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:36:48.287Z"
+    },
+    {
+      "company": "宁波海厨电器 (Ningbo Haichu Kitchen Appliance)",
+      "email": "sales@nbhaichu.com",
+      "subject": "给宁波海厨电器外贸团队：无专职 IT 也能即插即用的合规外贸跨境办公专线（WhatsApp 防封 + 远程验厂）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:37:11.923Z"
+    },
+    {
+      "company": "宁波山雾科技 (Ningbo Shanwu Technology)",
+      "email": "sales@ningboshanwu.com",
+      "subject": "给宁波山雾科技出海团队：小家电私模跨境店铺防关联与欧美社媒提速合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:37:33.913Z"
+    },
+    {
+      "company": "宁波一加二咖啡机科技 (Ningbo One Plus Two)",
+      "email": "larryliu@oneptwo.com",
+      "subject": "Larry 您好：咖啡机出海远程开机演示提速 & 欧美多平台原生住宅 IP 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:37:52.288Z"
+    },
+    {
+      "company": "深圳明达科技 (MINGDA 3D)",
+      "email": "info@3dmingda.com",
+      "subject": "给 MINGDA 明达 3D 出海团队：欧美独立站防风控、海外视频上传与原生住宅 IP 专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:38:07.719Z"
+    },
+    {
+      "company": "深圳科库无人机 (Keku Drone)",
+      "email": "sales5@kekusz.cn",
+      "subject": "给科库无人机 (Keku Drone) 外贸团队：高清试飞视频上传、社媒推广与 WhatsApp 防封合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:38:24.565Z"
+    },
+    {
+      "company": "广州骏春化妆品 (Guangzhou Junchun Cosmetics)",
+      "email": "info@junchunbeauty.com",
+      "subject": "给广州骏春化妆品出海团队：美妆个护 TikTok 直播抗抖动、独立站与 WhatsApp 防封专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:38:46.847Z"
+    },
+    {
+      "company": "广州艺威特汽车电子 (Guangzhou Evitek / CARNEON)",
+      "email": "nick@evitekhid.com",
+      "subject": "Nick 您好：CARNEON 汽车 LED 照明出海 WhatsApp 防封 & 欧美多渠道原生住宅 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-24T01:39:04.848Z"
     }
   ]
 }
