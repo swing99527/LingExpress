@@ -417,6 +417,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-24T01:39:04.848Z"
+    },
+    {
+      "company": "东莞凌度电子 (AZDOME)",
+      "email": "derrick@azdomes.com",
+      "subject": "Derrick 您好：AZDOME 行车记录仪欧美多店铺防关联与高清实拍视频上传合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:36:09.628Z"
+    },
+    {
+      "company": "深圳神游融鼎科技 (SAMEUO)",
+      "email": "info@sameuo.com",
+      "subject": "给 SAMEUO 神游融鼎出海团队：汽车电子外贸 WhatsApp 防封与远程验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:36:24.853Z"
+    },
+    {
+      "company": "苏州普洛夫科技 (Suzhou Purolf)",
+      "email": "purolf@purolf.com",
+      "subject": "给苏州普洛夫 (Purolf) 出口团队：无专职 IT 也能即插即用的外贸合规办公专线（WhatsApp 防封 + Zoom 远程试机）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:36:43.106Z"
+    },
+    {
+      "company": "杭州恒鸣体育用品 (Hangzhou Hengming / HMSPOR)",
+      "email": "sales@hmspor.com",
+      "subject": "给杭州恒鸣体育 (HMSPOR) 外贸团队：健身器材出海 WhatsApp 防封、Zoom 验厂与跨境专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:36:56.833Z"
+    },
+    {
+      "company": "宁波思锐宠物用品 (Ningbo Sirree Pet)",
+      "email": "info@sirreepet.com",
+      "subject": "给宁波思锐宠物用品 (Sirree Pet) 出海团队：宠物美容工具出海多平台防关联与社媒提速合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:37:18.707Z"
+    },
+    {
+      "company": "宁波华胜电器 (Ningbo Huasheng)",
+      "email": "sales@china-huasheng.com",
+      "subject": "给宁波华胜电器外贸团队：户外露营冷箱出口 WhatsApp 防封与欧美 Zoom 远程验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:37:39.899Z"
+    },
+    {
+      "company": "佛山博妮蔻生物 (BonnieCo Beauty)",
+      "email": "sales001@bonniecobeauty.com",
+      "subject": "给 BonnieCo 博妮蔻美妆出海团队：护发护肤海外社媒、TikTok 直播抗抖动与 WhatsApp 防封专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:38:01.309Z"
+    },
+    {
+      "company": "广州莱悦生物 (LAEYO / Cosmetic OEM Lab)",
+      "email": "laeyo@cosmeticoemlab.com",
+      "subject": "给 LAEYO 莱悦生物出海团队：美妆个护 OEM 外贸 WhatsApp 防封与 TikTok/独立站原生住宅 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-25T01:38:21.865Z"
     }
   ]
 }
