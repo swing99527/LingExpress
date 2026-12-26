@@ -481,6 +481,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-25T01:38:21.865Z"
+    },
+    {
+      "company": "深圳智伟科技 (Shenzhen Zhiwei / ZWLCD)",
+      "email": "zhiwei@zwlcd.com",
+      "subject": "给智伟科技 (ZWLCD) 出海团队：便携与触控显示屏外贸 WhatsApp 防封 & 欧美远程看厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:37:03.726Z"
+    },
+    {
+      "company": "深圳易格触控 (Eagle Touch Technologies)",
+      "email": "info@eagle-touch.com",
+      "subject": "给易格触控 (Eagle Touch) 出口团队：跨国工程客户 Zoom 沟通 & WhatsApp 防封合规企业专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:37:24.373Z"
+    },
+    {
+      "company": "宁波豪嘉电器 (Ningbo Haojia / Howga Electrical)",
+      "email": "sales01@cn-howga.com",
+      "subject": "给宁波豪嘉电器 (Howga) 出海团队：冲牙器/电动牙刷外贸 WhatsApp 防封与多平台防关联合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:37:42.081Z"
+    },
+    {
+      "company": "杭州鸿诺家居 (Hangzhou Hono Housewares / HonoGo)",
+      "email": "info@honogo.com",
+      "subject": "给杭州鸿诺家居 (HonoGo) 出海团队：保温杯/户外水壶外贸 WhatsApp 防封与独立站/多平台原生 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:37:56.222Z"
+    },
+    {
+      "company": "杭州美度进出口 (Hangzhou Medo / OEM Drinkware)",
+      "email": "info@oemdrinkware.com",
+      "subject": "给杭州美度 (OEM Drinkware) 外贸团队：合规跨境办公专线（WhatsApp 防封 + 欧美社媒提速 + 免专职 IT）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:38:18.716Z"
+    },
+    {
+      "company": "佛山高远智能科技 (Foshan Gaoyuan / GAODISEN)",
+      "email": "tia@gaodisenlock.com",
+      "subject": "Tia 您好：GAODISEN 智能门锁出海远程演示、WhatsApp 防封与多市场原生住宅 IP 专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:38:35.180Z"
+    },
+    {
+      "company": "厦门美科安防科技 (Xiamen Make Security)",
+      "email": "info@makelocks.com",
+      "subject": "给厦门美科安防 (Make Security) 外贸团队：合规跨境办公专线（WhatsApp 防封 + 欧美 Zoom 远程验厂）",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:38:53.447Z"
+    },
+    {
+      "company": "苏州引擎咖啡科技 (Suzhou Engine-Coffee)",
+      "email": "info@engine-coffee.com",
+      "subject": "给苏州引擎咖啡科技 (Engine-Coffee) 出海团队：咖啡磨豆机远程开机演示 & 独立站/WhatsApp 原生 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-26T01:39:16.219Z"
     }
   ]
 }
