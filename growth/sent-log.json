@@ -545,6 +545,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-26T01:39:16.219Z"
+    },
+    {
+      "company": "深圳莱克斯诺科技 (Shenzhen LecSnow Technology)",
+      "email": "info@lecsnow.com",
+      "subject": "给莱克斯诺 (LecSnow) 出海团队：美容仪 TikTok/独立站原生住宅 IP 防风控与 WhatsApp 稳定跟单专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:36:18.630Z"
+    },
+    {
+      "company": "深圳索度莱特科技 (Shenzhen Sodolux Technology)",
+      "email": "mkt01@sodolux.com",
+      "subject": "给 Sodolux 索度莱特海外营销团队：红光美容仪出海社媒投流、TikTok 直播抗抖动与原生住宅 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:36:40.450Z"
+    },
+    {
+      "company": "宁波三优健康科技 (Ningbo Sunyyo Health Technology)",
+      "email": "sales@sunyyo.com",
+      "subject": "给宁波三优健康 (Sunyyo) 外贸团队：电动升降桌欧美远程验厂提速与 WhatsApp 防封合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:36:55.434Z"
+    },
+    {
+      "company": "浙江唯沃办公家具 (Zhejiang Weworth Furniture)",
+      "email": "info@weworthoffice.com",
+      "subject": "给唯沃办公家具 (Weworth) 出口团队：跨国工程项目 Zoom 沟通 & WhatsApp 防封合规企业专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:37:11.791Z"
+    },
+    {
+      "company": "宁波云起智能家居 (Ningbo Yunqi Innovation)",
+      "email": "tina@yunqismart.com",
+      "subject": "Tina 您好：宁波智能升降桌/人体工学椅出海多店铺防关联与 WhatsApp 防封原生住宅 IP 专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:37:33.105Z"
+    },
+    {
+      "company": "亿格电脑科技 (EGLOBAL / EGSMTPC)",
+      "email": "coral@eglobaltech.cn",
+      "subject": "Coral 您好：EGLOBAL 迷你主机出海独立站/Amazon 防关联与跨国技术演示低延迟合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:37:51.503Z"
+    },
+    {
+      "company": "佛山欧麦克斯制冷 (Foshan Omex / OMT Ice)",
+      "email": "info@omextechchina.com",
+      "subject": "给佛山欧麦克斯 (OMT Ice) 出口团队：商用制冰机远程试机验厂提速与 WhatsApp 防封合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:38:11.998Z"
+    },
+    {
+      "company": "中山欣瑞电器 (Zhongshan Sinreen Electrical)",
+      "email": "sales@sinreen.com",
+      "subject": "给中山欣瑞电器 (Sinreen) 外贸团队：厨电出海 WhatsApp 防封、Zoom 验厂与免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-27T01:38:37.364Z"
     }
   ]
 }
