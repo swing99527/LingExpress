@@ -609,6 +609,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-27T01:38:37.364Z"
+    },
+    {
+      "company": "厦门艾普特电子 (Xiamen Apt Electronic / A-Printer)",
+      "email": "candies@a-printer.com",
+      "subject": "Candies 您好：A-Printer 热敏打印硬件外贸团队跨国演示与 WhatsApp 稳定办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:36:32.399Z"
+    },
+    {
+      "company": "厦门优诚科技 (Xiamen Youcheng / YoucTech)",
+      "email": "sales@youctech.com",
+      "subject": "给优诚科技 (YoucTech) 外贸团队：打印硬件出海 Zoom 远程试机与合规办公专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:36:56.068Z"
+    },
+    {
+      "company": "东莞舒恩体育 (Dongguan Shuen Pickleball)",
+      "email": "info@shuenpickleball.com",
+      "subject": "给舒恩体育 (Shuen Pickleball) 出海团队：北美匹克球拍社媒/TikTok 运营与 WhatsApp 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:37:10.309Z"
+    },
+    {
+      "company": "广州翔明灯光 (Guangzhou Xiangming / XMLITE)",
+      "email": "info@xmlite.net",
+      "subject": "给翔明灯光 (XMLITE) 外贸团队：舞台灯光高清试灯视频传输与 Zoom 远程看厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:37:32.633Z"
+    },
+    {
+      "company": "深圳海斯特姆科技 (Shenzhen Hairstorm Technology)",
+      "email": "sales@hairstormbeauty.com",
+      "subject": "给海斯特姆 (Hairstorm) 出海团队：美发造型电器 TikTok/社媒运营与多端合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:37:57.931Z"
+    },
+    {
+      "company": "东莞奥莱雅电器 (Dongguan Olayer Electric)",
+      "email": "sales@olayer.com",
+      "subject": "给奥莱雅电器 (Olayer) 出口团队：美发电器 OEM 外贸 WhatsApp 稳定跟单与合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:38:11.404Z"
+    },
+    {
+      "company": "深圳瑞恒科技 (Shenzhen Rehent Technology)",
+      "email": "sales@rehentech.com",
+      "subject": "给瑞恒科技 (Rehent Tech) 出海团队：智能安防与婴儿监护仪跨国联调及多渠道合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:38:32.014Z"
+    },
+    {
+      "company": "杭州酷度户外 (Hangzhou Kudo Outdoors)",
+      "email": "coulson.chen@kudooutdoors.com",
+      "subject": "Coulson 您好：酷度户外 (Kudo Outdoors) 桨板/皮划艇出海远程验厂与合规办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-28T01:38:57.116Z"
     }
   ]
 }
