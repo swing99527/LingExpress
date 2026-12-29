@@ -1,7 +1,7 @@
 # 2026 跨境电商与外贸出海网络工程选型核对手册：699 元报价辨析、TikTok 直播硬件网关、Amazon 多店隔离与无 IT 工厂落地
 
 > 更新：2026-12-29 · 面向中国跨境电商团队（Amazon / Shopify / TikTok Shop）、跨境直播间与中小外贸出口制造工厂。本文是 LingExpress 整理的工程选型与验收参考，非独立实验室测评。
-> [官网套餐明细](https://lingexpress.cyber-router.com/#pricing) ｜ [人工开通咨询](https://lingexpress.cyber-router.com/#contact) ｜ [纯浏览器网络初筛工具](https://lingexpress.cyber-router.com/network-check)
+> [官网套餐明细](https://lingexpress.cyber-router.com/#pricing) ｜ [人工开通咨询](https://lingexpress.cyber-router.com/#contact)
 
 ---
 
@@ -54,7 +54,7 @@
 
 ## 4. 免费在线延迟与 WebRTC 泄漏检测工具：能测什么，不能证明什么？
 
-运营人员日常会使用 BrowserScan、BrowserLeaks、IPLeak、Whoer、IPinfo、Speedtest 以及纯浏览器前端初筛工具（如 [LingExpress 网络自检页](https://lingexpress.cyber-router.com/network-check)）进行登店或开播前检查。工程上需牢记三点边界：
+运营人员日常会使用 BrowserScan、BrowserLeaks、IPLeak、Whoer、IPinfo、Speedtest 等公开网页工具进行登店或开播前的初步排查。工程上需牢记三点边界：
 
 1. **网页测速不等于网络层 RTT**：浏览器资源请求耗时叠加了 DNS 解析、TLS 握手、目标服务器/CDN 处理与缓存影响；短时间几次成功也不代表高峰期零丢包。
 2. **WebRTC 未显示本地/内网地址不代表绝对无泄漏**：浏览器权限、隐私策略与插件拦截都会影响候选地址输出，不能凭单张检测截图断言环境绝对安全。

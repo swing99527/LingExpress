@@ -30,7 +30,7 @@
 
 ## 三、免费在线测速与 WebRTC 泄漏检测工具：日常初筛的正确打开方式
 
-运营团队常用 BrowserScan、BrowserLeaks、IPLeak、Whoer、IPinfo、Speedtest 以及各类前端自检页（包括 [LingExpress 纯浏览器网络自检页](https://lingexpress.cyber-router.com/network-check)）做日常初筛。使用任何免费在线检测页时，都需要清楚三项技术边界：
+运营团队常用 BrowserScan、BrowserLeaks、IPLeak、Whoer、IPinfo、Speedtest 等公开网页工具做日常初筛。使用任何免费在线检测页时，都需要清楚三项技术边界：
 
 - **网页测速耗时 ≠ 网络层 RTT**：浏览器发起的请求会叠加 DNS 解析、TLS 握手、CDN/服务端响应与本地缓存，不能等同于底层网络延迟；短时几次请求成功也不代表晚高峰零丢包。
 - **WebRTC 未暴露内网或本地地址 ≠ 绝对零泄漏**：WebRTC 候选地址采集受浏览器权限、隐私策略与扩展插件影响，单次网页结果不能作为账号安全证明。
