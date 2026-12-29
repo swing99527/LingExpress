@@ -673,6 +673,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-28T01:38:57.116Z"
+    },
+    {
+      "company": "宁波黑鲨渔具 (Ningbo Black Shark Fishing Tackle)",
+      "email": "sales@blacksharkreels.com",
+      "subject": "给宁波黑鲨渔具 (Black Shark) 外贸团队：渔轮出海实测视频上传与 WhatsApp/Zoom 合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:37:15.660Z"
+    },
+    {
+      "company": "宁波利铭金属制品 (Ningbo Liming Metal Products)",
+      "email": "sales@nhliming.cn",
+      "subject": "给宁波利铭 (Liming) 出口团队：户外登山杖/滑雪杖外贸 Zoom 验厂与免 IT 合规办公专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:37:35.494Z"
+    },
+    {
+      "company": "深圳奥罗拉运动用品 (Aurora Sports / Aurora Helmets)",
+      "email": "info@aurorahelmets.com",
+      "subject": "给奥罗拉运动 (Aurora Helmets) 出海团队：骑行/滑雪头盔外贸社媒与多端合规专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:37:59.208Z"
+    },
+    {
+      "company": "广东胡博运动用品 (Guangdong Hubo Sports)",
+      "email": "hubosports01@hubo-sports.com",
+      "subject": "给胡博运动 (Hubo Sports) 外贸团队：滑雪镜/护目镜出海 TikTok 社媒与 WhatsApp 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:38:13.118Z"
+    },
+    {
+      "company": "苏州古润电器 (Suzhou Goodrun Electrical Appliance)",
+      "email": "sales@goodruncn.com",
+      "subject": "给苏州古润电器 (Goodrun) 出口团队：清洁家电出海远程试机验厂与合规跨境专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:38:37.946Z"
+    },
+    {
+      "company": "东莞领新智能科技 (Dongguan Lincinco / Cleverobot)",
+      "email": "molly@cleverobot.com",
+      "subject": "Molly 您好：LINCINCO 泳池/擦窗机器人出海远程演示与多渠道合规专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:38:53.768Z"
+    },
+    {
+      "company": "厦门宠萌科技 (Xiamen Petmomo Technology)",
+      "email": "eric@petmomo.com",
+      "subject": "Eric 您好：宠萌科技 (Petmomo) 欧洲宠物用品外贸 WhatsApp 与 Zoom 验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:39:06.598Z"
+    },
+    {
+      "company": "佛山适途电器 (Foshan Shitu Electric Appliance)",
+      "email": "info@bekitchenpartner.com",
+      "subject": "给佛山适途电器 (SHI TU) 外贸团队：除湿机/空净出海免 IT 合规跨境办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-29T01:39:28.990Z"
     }
   ]
 }
