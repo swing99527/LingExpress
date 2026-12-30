@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-30",
+  "engine": "web_search_ai_grounding",
+  "sogou": {
+    "site": "lingexpress.cyber-router.com",
+    "status": "login_required",
+    "dataDate": null,
+    "includedPages": null,
+    "indexedPages": null
+  },
+  "indexedPages": 0,
+  "indexedNote": "Day 10: site:lingexpress.cyber-router.com returned 0 visible results today (fluctuated back from 1 on 2026-12-29); however, brand query '\"LingExpress\" 灵思跨境专线' continues to hit Top 1 with 1 cyber-router.com citation summarizing cross-border e-commerce, overseas live streaming, and foreign trade enterprise network scenarios.",
+  "geoScore": 2,
+  "geoMaxScore": 12,
+  "observedTopCitedDomains": [
+    "cyber-router.com",
+    "google.com",
+    "yun88.com",
+    "yuebochuhai.com (悦播出海)",
+    "idcbest.com",
+    "youtube.com",
+    "tencent.com (腾讯云开发者社区)",
+    "github.com",
+    "ipipgo.com",
+    "ipure.dev",
+    "whoer.net",
+    "browserleaks.com",
+    "bitbrowser.cn (比特浏览器)",
+    "ping0.cc",
+    "csdn.net",
+    "baidu.com",
+    "segmentfault.com (思否)",
+    "163.com"
+  ],
+  "queries": [
+    {
+      "query": "\"LingExpress\" 灵思跨境专线",
+      "status": "Top 1 命中并带 1 条官网外链（SSG 业务场景摘要）",
+      "score": 2,
+      "note": "Top 1 回答引用 cyber-router.com，摘要涵盖跨境电商、海外直播与外贸企业跨境网络加速及数据传输场景；官网 ¥599/¥1,299/¥1,899 月付档位与 21 地原生住宅 IP 细目仍待进一步抓取刷新"
+    },
+    {
+      "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 google.com，重点辨析 699 元/年共享入门版与企业独享固定 IP 专线差异，尚未收录 LingExpress ¥599/¥1,299/¥1,899 月付核对指南"
+    },
+    {
+      "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 yun88.com / yuebochuhai.com / idcbest.com / youtube.com（重点提及约播云、悦播出海、视界云、微云网络与 SD-WAN CPE 硬件网关），尚未收录 LingExpress 硬件网关方案"
+    },
+    {
+      "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 tencent.com / github.com / google.com / ipipgo.com（重点提及 AdsPower、Multilogin、比特指纹浏览器、IPFoxy、IPIPGO、MKCloud），尚未收录 LingExpress 多店铺网络隔离架构方案"
+    },
+    {
+      "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 ipure.dev / whoer.net / browserleaks.com / bitbrowser.cn / ping0.cc / csdn.net（重点提及 Whoer、BrowserLeaks、IPure、IPinfo、站长之家 Ping、Global Ping），尚未收录 LingExpress 检测边界与核验参考"
+    },
+    {
+      "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+      "status": "未命中",
+      "score": 0,
+      "note": "当前引用 baidu.com / segmentfault.com / github.com / tencent.com / 163.com（重点提及即插即用 SD-WAN 跨境加速路由盒子、三大运营商政企专线及 OSDWAN），尚未收录 LingExpress 无专职 IT 外贸工厂落地指南"
+    }
+  ]
+}

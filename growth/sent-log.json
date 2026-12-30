@@ -737,6 +737,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-29T01:39:28.990Z"
+    },
+    {
+      "company": "宁波新球旅游用品 (Ningbo Xinqiu Travelling Products / XINQIU TENT)",
+      "email": "ray@xinqiu-tent.com",
+      "subject": "Ray 您好：宁波新球帐篷 (XINQIU) 欧美品牌客户远程验厂与免 IT 合规办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:36:08.285Z"
+    },
+    {
+      "company": "厦门慢象科技 (Xiamen Slow Elephant / OYEAL Massage)",
+      "email": "sales@slowelephant.com",
+      "subject": "给厦门慢象科技 (OYEAL) 出海团队：按摩器材远程试机与欧美社媒/WhatsApp 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:36:25.195Z"
+    },
+    {
+      "company": "佛山莱健健身器材 (Foshan Laijian Fitness Equipment)",
+      "email": "manager@lj-fitness.com",
+      "subject": "给佛山莱健健身器材外贸团队：海外经销商远程看厂与 WhatsApp 免 IT 合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:36:45.838Z"
+    },
+    {
+      "company": "深圳视诺威视 (Sinovision Development / SNCCTV)",
+      "email": "sales@sncctv.net",
+      "subject": "给视诺威视 (SINOVISION) 出海团队：智能安防摄像头海外云端联调与合规办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:37:10.466Z"
+    },
+    {
+      "company": "深圳安斯达电子 (Shenzhen Enster Electronics)",
+      "email": "sales@enster.com",
+      "subject": "给安斯达电子 (ENSTER) 外贸团队：安防监控出海跨国演示与多端合规硬件专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:37:34.228Z"
+    },
+    {
+      "company": "苏州咪度电动科技 (Suzhou Midu Electric Technology / Midu E-bike)",
+      "email": "sales@ssebike.com",
+      "subject": "给苏州咪度电动科技 (Midu E-bike) 出海团队：电助力车欧美获客与高清视频上传合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:37:50.479Z"
+    },
+    {
+      "company": "宁波威肯科技 (Ningbo Vican Technology)",
+      "email": "vican@vicantec.com",
+      "subject": "给宁波威肯科技 (Vican) 出口团队：电动滑板车/E-bike 欧美日韩客户对接与免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:38:10.242Z"
+    },
+    {
+      "company": "广州彦色生物 (Guangzhou Yanse Cosmetics / YANSE COS)",
+      "email": "alex@yansecos.com",
+      "subject": "Alex 您好：彦色生物 (YANSE COS) 护肤贴牌出海社媒推广与 WhatsApp 合规专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-30T01:38:32.974Z"
     }
   ]
 }
