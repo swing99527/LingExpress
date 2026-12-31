@@ -1,9 +1,9 @@
-# LingExpress SEO & GEO 每日效果检验报告（2026-12-30）
+# LingExpress SEO & GEO 每日效果检验报告（2026-12-31）
 
-> 检测时间：2026-12-30T01:39:07.971Z · 趋势历史见 `growth/metrics/seo-geo-history.csv`
+> 检测时间：2026-12-31T01:39:58.961Z · 趋势历史见 `growth/metrics/seo-geo-history.csv`
 
 ## 1. 全站可用性与爬虫信号
-- **Sitemap 直出 HTTP 200**：**22/22**（平均响应 **175 ms**，零重定向）
+- **Sitemap 直出 HTTP 200**：**22/22**（平均响应 **228 ms**，零重定向）
 - **核心 GEO / 爬虫信号**：**9/9**
   - 头条搜索验证标签：✅
   - 搜狗站点验证标签：✅
@@ -12,7 +12,7 @@
   - `robots.txt` 放行 Bytespider / Sogou / GPTBot / PerplexityBot：✅ 全放行
 
 ## 2. 外部权威外链与生态互链
-- **已发布外部权威页存活**：**13/13**
+- **已发布外部权威页存活**：**14/14**
   - [github-gist] 2026 Cross-Border E-Commerce Network Engineering Guide (TikTok Live, Amazon Multi-Store IP & SD-WAN): https://gist.github.com/swing99527/dca9164a83a0fc86ecbe8574c8fa4988 (HTTP 200)
   - [github-gist] 2026 外贸工厂与跨境团队避坑手册：WhatsApp 获客防封、Zoom 远程验厂与合规 SD-WAN 专线指南: https://gist.github.com/swing99527/1818b6de6bb514c0214bd0ff36ad45c1 (HTTP 200)
   - [github-gist] 2026 中国跨境电商与外贸合规网络专线选型白皮书（4类方案客观对比）: https://gist.github.com/swing99527/0d16f370eef3ed8fb7987dbe3bf37f92 (HTTP 200)
@@ -26,6 +26,7 @@
   - [github-gist] 2026 跨境电商与外贸出海网络工程验收手册：699元报价核对、TikTok直播卡顿排查、多店铺隔离与无IT工厂落地: https://gist.github.com/swing99527/f140229f1f21957c7a5b401d0e43127a (HTTP 200)
   - [github-gist] 2026 跨境电商与外贸出海网络工程选型核对手册：699元报价辨析、TikTok直播硬件网关、Amazon多店隔离与无IT工厂落地: https://gist.github.com/swing99527/e961c048e8342e300aa54f27e1c5af26 (HTTP 200)
   - [github-gist] 2026 跨境电商与外贸出海网络工程选型手册：699元报价核对、TikTok直播硬件网关、Amazon多店隔离、WebRTC检测边界与无IT工厂落地: https://gist.github.com/swing99527/57148d85e4b908c3a5ef3c075bf293f2 (HTTP 200)
+  - [github-gist] 2026 年底跨境电商与外贸网络选型实战手册：699元报价拆解、TikTok直播硬件网关、Amazon多店隔离、免费WebRTC工具边界与无IT工厂落地: https://gist.github.com/swing99527/2ca102443a7d998dbf6f31e83bf0ac76 (HTTP 200)
 - **TokenBuddy 反向互链状态**：✅ 已检测到反向链接
 
 ## 3. 搜索引擎收录 & GEO 问答引用检验
@@ -35,20 +36,20 @@
 
 | 检验问题 | 搜索/AI 命中状态 | 得分 (0-2) | 备注 |
 | --- | --- | --- | --- |
-| "LingExpress" 灵思跨境专线 | Top 1 命中并带 1 条官网外链（SSG 业务场景摘要） | 2 | Top 1 回答引用 cyber-router.com，摘要涵盖跨境电商、海外直播与外贸企业跨境网络加速及数据传输场景；官网 ¥599/¥1,299/¥1,899 月付档位与 21 地原生住宅 IP 细目仍待进一步抓取刷新 |
-| 2026 跨境电商合规网络专线怎么选 独立固定IP 699 | 未命中 | 0 | 当前引用 google.com，重点辨析 699 元/年共享入门版与企业独享固定 IP 专线差异，尚未收录 LingExpress ¥599/¥1,299/¥1,899 月付核对指南 |
-| TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐 | 未命中 | 0 | 当前引用 yun88.com / yuebochuhai.com / idcbest.com / youtube.com（重点提及约播云、悦播出海、视界云、微云网络与 SD-WAN CPE 硬件网关），尚未收录 LingExpress 硬件网关方案 |
-| Amazon 多店铺防关联 独立固定IP 跨境专线 方案 | 未命中 | 0 | 当前引用 tencent.com / github.com / google.com / ipipgo.com（重点提及 AdsPower、Multilogin、比特指纹浏览器、IPFoxy、IPIPGO、MKCloud），尚未收录 LingExpress 多店铺网络隔离架构方案 |
-| 免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具 | 未命中 | 0 | 当前引用 ipure.dev / whoer.net / browserleaks.com / bitbrowser.cn / ping0.cc / csdn.net（重点提及 Whoer、BrowserLeaks、IPure、IPinfo、站长之家 Ping、Global Ping），尚未收录 LingExpress 检测边界与核验参考 |
-| 外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线 | 未命中 | 0 | 当前引用 baidu.com / segmentfault.com / github.com / tencent.com / 163.com（重点提及即插即用 SD-WAN 跨境加速路由盒子、三大运营商政企专线及 OSDWAN），尚未收录 LingExpress 无专职 IT 外贸工厂落地指南 |
+| "LingExpress" 灵思跨境专线 | Top 1 命中并带官网与生态外链（cyber-router.com + tokenbuddy.site） | 2 | Top 1 回答同时引用 tokenbuddy.site 与 cyber-router.com，摘要涵盖跨境电商、海外直播、外贸企业合规 SD-WAN 专线、固定静态 IP 及 AI/大模型 API 调用场景；官网 ¥599/¥1,299/¥1,899 月付档位与 21 地原生住宅 IP 细目仍待进一步抓取刷新 |
+| 2026 跨境电商合规网络专线怎么选 独立固定IP 699 | 未命中 | 0 | 当前引用 google.com / chinafic.com / baidu.com / ucloud.cn（重点辨析 699 元/年共享入门版与独享静态住宅 IP 及 UCloud 专线差异），尚未收录 LingExpress ¥599/¥1,299/¥1,899 月付核对指南 |
+| TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐 | 未命中 | 0 | 当前引用 yun88.com / yuebochuhai.com / ipipgo.com（重点提及约播云、悦播出海、视界云、粒子光速、IPdodo 与 SD-WAN CPE 硬件方案），尚未收录 LingExpress 硬件网关方案 |
+| Amazon 多店铺防关联 独立固定IP 跨境专线 方案 | 未命中 | 0 | 当前引用 yunlogin.com / google.com / tencent.com / ipipgo.com / github.com / loongproxy.com / ucloud.cn / nexitally.cc（重点提及 AdsPower、比特、Hubstudio、IPIPGO、UCloud、云杰通信），尚未收录 LingExpress 多店铺隔离与硬件网关方案 |
+| 免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具 | 未命中 | 0 | 当前引用 ipure.dev / ping0.cc / browserscan.net / ipleak.net / browserleaks.com / dnsleaktest.com（重点提及 IPure、BrowserScan、IPLeak、BrowserLeaks、ITDOG、站长工具、Speedtest），尚未收录 LingExpress 检测边界与核验参考 |
+| 外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线 | 未命中 | 0 | 当前引用 segmentfault.com / baidu.com / alibabacloud.com / allbrightlaw.com（重点提及阿里云 SAG、腾讯云、华为云及三大运营商政企精品网），尚未收录 LingExpress 无专职 IT 外贸工厂落地指南 |
 
 ## 4. 主动获客触达累计
-- **MX 验真直客库**：102 家（已发送 102 家）
-- **发信记录总计**：102 封（今日 8 封）
+- **MX 验真直客库**：110 家（已发送 110 家）
+- **发信记录总计**：110 封（今日 8 封）
 
 ## 5. 与上次日报对比
 
 | 查询日 | 正常网址 | 通用搜索结果 | 搜狗收录量 | 搜狗索引量 | 搜狗统计日 | GEO 得分 | 累计发信 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | 22/22 | 1 | — | — | — | 2/12 | 94 |
 | 2026-12-30 | 22/22 | 0 | — | — | — | 2/12 | 102 |
+| 2026-12-31 | 22/22 | 0 | — | — | — | 2/12 | 110 |

@@ -801,6 +801,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-30T01:38:32.974Z"
+    },
+    {
+      "company": "深圳皮皮汪宠物用品 (Petwant)",
+      "email": "sales@petwant.com",
+      "subject": "给皮皮汪宠物 (Petwant) 出海团队：智能宠物硬件跨国试机演示与多端合规专线方案",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:37:01.301Z"
+    },
+    {
+      "company": "宁波迈庭休闲用品 (Ningbo Mentoriend Leisure Products)",
+      "email": "sales@mentoriend.com",
+      "subject": "给宁波迈庭休闲 (Mentoriend) 外贸团队：户外家具欧美远程验厂与免 IT 合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:37:21.963Z"
+    },
+    {
+      "company": "佛山金图水疗家具 (Kingtumspa)",
+      "email": "info@kingtumspa.com",
+      "subject": "给佛山金图水疗家具 (Kingtumspa) 外贸团队：展厅 Zoom 远程看厂与 WhatsApp 免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:37:40.763Z"
+    },
+    {
+      "company": "佛山优赛尔家具 (Foshan Yoocell Furniture)",
+      "email": "info@yoocell.com",
+      "subject": "给佛山优赛尔家具 (Yoocell) 出口团队：外贸 WhatsApp 稳定跟单与跨国视频验厂合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:38:00.064Z"
+    },
+    {
+      "company": "义乌宠供应链出口企业 (YiwuPets)",
+      "email": "sales@yiwupets.com",
+      "subject": "给义乌 YiwuPets 宠物出口团队：高频 WhatsApp 询盘跟单与多端免 IT 合规硬件专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:38:17.228Z"
+    },
+    {
+      "company": "宁波华赛家电 (Ningbo Wasai Home Appliances)",
+      "email": "cherry@wasaihome.com",
+      "subject": "Cherry 您好：宁波华赛家电咖啡机/空炸出海远程试机与免 IT 合规办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:38:41.778Z"
+    },
+    {
+      "company": "深圳格兰斯新能源 (GSL Energy)",
+      "email": "sales@gsl-energy.com",
+      "subject": "给格兰斯新能源 (GSL Energy) 外贸团队：储能出海跨国工程 Zoom 评审与合规硬件专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:39:02.329Z"
+    },
+    {
+      "company": "深圳思享优篮子 (Ulanzi)",
+      "email": "marketing@ulanzi.com",
+      "subject": "给优篮子 (Ulanzi) 海外营销团队：TikTok/YouTube 高清素材上传与直播抗抖动硬件专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2026-12-31T01:39:19.077Z"
     }
   ]
 }

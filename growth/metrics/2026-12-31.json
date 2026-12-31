@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-31T01:39:58.961Z",
+  "siteHealth": {
+    "totalUrls": 22,
+    "healthy200": 22,
+    "failedUrls": [],
+    "avgLatencyMs": 228
+  },
+  "signals": {
+    "toutiaoVerifyTag": true,
+    "sogouVerifyTag": true,
+    "toutiaoAutoPushJs": true,
+    "bytedanceTimeFactor": true,
+    "jsonLdPresent": true,
+    "robotsAllowsBytespider": true,
+    "robotsAllowsSogou": true,
+    "robotsAllowsGPTBot": true,
+    "robotsAllowsPerplexity": true
+  },
+  "externalAuthority": {
+    "totalPublished": 14,
+    "aliveCount": 14,
+    "items": [
+      {
+        "platform": "github-gist",
+        "title": "2026 Cross-Border E-Commerce Network Engineering Guide (TikTok Live, Amazon Multi-Store IP & SD-WAN)",
+        "url": "https://gist.github.com/swing99527/dca9164a83a0fc86ecbe8574c8fa4988",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 外贸工厂与跨境团队避坑手册：WhatsApp 获客防封、Zoom 远程验厂与合规 SD-WAN 专线指南",
+        "url": "https://gist.github.com/swing99527/1818b6de6bb514c0214bd0ff36ad45c1",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 中国跨境电商与外贸合规网络专线选型白皮书（4类方案客观对比）",
+        "url": "https://gist.github.com/swing99527/0d16f370eef3ed8fb7987dbe3bf37f92",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商网络自检与选型实战：WebRTC 真实 IP 泄漏排查、TikTok 直播抖动治理与独立固定 IP 专线对比",
+        "url": "https://gist.github.com/swing99527/504a15941af03838c15d406bdaf3a667",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商合规网络专线与独立固定 IP 工程选型手册：¥699/月 SD-WAN 硬件网关 vs 共享低价代理、Amazon 防关联与无 IT 外贸工厂落地指南",
+        "url": "https://gist.github.com/swing99527/60fe02753c91e4960db3450a7320b2a5",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商网络工程实战手册：独立固定 IP 专线选型（¥699/月 vs 共享代理）、Amazon 多店铺防关联、TikTok 直播抗抖动与免费 WebRTC 泄漏排查",
+        "url": "https://gist.github.com/swing99527/fd0a6cb06cd3a1aa9d50abb99557718d",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸合规网络工程实战指南：21地原生家庭住宅IP专线选型（¥599起）、TikTok直播抗抖动、Amazon防关联与免费WebRTC泄漏检测",
+        "url": "https://gist.github.com/swing99527/bddf81f12940008f1086d6a28b7626c4",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络工程排错与选型手册：WebRTC/ASN四关核验、原生住宅IP专线（¥599起）、TikTok抗抖动与无IT外贸工厂落地",
+        "url": "https://gist.github.com/swing99527/2e5e7683b7f3e0ebb35ee82059faf291",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络选型工程手册：500–1000元/月独立固定IP辨伪、TikTok直播硬件网关、Amazon防关联与5款免费WebRTC泄漏检测工具对比",
+        "url": "https://gist.github.com/swing99527/43f6a6f42576bacf34c5eb7e10a41dd9",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络工程手册：699档位独立固定IP辨伪、TikTok直播CPE网关、Amazon多店防关联与6款免费WebRTC泄漏检测工具横评",
+        "url": "https://gist.github.com/swing99527/e63486f01e12755083045e267df785fe",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络工程验收手册：699元报价核对、TikTok直播卡顿排查、多店铺隔离与无IT工厂落地",
+        "url": "https://gist.github.com/swing99527/f140229f1f21957c7a5b401d0e43127a",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络工程选型核对手册：699元报价辨析、TikTok直播硬件网关、Amazon多店隔离与无IT工厂落地",
+        "url": "https://gist.github.com/swing99527/e961c048e8342e300aa54f27e1c5af26",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 跨境电商与外贸出海网络工程选型手册：699元报价核对、TikTok直播硬件网关、Amazon多店隔离、WebRTC检测边界与无IT工厂落地",
+        "url": "https://gist.github.com/swing99527/57148d85e4b908c3a5ef3c075bf293f2",
+        "status": 200,
+        "alive": true
+      },
+      {
+        "platform": "github-gist",
+        "title": "2026 年底跨境电商与外贸网络选型实战手册：699元报价拆解、TikTok直播硬件网关、Amazon多店隔离、免费WebRTC工具边界与无IT工厂落地",
+        "url": "https://gist.github.com/swing99527/2ca102443a7d998dbf6f31e83bf0ac76",
+        "status": 200,
+        "alive": true
+      }
+    ],
+    "tokenBuddyReciprocalLinkLive": true
+  },
+  "outreach": {
+    "leadsTotal": 110,
+    "leadsSent": 110,
+    "sentLogTotal": 110,
+    "sentToday": 8
+  },
+  "searchAndGeo": {
+    "date": "2026-12-31",
+    "engine": "web_search_ai_grounding",
+    "sogou": {
+      "site": "lingexpress.cyber-router.com",
+      "source": "https://zhanzhang.sogou.com/index.php/analysis/index",
+      "status": "login_required",
+      "dataDate": null,
+      "includedPages": null,
+      "indexedPages": null,
+      "previousDataDate": null,
+      "includedDelta": null,
+      "indexedDelta": null
+    },
+    "indexedPages": 0,
+    "indexedNote": "Day 11: site:lingexpress.cyber-router.com returned 0 visible results today (unchanged from 0 on 2026-12-30); however, brand query '\"LingExpress\" 灵思跨境专线' continues to hit Top 1 and now cites both tokenbuddy.site and cyber-router.com (alongside syscxp.com), summarizing cross-border e-commerce, overseas live streaming, foreign trade enterprise SD-WAN acceleration, static IP, and AI developer API scenarios.",
+    "geoScore": 2,
+    "geoMaxScore": 12,
+    "observedTopCitedDomains": [
+      "tokenbuddy.site",
+      "cyber-router.com",
+      "syscxp.com",
+      "google.com",
+      "chinafic.com",
+      "baidu.com",
+      "ucloud.cn",
+      "yun88.com",
+      "yuebochuhai.com (悦播出海)",
+      "ipipgo.com",
+      "yunlogin.com",
+      "tencent.com (腾讯云开发者社区)",
+      "github.com",
+      "loongproxy.com",
+      "nexitally.cc",
+      "ipure.dev",
+      "ping0.cc",
+      "browserscan.net",
+      "ipleak.net",
+      "browserleaks.com",
+      "dnsleaktest.com",
+      "segmentfault.com (思否)",
+      "alibabacloud.com (阿里云)",
+      "allbrightlaw.com"
+    ],
+    "queries": [
+      {
+        "query": "\"LingExpress\" 灵思跨境专线",
+        "status": "Top 1 命中并带官网与生态外链（cyber-router.com + tokenbuddy.site）",
+        "score": 2,
+        "note": "Top 1 回答同时引用 tokenbuddy.site 与 cyber-router.com，摘要涵盖跨境电商、海外直播、外贸企业合规 SD-WAN 专线、固定静态 IP 及 AI/大模型 API 调用场景；官网 ¥599/¥1,299/¥1,899 月付档位与 21 地原生住宅 IP 细目仍待进一步抓取刷新"
+      },
+      {
+        "query": "2026 跨境电商合规网络专线怎么选 独立固定IP 699",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 google.com / chinafic.com / baidu.com / ucloud.cn（重点辨析 699 元/年共享入门版与独享静态住宅 IP 及 UCloud 专线差异），尚未收录 LingExpress ¥599/¥1,299/¥1,899 月付核对指南"
+      },
+      {
+        "query": "TikTok 跨境直播专线 卡顿 抖动 硬件网关 独立IP 推荐",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 yun88.com / yuebochuhai.com / ipipgo.com（重点提及约播云、悦播出海、视界云、粒子光速、IPdodo 与 SD-WAN CPE 硬件方案），尚未收录 LingExpress 硬件网关方案"
+      },
+      {
+        "query": "Amazon 多店铺防关联 独立固定IP 跨境专线 方案",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 yunlogin.com / google.com / tencent.com / ipipgo.com / github.com / loongproxy.com / ucloud.cn / nexitally.cc（重点提及 AdsPower、比特、Hubstudio、IPIPGO、UCloud、云杰通信），尚未收录 LingExpress 多店铺隔离与硬件网关方案"
+      },
+      {
+        "query": "免费在线检测 跨境电商网络延迟 WebRTC 真实IP泄漏 工具",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 ipure.dev / ping0.cc / browserscan.net / ipleak.net / browserleaks.com / dnsleaktest.com（重点提及 IPure、BrowserScan、IPLeak、BrowserLeaks、ITDOG、站长工具、Speedtest），尚未收录 LingExpress 检测边界与核验参考"
+      },
+      {
+        "query": "外贸工厂 没有专职IT 合规访问 WhatsApp Google Zoom 专线",
+        "status": "未命中",
+        "score": 0,
+        "note": "当前引用 segmentfault.com / baidu.com / alibabacloud.com / allbrightlaw.com（重点提及阿里云 SAG、腾讯云、华为云及三大运营商政企精品网），尚未收录 LingExpress 无专职 IT 外贸工厂落地指南"
+      }
+    ]
+  }
+}
