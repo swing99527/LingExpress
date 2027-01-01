@@ -865,6 +865,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2026-12-31T01:39:19.077Z"
+    },
+    {
+      "company": "佛山博孚利特智能电子 (Foshan Porfritor Intelligent Electronics)",
+      "email": "manager@porfritorcool.com",
+      "subject": "给佛山博孚利特 (Porfritor) 外贸团队：车载冰箱出海远程试机与 WhatsApp 免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:35:29.514Z"
+    },
+    {
+      "company": "宁波诚邦办公设备 (Ningbo Chengbang Office Equipment)",
+      "email": "sales@china-chengbang.com",
+      "subject": "给宁波诚邦 (Chengbang) 外贸团队：真空封口机出海 Zoom 远程试机与免 IT 合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:35:42.783Z"
+    },
+    {
+      "company": "中山天茂厨电 (ZS Tianmao Kitchen Appliances)",
+      "email": "catherine_chen@zstianmao.cn",
+      "subject": "Catherine 您好：中山天茂厨电 Sous Vide 慢煮机出海多平台运营与远程演示合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:35:56.640Z"
+    },
+    {
+      "company": "宁波卓越国际户外/照明 (Excellence International / EG-Star)",
+      "email": "info@eg-star.com",
+      "subject": "给宁波卓越国际 (EG-Star) 外贸团队：户外露营推车与照明出口远程看厂及免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:36:19.106Z"
+    },
+    {
+      "company": "杭州晨曦露营装备 (Dawnrise Camp)",
+      "email": "sales@dawnrisecamp.com",
+      "subject": "给杭州晨曦露营 (Dawnrise Camp) 出海团队：户外装备社媒视频上传与多端合规硬件专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:36:41.618Z"
+    },
+    {
+      "company": "东莞维思亮太阳能 (Dongguan WSL Solar)",
+      "email": "info@wsl-solar.com",
+      "subject": "给东莞维思亮太阳能 (WSL Solar) 外贸团队：定制光伏组件跨国方案评审与免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:36:57.869Z"
+    },
+    {
+      "company": "苏州斯维驰车业科技 (Suzhou Sweetrich Mobility)",
+      "email": "info@sweetrich.cn",
+      "subject": "给苏州斯维驰 (Sweetrich) 出海团队：电动轮椅/代步车跨国试机验厂与免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:37:12.698Z"
+    },
+    {
+      "company": "佛山迪沃斯医疗器械 (Foshan Divous Medical)",
+      "email": "lisahe@divousmedical.com",
+      "subject": "Lisa 您好：迪沃斯医疗 (Divous) 碳纤维电动轮椅出海远程验厂与 WhatsApp 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-01T01:37:28.000Z"
     }
   ]
 }
