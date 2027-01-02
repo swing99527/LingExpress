@@ -929,6 +929,70 @@
       "provider": "smtp:smtp.qq.com",
       "sender": "258368913@qq.com",
       "sentAt": "2027-01-01T01:37:28.000Z"
+    },
+    {
+      "company": "深圳甘创科技 (GANCRON / Shenzhen Gancron Technology)",
+      "email": "sales@gancron.com",
+      "subject": "给甘创科技 (GANCRON) 出海团队：EV 充电桩跨国技术联调与 WhatsApp 免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:36:14.955Z"
+    },
+    {
+      "company": "东莞艾驰科技 (Dongguan Aichie Techwood)",
+      "email": "business@evcharger-ac.com",
+      "subject": "给东莞艾驰科技 (Aichie) 外贸团队：新能源充电桩出海远程验厂与免 IT 合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:36:38.194Z"
+    },
+    {
+      "company": "深圳云通智能 (YunTong / YT Smart Cam)",
+      "email": "sales@ytsmartcam.com",
+      "subject": "给云通智能 (YT Smart Cam) 出海团队：智能观鸟喂食器与安防相机跨国联调及多端合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:37:02.029Z"
+    },
+    {
+      "company": "宁波永辰制冰机 (YonChen / Ningbo Yongchen Shengzhi)",
+      "email": "henry@yonchen-icemaker.com",
+      "subject": "Henry 您好：宁波永辰制冰机 (YonChen) 远程试机验厂与免 IT 合规办公专线参考",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:37:20.916Z"
+    },
+    {
+      "company": "佛山凯福咖啡设备 (Foshan Carefor Electrical Appliances)",
+      "email": "info@careforcafe.com",
+      "subject": "给佛山凯福咖啡设备 (Carefor) 外贸团队：咖啡机远程萃取演示与 WhatsApp 免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:37:45.151Z"
+    },
+    {
+      "company": "厦门智水科技 (Xiamen Smart Water Technology)",
+      "email": "allen@kitchenwatertap.com",
+      "subject": "Allen 您好：厦门智水科技厨下即热/气泡水龙头出海远程验厂与免 IT 合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:37:58.002Z"
+    },
+    {
+      "company": "佛山南海烈焰商用厨具 (Foshan Nanhai Flamemax Catering Equipment)",
+      "email": "inquiry@flamemax.com",
+      "subject": "给佛山南海烈焰厨具 (Flamemax) 外贸团队：商用烤箱出海远程试机与免 IT 合规办公专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:38:18.046Z"
+    },
+    {
+      "company": "苏州捷格电动科技 (Suzhou Jager Electric Bike)",
+      "email": "info@jagerbikes.com",
+      "subject": "给苏州捷格电动科技 (Jager Bikes) 出海团队：电助力车海外演示视频上传与多端合规专线",
+      "provider": "smtp:smtp.qq.com",
+      "sender": "258368913@qq.com",
+      "sentAt": "2027-01-02T01:38:42.410Z"
     }
   ]
 }
